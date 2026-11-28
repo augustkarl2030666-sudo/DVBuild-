@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.ColorBandEdgeFinderTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:37.544Z" hostname="DESKTOP-NTBKNUV" time="0.27">
+  <properties/>
+  <testcase name="oneHueAndAnUnpairedColoredDiskDoNotSupportAStructuralBand" classname="de.dartvision.neo.domain.ColorBandEdgeFinderTest" time="0.023"/>
+  <testcase name="structuralProposalRecoversBothSidesOfInterruptedBandsAtTwoImageScales" classname="de.dartvision.neo.domain.ColorBandEdgeFinderTest" time="0.172"/>
+  <testcase name="rawTransitionsRecoverBothEdgesFromDisplacedContourProposals" classname="de.dartvision.neo.domain.ColorBandEdgeFinderTest" time="0.042"/>
+  <testcase name="missingRawBandAndLargeOcclusionCannotInheritContourEvidence" classname="de.dartvision.neo.domain.ColorBandEdgeFinderTest" time="0.033"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

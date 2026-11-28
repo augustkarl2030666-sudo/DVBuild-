@@ -1,0 +1,321 @@
+{
+  "manifest_date": "2026-11-22",
+  "project_root": "DartVision-NEO-Codex-Ultimate",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "43e43073338a3c407a4ec702a93f2547d577561558882f5aebac8cdaf5209e65",
+      "bytes": 92
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "f8ceed633317dd5972c9308cb82c5e80a4af971e5d2a1d8bc5af19d0274e1211",
+      "bytes": 4125
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/01_ULTIMATIVER_CODEX_MASTERPROMPT.md",
+      "sha256": "f8d05590e7a2e9314b09024bc04c882feba32f68280dcf479c6cf10ef6e49321",
+      "bytes": 12733
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/02_ZIELVERFOLGUNGS_LOOP.md",
+      "sha256": "6a414f2a85ca818c8e9cacd848050dcb1469645e0231f7f00acbfc6e560e8264",
+      "bytes": 5709
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/03_UNVERAENDERLICHER_PRODUKTVERTRAG.md",
+      "sha256": "25654cc6d37112878ef9f39c1bb8e7b1091cde6d017232abae3aa46e17ef6f0e",
+      "bytes": 5544
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/04_CHAT_CHRONIK_LINKS.md",
+      "sha256": "1215f3c6051086f0bad53c7cf4e3d6fb120e851b542fde2dae5ec97b9f99af67",
+      "bytes": 9213
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/05_QUELLEN_UND_RECHERCHE.md",
+      "sha256": "7a573112ab674ae3261ca467b701cb2983795e88998ee2f905e53dd350a3f0d0",
+      "bytes": 8786
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/06_GESAMT_INTEGRATION_UND_TESTMATRIX.md",
+      "sha256": "68a11e5eaad5ad520bb5569856916bb32d7cca39d3270b8073fea0e6e650578a",
+      "bytes": 5468
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/07_WINDOWS_CODEx_SETUP.md",
+      "sha256": "e023ae3c788eee2c81b9bb003040817d914b9fe2ef83f242611d38899b48a3ad",
+      "bytes": 1960
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/08_TECHNIK_ENTSCHEIDUNGSRADAR.md",
+      "sha256": "2268d95d217c771ae450a37d7dc12b15c31aa152fe91e50a3f8e39718bea851a",
+      "bytes": 2003
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/09_VOLLSTAENDIGEN_ORIGINALCHAT_EXPORTIEREN.md",
+      "sha256": "31e7240cb369e8dac2c461fe6310ea53d0a82c5eb5690338a93c1a0412413ff7",
+      "bytes": 1663
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/START_HIER.md",
+      "sha256": "1c44eaf2fabd517f62366a806ac869318f83addec73844bc844dc23ff10e6575",
+      "bytes": 3476
+    },
+    {
+      "path": "CODEX_UEBERGABE_ZWEITKONTO.md",
+      "sha256": "c24c017e41a0f5fe2080c76a1a1557cc6f47e506676895091d5eb1bf0fbc02d4",
+      "bytes": 3498
+    },
+    {
+      "path": "DATENSCHUTZ_OFFLINE.md",
+      "sha256": "edc218fe0bc7afd111f2da25dd7d71d29881ade331e8188ae91634bb10f6f8fd",
+      "bytes": 1101
+    },
+    {
+      "path": "DELTA_NEUAUFBAU.md",
+      "sha256": "ef51b05c4c4a007e4ee357cc57988e3d5c7ca6e0817f9b0f5418a75a9766c539",
+      "bytes": 1077
+    },
+    {
+      "path": "README.md",
+      "sha256": "45a6adf4b175ac4469e9598c3676dc43a0d440ffe41243512b4ab9e424ac1bd3",
+      "bytes": 6525
+    },
+    {
+      "path": "RELEASE_GATES.md",
+      "sha256": "ac0390f5497d7e7636003a48bdc6bd433cae3123035e1d365302af8dc27e9863",
+      "bytes": 1471
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "sha256": "e9b0da836f05c97ba322b1ba9e3d22b8e3c6ddd384a7eb92a51204c908e6d9f3",
+      "bytes": 1259
+    },
+    {
+      "path": "app/src/androidTest/java/de/dartvision/neo/EventStoreDeviceTest.kt",
+      "sha256": "b64264db5898e666487030d0918b78aaab01ae08b42349ad584726e8b720c26a",
+      "bytes": 1680
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "b0aee2c065105844c78bc15436e987d10b50d3866fad17f918d1b4dd7bb35b46",
+      "bytes": 1121
+    },
+    {
+      "path": "app/src/main/java/de/dartvision/neo/ArCapability.kt",
+      "sha256": "4935b324d10af3b102da1e1d168a2891f73e89cf4bf846570bc50dd0e8f021ac",
+      "bytes": 685
+    },
+    {
+      "path": "app/src/main/java/de/dartvision/neo/CameraController.kt",
+      "sha256": "ecc6fc77c952cad8dcb999b3d9254d7e766252aa3b60e7bf229e75c4bd6380e3",
+      "bytes": 5381
+    },
+    {
+      "path": "app/src/main/java/de/dartvision/neo/EventStore.kt",
+      "sha256": "39c3e6aa1787020a1c8b7c2551951e2532ba71f4aaf09cbc878429348fb013a3",
+      "bytes": 2627
+    },
+    {
+      "path": "app/src/main/java/de/dartvision/neo/GameCodec.kt",
+      "sha256": "d8e4c2df2e2510c437c9f77d98c2adfb204155220fdf1fd68936e368da960af2",
+      "bytes": 3272
+    },
+    {
+      "path": "app/src/main/java/de/dartvision/neo/NeoActivity.kt",
+      "sha256": "cf2563e6abee5162b39cb8e93897a8cbb8045b52dc3f8c9072b9396adb9c32ae",
+      "bytes": 13295
+    },
+    {
+      "path": "app/src/main/java/de/dartvision/neo/NeoScreens.kt",
+      "sha256": "5cb1c48a075ea1f1c70bd557ad29272077ef7281b948e511c00b89b7058244c9",
+      "bytes": 9550
+    },
+    {
+      "path": "app/src/main/java/de/dartvision/neo/NeoStyle.kt",
+      "sha256": "76cad31607b480c88745781b725827cfaa48dc6d5c1d5e00c36fb73d1cc1a855",
+      "bytes": 2681
+    },
+    {
+      "path": "app/src/main/java/de/dartvision/neo/SpeechController.kt",
+      "sha256": "11225877c6c37c74110081b99ca5eace4d34345e812ad4ecaf5d660987ad29dc",
+      "bytes": 1714
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "5f953addae73b5c177ef09bbd9293e2d4fefdf1b513faf431a54f7ba398ab62e",
+      "bytes": 553
+    },
+    {
+      "path": "build.gradle.kts",
+      "sha256": "579744db49d4d6fc8de2b08c705fe2c0e3263256f6a9f71c467a0822d4c72386",
+      "bytes": 207
+    },
+    {
+      "path": "docs/ARCHITEKTUR.md",
+      "sha256": "ae64691ebb14537fea076f031285432c77af13763cffc47d2a14da0536f7c450",
+      "bytes": 2417
+    },
+    {
+      "path": "docs/MASTERPLAN_NEUAUFBAU_R1.md",
+      "sha256": "865b04ef8f9ad5e14319e05f711a2b823f9479266eb7c4e81ba4cc84478e4256",
+      "bytes": 37417
+    },
+    {
+      "path": "engine/build.gradle.kts",
+      "sha256": "da2599b2fabe46a26721851e711b758b035ad8560d5b28211228784bf7d4e542",
+      "bytes": 224
+    },
+    {
+      "path": "engine/src/main/kotlin/de/dartvision/neo/domain/BoardMath.kt",
+      "sha256": "c47bdb6bce7d5811c859de5f60ce2efff2cc6625218fc0538d10f627d7d5460f",
+      "bytes": 4395
+    },
+    {
+      "path": "engine/src/main/kotlin/de/dartvision/neo/domain/DartsCore.kt",
+      "sha256": "73468123c2f324b66575a41b54dec305439b4fb6efc4476d8ba494b1d1692ad3",
+      "bytes": 14405
+    },
+    {
+      "path": "engine/src/main/kotlin/de/dartvision/neo/domain/SafetyContract.kt",
+      "sha256": "0286a62d8a5919aae4f4440a78062d9eb1bdcb04582814a0f30d29efd949b458",
+      "bytes": 1672
+    },
+    {
+      "path": "engine/src/test/kotlin/de/dartvision/neo/domain/NeoRulesTest.kt",
+      "sha256": "ab5ecc9d962dae09650dd706205735fe1b34c3fb84ca4d6f6e691fc4a17e16fb",
+      "bytes": 2020
+    },
+    {
+      "path": "evidence/BUILD_ENVIRONMENT.txt",
+      "sha256": "d02b470461908b8b964ba319e543e720d7050b46ee274a8d159e5aba5ebbc8b8",
+      "bytes": 508
+    },
+    {
+      "path": "evidence/TESTBERICHT.md",
+      "sha256": "e291ac1c5f7b9ec9515c94c010e15323756042ce9a11bd7b129c0c7592a79cef",
+      "bytes": 995
+    },
+    {
+      "path": "evidence/local-core-checks.txt",
+      "sha256": "f4205ff60477ad619332ae6ac10caa778a988e9a3a14d4e6b68840593d7fa970",
+      "bytes": 918
+    },
+    {
+      "path": "evidence/source_manifest.json",
+      "sha256": "ba573c6e8d94cd4f9fbd057f2c26181e6cd836fcdc1718a9d9ea4719bbb187b6",
+      "bytes": 6596
+    },
+    {
+      "path": "evidence/static-checks.txt",
+      "sha256": "cb3c5fa3a59347dac678dc1e218ded8a4bc44cddb106aecf2045160382d7e2aa",
+      "bytes": 1032
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "bf371791047a4480c45333c93f0001cbf508a543aba31e60ec59b06e09044ffa",
+      "bytes": 129
+    },
+    {
+      "path": "reference-only/DartVision_LIVE_0_5_ULTIMATIVER_GESAMTMASTERPLAN_R3.md",
+      "sha256": "f075ca8246feb2575a7f61fd3b3973dbc2c2cf45236aedea9d8eee83c0e8d44f",
+      "bytes": 38454
+    },
+    {
+      "path": "reference-only/DartVision_LIVE_0_7_ULTIMATIVER_UMBAUPLAN_POSITIONIERUNG_R4.md",
+      "sha256": "6caefc06cb183be451c5ec6543d83046be6ebd18f03ae992fa2672fe09a79943",
+      "bytes": 35570
+    },
+    {
+      "path": "reference-only/DartVision_LIVE_0_8_ADAPTIVE_SCHEIBEN_ALPHA.zip",
+      "sha256": "15eac6333d01a557c2304f54e1bb9c9d60aadab94ce18c57ff182f7cf14f149e",
+      "bytes": 137474
+    },
+    {
+      "path": "reference-only/DartVision_NEO_0_1_1_CODEX_HANDOFF_GRADLE_FIX.zip",
+      "sha256": "96759185c8f2f6edf1f179f3284143a5741b12df1850c156841d8732e6ae65b9",
+      "bytes": 67905
+    },
+    {
+      "path": "reference-only/DartVision_NEO_MASTERPLAN_NEUAUFBAU_R1.md",
+      "sha256": "865b04ef8f9ad5e14319e05f711a2b823f9479266eb7c4e81ba4cc84478e4256",
+      "bytes": 37417
+    },
+    {
+      "path": "reference-only/README_READ_ONLY.md",
+      "sha256": "56676ad0d8946406def902a74b8a60087224f6f8701a3ff72e1408c19f512272",
+      "bytes": 501
+    },
+    {
+      "path": "reference-only/REFERENCE_SHA256.json",
+      "sha256": "2a4c64c9c38f5ef160d2a4f2a47512f9fb983a6e9853b86cdc06c7bc9708b64b",
+      "bytes": 1002
+    },
+    {
+      "path": "reference-only/dartautomat-karella-e-master-wandgeraet-mit-muenzpruefer.jpg",
+      "sha256": "80dcdbdd2121ed5e5906bf274678c80541129300d4a32a26e25a726558c19b6a",
+      "bytes": 220916
+    },
+    {
+      "path": "settings.gradle.kts",
+      "sha256": "99f223c843f544f6050b2089890324192df01c3b411dec8342a6b9853e702bc8",
+      "bytes": 287
+    },
+    {
+      "path": "tools/RunCoreChecks.kt",
+      "sha256": "aecb00f5ba323454133ec14bf03339d798796208ccb23b4897db65cfcbfd58f5",
+      "bytes": 3548
+    },
+    {
+      "path": "tools/build-apk.ps1",
+      "sha256": "03d4c70d20e7b57773c22b2776033468ab2ec3f57e0bdb45e8efa4e8912d374b",
+      "bytes": 3686
+    },
+    {
+      "path": "tools/check-engine.sh",
+      "sha256": "a61b313cb1dd67dc3d5472d6fc714e03a904e288e73f3229e0d6dcb755baba38",
+      "bytes": 302
+    },
+    {
+      "path": "tools/codex-progress.ps1",
+      "sha256": "b322adec40222a4e920e25730771c7232a1d68a6babc9d036432207c6e4c002a",
+      "bytes": 226
+    },
+    {
+      "path": "tools/codex_gate_check.py",
+      "sha256": "c0e90e184ecfbfc33d5e87fd1a48cb452e3a323eaaa4ca5a878e66ca9ea7afa2",
+      "bytes": 2087
+    },
+    {
+      "path": "tools/device-smoke.ps1",
+      "sha256": "f7bd1b7ceb870b68aaac7b8fd3e70ccd880e0b2a579a1560e886aa5977fe6869",
+      "bytes": 1875
+    },
+    {
+      "path": "tools/diagnose.ps1",
+      "sha256": "4541417200509c75b04315b5542cb5d5b9524bbdb9dbc322f9287c26efc89f2d",
+      "bytes": 726
+    },
+    {
+      "path": "tools/release-gate.ps1",
+      "sha256": "21d2dd5eb0db002ba3ecb78307851ae6ff39e4885b9a76358008ccc85c2964d2",
+      "bytes": 1041
+    },
+    {
+      "path": "tools/verify-project.py",
+      "sha256": "fa195565a6a5f1897b8e79874315a789b3679d3276b0754bc489722a7b1401f2",
+      "bytes": 4480
+    },
+    {
+      "path": "tracking/ENTWICKLUNGSPROTOKOLL.md",
+      "sha256": "f51021eecd5e2e77216a70da563e27346e3edf608b618f14abbff35011649909",
+      "bytes": 700
+    },
+    {
+      "path": "tracking/ZIELE_STATUS.json",
+      "sha256": "cb881ba5203edce53e783ece0fcea7503d581d91e1b9f36acd17af342c0065a8",
+      "bytes": 8150
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "kind": "board-annotation",
+  "capture_id": "a8a61921-c17e-5c30-9ef0-d6c381ea2f12",
+  "image_sha256": "39e06298b63dea6be51835e5ac12c271ef5afe47346013b4f52bf890c2604fa6",
+  "manifest_sha256": "720546dc8b6a1f1a525a3ef9e15f202b6842f37a44cf5d12b2b3575bbd192981",
+  "coordinate_space": "buffer-edge-unrotated",
+  "source_kind": "synthetic-test",
+  "annotation_origin": "synthetic-generator",
+  "rights_review": "UNREVIEWED",
+  "board_state": "PRESENT",
+  "profile_id": "SYNTHETIC_STEEL20",
+  "box": [
+    105.24281661963006,
+    55.510011080209885,
+    186.09107187605395,
+    170.27566934399815
+  ],
+  "keypoints": [
+    {
+      "id": "D20_OUTER",
+      "x": 150.0,
+      "y": 55.55555555555556,
+      "visibility": "VISIBLE"
+    },
+    {
+      "id": "D6_OUTER",
+      "x": 186.0655737704918,
+      "y": 102.45901639344262,
+      "visibility": "VISIBLE"
+    },
+    {
+      "id": "D3_OUTER",
+      "x": 159.09090909090907,
+      "y": 163.63636363636363,
+      "visibility": "VISIBLE"
+    },
+    {
+      "id": "D11_OUTER",
+      "x": 106.41025641025641,
+      "y": 134.6153846153846,
+      "visibility": "VISIBLE"
+    },
+    {
+      "id": "BULL_CENTER",
+      "x": 155.0,
+      "y": 115.0,
+      "visibility": "VISIBLE"
+    }
+  ]
+}

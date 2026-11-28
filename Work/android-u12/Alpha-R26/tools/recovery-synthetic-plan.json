@@ -1,0 +1,1 @@
+{"schema":1,"tasks":[{"id":"STATIC","action":"static","depends":[],"timeout_seconds":30},{"id":"SYNTHETIC_CALIBRATION","action":"synthetic-calibration","depends":["STATIC"],"timeout_seconds":60}]}

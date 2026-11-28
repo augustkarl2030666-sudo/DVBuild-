@@ -1,0 +1,38 @@
+{
+  "type": "physical-device-pc-image",
+  "result": "PASS_UI_AND_LOCAL_CAPTURE",
+  "checked": "2026-11-27T19:30:24.535649+00:00",
+  "model": "SM-A556B",
+  "previous_apk_sha256": "ae225503f026fbbf2225a7b86c6be105ab9f8adcb7fb56e8380544faea515eca",
+  "apk_sha256": "37fffe20176ac7136ae6504344b4393c01e5b084b14f675be5b4be5fadc6ea08",
+  "test_apk_sha256": "1984a9ac5083bfd8392147a13eb78dcb6502a7da516bd08d63e34c7b765abe3c",
+  "build_receipt": "evidence/2026-11-27/build-202426-025768-4dd51f53fd9b482295cc658822f51975/receipt.json",
+  "signer_sha256": "e1f5bce2bc024dd78dc9337811c47eeae67ed195e010439a135a4de140501b49",
+  "score_unchanged": true,
+  "numeric_scores": [
+    "1501",
+    "1501"
+  ],
+  "first_camera_check": {
+    "guidance": "Scheibe noch nicht erkannt. Stelle das Handy gerader davor. Der ganze Zahlenring muss ins Bild.",
+    "zoom": "Zoom 1,0×",
+    "camera_indicators": [
+      "Scheibe ?",
+      "Winkel ~",
+      "Licht ✓",
+      "Ruhe ~"
+    ]
+  },
+  "second_camera_check": {
+    "guidance": "Scheibe noch nicht erkannt. Stelle das Handy gerader davor. Der ganze Zahlenring muss ins Bild.",
+    "zoom": "Zoom 1,25×",
+    "camera_indicators": [
+      "Scheibe !",
+      "Winkel ~",
+      "Licht ✓",
+      "Ruhe ~"
+    ]
+  },
+  "bytes_local_only": 968973,
+  "physical_standard_board": false
+}

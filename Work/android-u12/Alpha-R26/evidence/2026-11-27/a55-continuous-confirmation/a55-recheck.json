@@ -1,0 +1,91 @@
+{
+  "kind": "physical-camera-displayed-board-setup",
+  "checked_at": "2026-11-27T20:05:00.373269+00:00",
+  "model": "SM-A556B",
+  "apk_sha256": "98e2d20052772615212e52afb4776fd2bd9f84c2cbb9c3696e249a8ad13e04d9",
+  "test_apk_sha256": "fb81ee89a7e912d6aef1dd553abb5b719d063ae722e132d9831c20cf1dd2e395",
+  "previous_apk_sha256": "23c9b97e0f27543881ed70888c4c99f185c126f01d2e28c52fc8283d1fa7aa7e",
+  "signer_sha256": "e1f5bce2bc024dd78dc9337811c47eeae67ed195e010439a135a4de140501b49",
+  "checked_before_zoom": 1.0,
+  "guide_same_position": true,
+  "update_preserved_session": true,
+  "numeric_scores": [
+    "501"
+  ],
+  "zoom_taps": 0,
+  "states": [
+    {
+      "labels": [
+        "Scheibe !",
+        "Winkel ~",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 1,0×"
+      ],
+      "prompt": "Scheibe noch nicht erkannt. Ist sie klein im Bild? Zoome heran. Alle Zahlen müssen sichtbar bleiben."
+    },
+    {
+      "labels": [
+        "Scheibe ?",
+        "Winkel ~",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 1,0×"
+      ],
+      "prompt": "Scheibe noch nicht erkannt. Ist sie klein im Bild? Zoome heran. Alle Zahlen müssen sichtbar bleiben."
+    },
+    {
+      "labels": [
+        "Scheibe !",
+        "Winkel ~",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 1,0×"
+      ],
+      "prompt": "Scheibe noch nicht erkannt. Ist sie klein im Bild? Zoome heran. Alle Zahlen müssen sichtbar bleiben."
+    },
+    {
+      "labels": [
+        "Scheibe ?",
+        "Winkel ?",
+        "Licht ?",
+        "Ruhe ?",
+        "Zoom 1,0×"
+      ],
+      "prompt": "Scheibe noch nicht erkannt. Ist sie klein im Bild? Zoome heran. Alle Zahlen müssen sichtbar bleiben."
+    },
+    {
+      "labels": [
+        "Scheibe !",
+        "Winkel ~",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 1,0×"
+      ],
+      "prompt": "Scheibe noch nicht erkannt. Ist sie klein im Bild? Zoome heran. Alle Zahlen müssen sichtbar bleiben."
+    },
+    {
+      "labels": [
+        "Scheibe !",
+        "Winkel ~",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 1,0×"
+      ],
+      "prompt": "Scheibe noch nicht erkannt. Ist sie klein im Bild? Zoome heran. Alle Zahlen müssen sichtbar bleiben."
+    },
+    {
+      "labels": [
+        "Scheibe !",
+        "Winkel ~",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 1,0×"
+      ],
+      "prompt": "Scheibe noch nicht erkannt. Ist sie klein im Bild? Zoome heran. Alle Zahlen müssen sichtbar bleiben."
+    }
+  ],
+  "calibration_transition_log": [],
+  "real_standard_board": false,
+  "calibration_confirmed": false
+}

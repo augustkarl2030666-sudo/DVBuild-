@@ -1,0 +1,75 @@
+{
+  "kind": "physical-camera-displayed-board-setup",
+  "checked_at": "2026-11-27T20:06:15.821206+00:00",
+  "model": "SM-A556B",
+  "apk_sha256": "98e2d20052772615212e52afb4776fd2bd9f84c2cbb9c3696e249a8ad13e04d9",
+  "test_apk_sha256": "fb81ee89a7e912d6aef1dd553abb5b719d063ae722e132d9831c20cf1dd2e395",
+  "unaltered_phone_placement": true,
+  "initial_zoom": 1.0,
+  "tested_zoom": 3.75,
+  "final_zoom": 1.0,
+  "observed": [
+    {
+      "labels": [
+        "Scheibe !",
+        "Winkel ~",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 3,75×"
+      ],
+      "prompt": "Scheibe noch nicht erkannt. Ist sie klein im Bild? Zoome heran. Alle Zahlen müssen sichtbar bleiben."
+    },
+    {
+      "labels": [
+        "Scheibe !",
+        "Winkel ~",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 3,75×"
+      ],
+      "prompt": "Scheibe noch nicht erkannt. Ist sie klein im Bild? Zoome heran. Alle Zahlen müssen sichtbar bleiben."
+    },
+    {
+      "labels": [
+        "Scheibe ~",
+        "Winkel ✓",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 3,75×"
+      ],
+      "prompt": "Die Kamera prüft die Scheibe. Warte kurz."
+    },
+    {
+      "labels": [
+        "Scheibe ~",
+        "Winkel ✓",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 3,75×"
+      ],
+      "prompt": "Zahlen erkannt. Die Kamera prüft Mitte und Ringe. Halte das Handy ruhig."
+    },
+    {
+      "labels": [
+        "Scheibe ~",
+        "Winkel ✓",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 3,75×"
+      ],
+      "prompt": "Die Kamera prüft die Scheibe. Warte kurz."
+    },
+    {
+      "labels": [
+        "Scheibe ~",
+        "Winkel ✓",
+        "Licht ✓",
+        "Ruhe ~",
+        "Zoom 3,75×"
+      ],
+      "prompt": "Die Kamera prüft die Scheibe. Warte kurz."
+    }
+  ],
+  "confirmed_reads": 0,
+  "real_standard_board": false
+}

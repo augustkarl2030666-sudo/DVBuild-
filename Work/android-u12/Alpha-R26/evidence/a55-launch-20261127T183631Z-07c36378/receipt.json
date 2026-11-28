@@ -1,0 +1,13 @@
+{
+  "result": "PROCESS_ALIVE_AFTER_4S",
+  "app_id": "de.dartvision.neo.dev",
+  "apk_sha256": "972a42a830eb44bfc3803ed32efc1bf6b41b7ca7bc3fc58d37233616ad1db401",
+  "model": "SM-A556B",
+  "app_pid": "3441",
+  "measured_at": "2026-11-27T18:36:31.930803+00:00",
+  "build_receipt": "evidence\\2026-11-27\\build-192836-357309-bb8620f9063b4a1ab2e258732fe5c78d\\receipt.json",
+  "installed_in_this_run": true,
+  "camera_test": "NOT_RUN",
+  "permission_test": "NOT_RUN",
+  "resume_test": "NOT_RUN"
+}

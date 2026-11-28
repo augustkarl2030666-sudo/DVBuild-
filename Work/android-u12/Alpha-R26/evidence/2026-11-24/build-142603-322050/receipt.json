@@ -1,0 +1,540 @@
+{
+  "type": "build",
+  "started": "2026-11-24T14:26:03.322050+01:00",
+  "result": "PASS",
+  "gradle": "8.13",
+  "distribution_sha256": "20f1b1176237254a6fc204d8434196fa11a4cfb387567519c61556e8710aed78",
+  "distribution_source": "https://services.gradle.org/distributions/gradle-8.13-bin.zip",
+  "gradle_license": "Apache-2.0",
+  "java": "openjdk version \"17.0.21\" 2026-10-20\nOpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)\nOpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)",
+  "sdk": "C:\\Users\\mir\\AppData\\Local\\Android\\Sdk",
+  "compile_sdk": 36,
+  "build_tools": "35.0.0",
+  "opencv_dependency": {
+    "checked": "2026-11-24T14:26:03.403317+01:00",
+    "version": "4.14.0",
+    "license": "Apache-2.0 (OpenCV; bundled third-party notices also apply)",
+    "files": [
+      {
+        "kind": "pom",
+        "url": "https://repo.maven.apache.org/maven2/org/opencv/opencv/4.14.0/opencv-4.14.0.pom",
+        "path": ".local-tools/opencv/opencv-4.14.0.pom",
+        "sha256": "84229e927bea328a98e3f883ccd39bd1f7f86c4902160dbeef0e405a895f1bcd",
+        "bytes": 1795
+      },
+      {
+        "kind": "license",
+        "url": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/LICENSE",
+        "path": ".local-tools/opencv/opencv-4.14.0-LICENSE.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "bytes": 11358
+      },
+      {
+        "kind": "aar",
+        "url": "https://repo.maven.apache.org/maven2/org/opencv/opencv/4.14.0/opencv-4.14.0.aar",
+        "path": ".local-tools/opencv/opencv-4.14.0.aar",
+        "sha256": "6d11b40f6a54113dafe8540b1237b637193cb21e83deb11bc53d6757d35d494d",
+        "bytes": 123380341
+      }
+    ],
+    "bundled_notice_paths": [],
+    "native_elf_checks": [
+      {
+        "path": "jni/x86_64/libc++_shared.so",
+        "load_segments": 4,
+        "elf_16k_alignment": true
+      },
+      {
+        "path": "jni/x86_64/libopencv_java4.so",
+        "load_segments": 3,
+        "elf_16k_alignment": true
+      },
+      {
+        "path": "jni/arm64-v8a/libc++_shared.so",
+        "load_segments": 4,
+        "elf_16k_alignment": true
+      },
+      {
+        "path": "jni/arm64-v8a/libopencv_java4.so",
+        "load_segments": 3,
+        "elf_16k_alignment": true
+      }
+    ],
+    "upstream_notice_assets": [
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/cpufeatures/LICENSE",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__cpufeatures__LICENSE",
+        "sha256": "c870d52f42a8f93023b99a85fe68d02637d6b04e5f35bbcd7f98759adb4e4d49"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/dlpack/LICENSE",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__dlpack__LICENSE",
+        "sha256": "3e8f6bc39276a586d60c8c5aaece2ff989262181cf2b3d2a128db58f97a9300c"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/ffmpeg/license.txt",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__ffmpeg__license.txt",
+        "sha256": "1f9d4168b4a9a2bdd1851023735a41d0ab09ffa5fcc1a721a99ebc1d7d35a9c5"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/flatbuffers/LICENSE.txt",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__flatbuffers__LICENSE.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/include/opencl/LICENSE.txt",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__include__opencl__LICENSE.txt",
+        "sha256": "cfaceadff07c2c9458283079cd0166872aa2d93d5c480f1f417be321aa7e0f4d"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/libjasper/LICENSE",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libjasper__LICENSE",
+        "sha256": "edf9f4257cc33a1f396f9b062ca4a01dca7c79747c7d85b8947e603e5166760e"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/libjasper/copyright",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libjasper__copyright",
+        "sha256": "86c11bd7b94d24d6c372bd95f8d8998b8a69c7d82a91dd0247878b28223feabe"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/libjpeg-turbo/LICENSE.md",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libjpeg-turbo__LICENSE.md",
+        "sha256": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/libpng/LICENSE",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libpng__LICENSE",
+        "sha256": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/libspng/LICENSE",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libspng__LICENSE",
+        "sha256": "a2656f1d2643b1f9d17f263be03eb0d0be8fa5e0561dbcfaf0cf8ec3befb1413"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/libtiff/LICENSE.md",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libtiff__LICENSE.md",
+        "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/libwebp/COPYING",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libwebp__COPYING",
+        "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/openexr/LICENSE",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__openexr__LICENSE",
+        "sha256": "14eba5f05238f57c77e94f0ebd29a0b3736ba0456ff990cda16e21b6903ac453"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/openjpeg/LICENSE",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__openjpeg__LICENSE",
+        "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/protobuf/LICENSE",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__protobuf__LICENSE",
+        "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/quirc/LICENSE",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__quirc__LICENSE",
+        "sha256": "f64a0d2030dd3bb501f303eb66097ed92cd0c63f824e515b1116dafbce5346fe"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/zlib-ng/LICENSE.md",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__zlib-ng__LICENSE.md",
+        "sha256": "6c9f0d975b41afaa34d22f55bb8986ce69e5cb7ad327cb2b28820cd425edf5ee"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/opencv/opencv/4.14.0/3rdparty/zlib/LICENSE",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__zlib__LICENSE",
+        "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+      },
+      {
+        "source": "https://raw.githubusercontent.com/llvm/llvm-project/llvmorg-18.1.8/libcxx/LICENSE.TXT",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/LLVM-libcxx-LICENSE.txt",
+        "sha256": "539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-ittnotify-GPL-2.0-only.txt",
+        "sha256": "cbe0f9505c5ca02ee34bfca453df31a98e31e6d56afcdf8ab0f87f4c94f1181b"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-libopenjp2-README.md",
+        "sha256": "cc0090eb6abfbea7d44351851d04bcfcfeb9181eac9fcb8b2d108091b5eefc24"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippiw-EULA.txt",
+        "sha256": "c1bf7165226036081d5cbe4baca565eb5e817fe56b9cf1ac7247688feb32b3e4"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-openexr-AUTHORS.ilmbase",
+        "sha256": "3d01213ed07453794228b95e41fd5897bad65e1342ebfdefbe52311d6e1adcb4"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippicv-readme.htm",
+        "sha256": "60872339f83f97b5d102f68b43df8fa968e8b618a3ef69a0e6307d1e755251c1"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-tbb-README.md",
+        "sha256": "9504c62f0e01a7ea5d15f7fcf2d52ec24acef60078ad10f0c55d63d68218fbe2"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-protobuf-LICENSE",
+        "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippicv-EULA.txt",
+        "sha256": "c1bf7165226036081d5cbe4baca565eb5e817fe56b9cf1ac7247688feb32b3e4"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-libjpeg-turbo-README.md",
+        "sha256": "c553459fc4ea1f69526f0edf0c8ff6c4002fda5b76094abefabdc3de1ee62c10"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippiw-support.txt",
+        "sha256": "ae29fd797424fcd465b3b8f09fc30b5145c512b3763f6172edf71780203c6912"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-dlpack-LICENSE",
+        "sha256": "3e8f6bc39276a586d60c8c5aaece2ff989262181cf2b3d2a128db58f97a9300c"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-SoftFloat-COPYING.txt",
+        "sha256": "0c5b08365136da52639d777f1ebfc03988b0169d80655c90c59f1b3fa3e526a2"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-features2d-LICENSE.AKAZE",
+        "sha256": "c5c1534691f93489d9dc545f490480d24c447114b66d737c8ae63765222f3d26"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-openexr-LICENSE",
+        "sha256": "14eba5f05238f57c77e94f0ebd29a0b3736ba0456ff990cda16e21b6903ac453"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippicv-third-party-programs.txt",
+        "sha256": "152d84b967b38395b7b1d52fd515a397f6cab429832001b210812a9c5c8ea2c5"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-ade-LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-cpufeatures-LICENSE",
+        "sha256": "c870d52f42a8f93023b99a85fe68d02637d6b04e5f35bbcd7f98759adb4e4d49"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-libjpeg-turbo-README.ijg",
+        "sha256": "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-mscr-chi_table_LICENSE.txt",
+        "sha256": "676858659f4115246b41f2f44dcfbf17db52c6b1755f1102b78a87062dff0c07"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-vasot-LICENSE.txt",
+        "sha256": "a9c8a68807d39b6810d593008f02e7835a8f8280781e5ce9b544a7fb973bb79e"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-cpufeatures-README.md",
+        "sha256": "66da62d48c88cdb5f124626bb9be1598203a7ecdfe2c4a306a94d1f962b39fc5"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-libopenjp2-LICENSE",
+        "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-openexr-AUTHORS.openexr",
+        "sha256": "35560b29d013ceea33c66e8a0dfa4fc41768302e441c49bf98a3cffffbc17bde"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-libtiff-LICENSE.md",
+        "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippiw-third-party-programs.txt",
+        "sha256": "152d84b967b38395b7b1d52fd515a397f6cab429832001b210812a9c5c8ea2c5"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-features2d-LICENSE.KAZE",
+        "sha256": "7dc579b21290a73fa2da09517a866f0b97cd31f87b174ab7c3984ae63bf1ea84"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-libpng-LICENSE",
+        "sha256": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-libjpeg-turbo-LICENSE.md",
+        "sha256": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-flatbuffers-LICENSE.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-protobuf-README.md",
+        "sha256": "aa924b1ceb243a25b4ff4a0360dc124a58d22633e9f6de02167d162b86968324"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-ittnotify-BSD-3-Clause.txt",
+        "sha256": "cf48cdd9ed87c2031b68fb1b9f4cfb55d00dcf815b21a30bf8304aa1e5e6f76a"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-libpng-README",
+        "sha256": "513658508b1c663bd2cfa814d4de84f0ef6d1bf7d7ff5e84c5f58fb3d3215774"
+      },
+      {
+        "source": "https://github.com/opencv/opencv/releases/download/4.14.0/opencv-4.14.0-android-sdk.zip",
+        "asset": "app/src/main/assets/licenses/OpenCV-upstream/sdk-tbb-LICENSE.txt",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      }
+    ]
+  },
+  "sources_sha256": {
+    "build.gradle.kts": "579744db49d4d6fc8de2b08c705fe2c0e3263256f6a9f71c467a0822d4c72386",
+    "settings.gradle.kts": "99f223c843f544f6050b2089890324192df01c3b411dec8342a6b9853e702bc8",
+    "gradle.properties": "bf371791047a4480c45333c93f0001cbf508a543aba31e60ec59b06e09044ffa",
+    "app/build.gradle.kts": "f650b9698ecda18147ecaf9ab5c989b502bed91855b59705cc1fbf7f1f8a273f",
+    "engine/build.gradle.kts": "da2599b2fabe46a26721851e711b758b035ad8560d5b28211228784bf7d4e542",
+    "tools/opencv.lock.properties": "0387bbd9bd0cd6c2767e51593f9dba887a7da92bef7df5183047cb156bbd7191",
+    "tools/prepare_opencv.py": "14486c835965e044951765b0be6d651ab6f6ee182b93776931e9fd11cde50367",
+    "tools/opencv-notices.lock.json": "942ac58d88fcd2919b4d6f38ee4eaf1955420fe9d27d5d27814c88c87e1593b9",
+    ".gitattributes": "c87b16c7853106d47912fdaa5073ce5107616aed9070377611e36456469adf12",
+    "app/src/main/AndroidManifest.xml": "b65a8e7a8e7098c84054749f664187b45220ae4273ec860b869b59c3d96a029d",
+    "app/src/main/res/values/styles.xml": "5f953addae73b5c177ef09bbd9293e2d4fefdf1b513faf431a54f7ba398ab62e",
+    "app/src/main/java/de/dartvision/neo/ArCapability.kt": "4935b324d10af3b102da1e1d168a2891f73e89cf4bf846570bc50dd0e8f021ac",
+    "app/src/main/java/de/dartvision/neo/BoardBullReader.kt": "b332c43949e0b2366920c3209ba4ebe6ae3eb894db51f6184a1d44b54d9882ba",
+    "app/src/main/java/de/dartvision/neo/BoardCandidateDetector.kt": "b2c3345025e638c6e8855b745e7c99479de9502ee23016a4f7cfc5fd88b65684",
+    "app/src/main/java/de/dartvision/neo/BoardLumaRidgeSampler.kt": "bda0f7439611736cb463a8dd57e6bf684a622cd5e7c2815d8c51d463f99e9a3c",
+    "app/src/main/java/de/dartvision/neo/BoardNumberReader.kt": "afdd64ac54af653e5648d0ab7c8cf5ac665e9057c674d24bad48a2504e3dba17",
+    "app/src/main/java/de/dartvision/neo/BoardSectorLines.kt": "cd6958a99f0c9cfdddd5bbc8f43a32ca9e7b8bc214aaf365491ce76157b2bf7e",
+    "app/src/main/java/de/dartvision/neo/CameraController.kt": "d51d333d2bd5173fbd093ba13d9cbaedb05d9660ddf2908547b54f1490ee7e05",
+    "app/src/main/java/de/dartvision/neo/DiagnosticCaptureStore.kt": "8c45c33c3b63176b9ede52d95e489b3cc4e9c2447b499e3162463285e422bdbf",
+    "app/src/main/java/de/dartvision/neo/EventStore.kt": "2eddc2d02885d4188579be435ae632ecf2abd2d91b92a4f44fa18170e793603e",
+    "app/src/main/java/de/dartvision/neo/GameCodec.kt": "d8e4c2df2e2510c437c9f77d98c2adfb204155220fdf1fd68936e368da960af2",
+    "app/src/main/java/de/dartvision/neo/NeoActivity.kt": "a7d6f9c4ef691e697af403d3ac207ef46f24d3f8b7ecff4a4eb375dd407e4002",
+    "app/src/main/java/de/dartvision/neo/NeoRepository.kt": "cf8ec4d81a418671d3759ccf3d87d58e9d861dcd711460ae1ddea696303b8422",
+    "app/src/main/java/de/dartvision/neo/NeoScreens.kt": "47325a2b7c5d3bba94b1cfc976ab13ebd003113c315965432316f0c8ac90ddd4",
+    "app/src/main/java/de/dartvision/neo/NeoStyle.kt": "76cad31607b480c88745781b725827cfaa48dc6d5c1d5e00c36fb73d1cc1a855",
+    "app/src/main/java/de/dartvision/neo/SetupDraftCodec.kt": "7a1f68238a90686107e5a3ca611c9f7ded965f1305276f6d91e8f3326b784784",
+    "app/src/main/java/de/dartvision/neo/SpeechController.kt": "9783e61fa7e4f0585ee02cc0f4e25b02e748f762fad075c9147b9a222c9b3221",
+    "app/src/main/java/de/dartvision/neo/StructuralBoardDetector.kt": "ecca2fae1a31d018e077d43fc797054a1efe4a3051c1dbf36e7cc10767790652",
+    "app/src/main/assets/licenses/OpenCV-4.14.0-LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "app/src/main/assets/licenses/OpenCV-upstream/LLVM-libcxx-LICENSE.txt": "539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__cpufeatures__LICENSE": "c870d52f42a8f93023b99a85fe68d02637d6b04e5f35bbcd7f98759adb4e4d49",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__dlpack__LICENSE": "3e8f6bc39276a586d60c8c5aaece2ff989262181cf2b3d2a128db58f97a9300c",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__ffmpeg__license.txt": "1f9d4168b4a9a2bdd1851023735a41d0ab09ffa5fcc1a721a99ebc1d7d35a9c5",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__flatbuffers__LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__include__opencl__LICENSE.txt": "cfaceadff07c2c9458283079cd0166872aa2d93d5c480f1f417be321aa7e0f4d",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libjasper__copyright": "86c11bd7b94d24d6c372bd95f8d8998b8a69c7d82a91dd0247878b28223feabe",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libjasper__LICENSE": "edf9f4257cc33a1f396f9b062ca4a01dca7c79747c7d85b8947e603e5166760e",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libjpeg-turbo__LICENSE.md": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libpng__LICENSE": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libspng__LICENSE": "a2656f1d2643b1f9d17f263be03eb0d0be8fa5e0561dbcfaf0cf8ec3befb1413",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libtiff__LICENSE.md": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__libwebp__COPYING": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__openexr__LICENSE": "14eba5f05238f57c77e94f0ebd29a0b3736ba0456ff990cda16e21b6903ac453",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__openjpeg__LICENSE": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__protobuf__LICENSE": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__quirc__LICENSE": "f64a0d2030dd3bb501f303eb66097ed92cd0c63f824e515b1116dafbce5346fe",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__zlib-ng__LICENSE.md": "6c9f0d975b41afaa34d22f55bb8986ce69e5cb7ad327cb2b28820cd425edf5ee",
+    "app/src/main/assets/licenses/OpenCV-upstream/opencv-3rdparty__zlib__LICENSE": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-ade-LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-cpufeatures-LICENSE": "c870d52f42a8f93023b99a85fe68d02637d6b04e5f35bbcd7f98759adb4e4d49",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-cpufeatures-README.md": "66da62d48c88cdb5f124626bb9be1598203a7ecdfe2c4a306a94d1f962b39fc5",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-dlpack-LICENSE": "3e8f6bc39276a586d60c8c5aaece2ff989262181cf2b3d2a128db58f97a9300c",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-features2d-LICENSE.AKAZE": "c5c1534691f93489d9dc545f490480d24c447114b66d737c8ae63765222f3d26",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-features2d-LICENSE.KAZE": "7dc579b21290a73fa2da09517a866f0b97cd31f87b174ab7c3984ae63bf1ea84",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-flatbuffers-LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippicv-EULA.txt": "c1bf7165226036081d5cbe4baca565eb5e817fe56b9cf1ac7247688feb32b3e4",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippicv-readme.htm": "60872339f83f97b5d102f68b43df8fa968e8b618a3ef69a0e6307d1e755251c1",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippicv-third-party-programs.txt": "152d84b967b38395b7b1d52fd515a397f6cab429832001b210812a9c5c8ea2c5",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippiw-EULA.txt": "c1bf7165226036081d5cbe4baca565eb5e817fe56b9cf1ac7247688feb32b3e4",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippiw-support.txt": "ae29fd797424fcd465b3b8f09fc30b5145c512b3763f6172edf71780203c6912",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-ippiw-third-party-programs.txt": "152d84b967b38395b7b1d52fd515a397f6cab429832001b210812a9c5c8ea2c5",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-ittnotify-BSD-3-Clause.txt": "cf48cdd9ed87c2031b68fb1b9f4cfb55d00dcf815b21a30bf8304aa1e5e6f76a",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-ittnotify-GPL-2.0-only.txt": "cbe0f9505c5ca02ee34bfca453df31a98e31e6d56afcdf8ab0f87f4c94f1181b",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-libjpeg-turbo-LICENSE.md": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-libjpeg-turbo-README.ijg": "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-libjpeg-turbo-README.md": "c553459fc4ea1f69526f0edf0c8ff6c4002fda5b76094abefabdc3de1ee62c10",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-libopenjp2-LICENSE": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-libopenjp2-README.md": "cc0090eb6abfbea7d44351851d04bcfcfeb9181eac9fcb8b2d108091b5eefc24",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-libpng-LICENSE": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-libpng-README": "513658508b1c663bd2cfa814d4de84f0ef6d1bf7d7ff5e84c5f58fb3d3215774",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-libtiff-LICENSE.md": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-mscr-chi_table_LICENSE.txt": "676858659f4115246b41f2f44dcfbf17db52c6b1755f1102b78a87062dff0c07",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-openexr-AUTHORS.ilmbase": "3d01213ed07453794228b95e41fd5897bad65e1342ebfdefbe52311d6e1adcb4",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-openexr-AUTHORS.openexr": "35560b29d013ceea33c66e8a0dfa4fc41768302e441c49bf98a3cffffbc17bde",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-openexr-LICENSE": "14eba5f05238f57c77e94f0ebd29a0b3736ba0456ff990cda16e21b6903ac453",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-protobuf-LICENSE": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-protobuf-README.md": "aa924b1ceb243a25b4ff4a0360dc124a58d22633e9f6de02167d162b86968324",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-SoftFloat-COPYING.txt": "0c5b08365136da52639d777f1ebfc03988b0169d80655c90c59f1b3fa3e526a2",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-tbb-LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-tbb-README.md": "9504c62f0e01a7ea5d15f7fcf2d52ec24acef60078ad10f0c55d63d68218fbe2",
+    "app/src/main/assets/licenses/OpenCV-upstream/sdk-vasot-LICENSE.txt": "a9c8a68807d39b6810d593008f02e7835a8f8280781e5ce9b544a7fb973bb79e",
+    "app/src/androidTest/java/de/dartvision/neo/BoardCandidateDeviceTest.kt": "b550fe0304f261f1ad83dcee677b278a27519bc8623ba62209f406f9822b000e",
+    "app/src/androidTest/java/de/dartvision/neo/BoardNumberDiagnosticWindows.kt": "fbc6c37d9b4470e7734ec58ad1c06ae25e7f3b610001c582e8cf79d94b3fd0f8",
+    "app/src/androidTest/java/de/dartvision/neo/BoardReferenceDeviceTest.kt": "38f9ec44c3f31bf353d1eedb44fa86bd64237d666a94e8b8fc0f4c6bc7b226a8",
+    "app/src/androidTest/java/de/dartvision/neo/CameraFrameDeviceTest.kt": "ca110db3d9600a0f8e3eedc88dbb377bb33bc8baabc621c329bc4828d1c69526",
+    "app/src/androidTest/java/de/dartvision/neo/DiagnosticCaptureSmokeTest.kt": "e972cb4187639f9fc48bffcda6b8147e209113661934acfccfdc0d897c80ebe0",
+    "app/src/androidTest/java/de/dartvision/neo/DiagnosticCaptureStoreTest.kt": "ca3eedb73ac02ad83d69a5f031017d9ffd8cce68c141ab90d41951548c5cb7a8",
+    "app/src/androidTest/java/de/dartvision/neo/EventStoreDeviceTest.kt": "0c19172e37dfd441c95644a3fbe6c1d4530b3f53689a119d1e1e8c5470bb0c29",
+    "app/src/androidTest/java/de/dartvision/neo/LabeledBoardReplayDeviceTest.kt": "41de6352d40ee716569c4c82881d24a57d0bc84258b583cdec9102c9559ca658",
+    "app/src/androidTest/java/de/dartvision/neo/NavigationSmokeTest.kt": "cd2f768bd4f1c92977f51532cf144a5956c369d9fec9416397477cd0b54df3e7",
+    "app/src/androidTest/java/de/dartvision/neo/OfflineSpeechDeviceTest.kt": "1bb8c24373b5c11d33336737297cc758cadd2362c6a248ca9f292062131ded03",
+    "app/src/androidTest/java/de/dartvision/neo/RecordedBoardReplayDeviceTest.kt": "f606f02045bceeb2eb1954c7228ad6aad7437d5354bb233284b540bca47d1779",
+    "app/src/androidTest/java/de/dartvision/neo/SetupDraftSmokeTest.kt": "aa30e763125d87c61d54ab84d43b200e7eadb775678a24a882019973795af83b",
+    "app/src/androidTest/java/de/dartvision/neo/SetupPersistenceTest.kt": "73c61c0b30aa7b6cb10bf8583da5f135702ef457639e7472be9d0515c599bcd8",
+    "app/src/androidTest/java/de/dartvision/neo/StructuralBoardDeviceTest.kt": "8d6486455dcc6dd98c48bb5a12e355c9dae71a7f43a4766b3ead5f9275578682",
+    "app/src/androidTest/java/de/dartvision/neo/UiTestWait.kt": "2d2569b465955e97e9c23876eeffcb697ac63815c018c62e75999b7e3ba60163",
+    "app/src/androidTest/assets/board-fixtures/dataset.json": "b0010df61848d57407c6efd447b569830e0650879cbd495414e6934a4d48e17f",
+    "app/src/androidTest/assets/board-fixtures/fixture-receipt.json": "40cc1b8486d9a73593e656947e1cb26409eade2405337e96cba2a55b57949636",
+    "app/src/androidTest/assets/reference-photos/.gitattributes": "c6e6c05b165f6b6c3d23ab96950f2eedd81fe7354d1c888d421670818270c5b0",
+    "app/src/androidTest/assets/reference-photos/flickr-1502289625/ATTRIBUTION.md": "401257477e0fd669489491134b2ec5cc82966a0cab3f1dcce6fe71043d931082",
+    "app/src/androidTest/assets/reference-photos/flickr-1502289625/manifest.json": "1ade75e49be653e1a6bca6a069eadd817da8949a463dc49436ddead4c05dc7f5",
+    "app/src/androidTest/assets/reference-photos/flickr-1502289625/original.jpg": "74a22d82e6db129640c2998d36dbf86857845a8aab160881bbe7ffa0c28cf14c",
+    "app/src/androidTest/assets/reference-photos/flickr-1502289625/source-evidence.json": "afaa331b477499f0e1701b29bd1a13b7f58bc14ac230df55e91652894c7f0d0d",
+    "app/src/androidTest/assets/reference-photos/flickr-3202965544/ATTRIBUTION.md": "98593c74c3e5e1777d7f4e109a6e5184cfc7d1e6cf9c6525e249fb5f7c4ae690",
+    "app/src/androidTest/assets/reference-photos/flickr-3202965544/manifest.json": "0110b65263063f6e146e7ea2c7514e4337402e6f554c58930261c9c9af152d3c",
+    "app/src/androidTest/assets/reference-photos/flickr-3202965544/original.jpg": "e8f542abd8801f527346d8cb83aea1157f457b26fb8205ee7fa0dc725c22e4ef",
+    "app/src/androidTest/assets/reference-photos/flickr-3202965544/source-evidence.json": "90a0156ada1049d07e449dbd12f59d57b620fbc2f9c6c13ef352901b893f44dc",
+    "app/src/androidTest/assets/reference-photos/flickr-400463556/ATTRIBUTION.md": "cb54e0299a352af545606b8d64dd031380df059ecebada13ca00b28952b8a4a0",
+    "app/src/androidTest/assets/reference-photos/flickr-400463556/manifest.json": "95f7db017c37887d7d6bbf4175d9f5f40adc3038f520d4db81e058bf7136a594",
+    "app/src/androidTest/assets/reference-photos/flickr-400463556/original.jpg": "5126272e836b5229ff6834e432367811814296c68274bad6a518bb05e884dab2",
+    "app/src/androidTest/assets/reference-photos/flickr-400463556/source-evidence.json": "10290eb84ba0041e8dd9a9d97e15f7b7e2481e7285cf1f6eda516552b6c24a28",
+    "app/src/androidTest/assets/reference-photos/flickr-5144219908/ATTRIBUTION.md": "c45e5e7fd955e0bb8ae9eb11e416a231c40b7cb059f1957fb32d5195d158aab6",
+    "app/src/androidTest/assets/reference-photos/flickr-5144219908/manifest.json": "879c150fabcdca0a4755a48572cf470217162951b18448be729a2f71a78aa383",
+    "app/src/androidTest/assets/reference-photos/flickr-5144219908/original.jpg": "473683e8e9864c0c61b69a6e4bbad7532b1622cc3142bdad16df8e5817358b7e",
+    "app/src/androidTest/assets/reference-photos/flickr-5144219908/source-evidence.json": "f68534014a3f2d1886cbb234f583c79c8abafc24ea4a43e7ad94919e05b931fa",
+    "app/src/androidTest/assets/board-fixtures/labels/081b9026-34ae-5bba-83f6-8667542f41f1.json": "bd72cb7450d7aa7f2caa655aa3f5aaaa12db7a01281992dc9f346c176f1ba7bf",
+    "app/src/androidTest/assets/board-fixtures/labels/5ec54e77-6b92-44b9-83fb-89a60b45fd42.json": "e768883b540f53024fd614bf5accb62e585af35545850b399be2a8d998da4804",
+    "app/src/androidTest/assets/board-fixtures/labels/a8a61921-c17e-5c30-9ef0-d6c381ea2f12.json": "4eb4ebb9cc27a2f9ce82b5de4cf926e96a7f6c6963acbf3b88ce8a6a7727a334",
+    "app/src/androidTest/assets/board-fixtures/labels/e82317a7-80a8-5d9a-9989-e8b5f6685b0e.json": "5877fa4cec55cf01ddeb5165ca8087cd6aae77b877858578bb2bd95d8967a629",
+    "app/src/androidTest/assets/board-fixtures/labels/f36c8273-aabc-522c-a4b2-6b47906366a7.json": "66f0939eb27af9e4c9f22019d06eaf909d6f532f859273cc02862c65b152e70e",
+    "app/src/androidTest/assets/board-fixtures/captures/capture-081b9026-34ae-5bba-83f6-8667542f41f1/image.png": "29f91985b434628ffcef81d5d6c2e2a53d5a8bb37689fa23c434a3450b9a4221",
+    "app/src/androidTest/assets/board-fixtures/captures/capture-081b9026-34ae-5bba-83f6-8667542f41f1/manifest.json": "de98aadc27eb42b4bfd6a1e62fbd09c097989e8713cc171700020a160e6f3afc",
+    "app/src/androidTest/assets/board-fixtures/captures/capture-5ec54e77-6b92-44b9-83fb-89a60b45fd42/image.png": "cdaed3988c4d389214ebd65d80e11495992f83244d123d1b294f7ee66bc4d88a",
+    "app/src/androidTest/assets/board-fixtures/captures/capture-5ec54e77-6b92-44b9-83fb-89a60b45fd42/manifest.json": "2049efaa1e5dc3786580d8d678d885f2d62cf1a1d5ad35bf037133ed17bc667b",
+    "app/src/androidTest/assets/board-fixtures/captures/capture-a8a61921-c17e-5c30-9ef0-d6c381ea2f12/image.png": "39e06298b63dea6be51835e5ac12c271ef5afe47346013b4f52bf890c2604fa6",
+    "app/src/androidTest/assets/board-fixtures/captures/capture-a8a61921-c17e-5c30-9ef0-d6c381ea2f12/manifest.json": "720546dc8b6a1f1a525a3ef9e15f202b6842f37a44cf5d12b2b3575bbd192981",
+    "app/src/androidTest/assets/board-fixtures/captures/capture-e82317a7-80a8-5d9a-9989-e8b5f6685b0e/image.png": "92354bc482abbb57dbab430c766ad38123e4c2f7fed0508c2c7e7b297d34a5fe",
+    "app/src/androidTest/assets/board-fixtures/captures/capture-e82317a7-80a8-5d9a-9989-e8b5f6685b0e/manifest.json": "83af9ce77ab68d1ec8ed9767e3a3699aeaa426e6e669119ef778588b86b36ceb",
+    "app/src/androidTest/assets/board-fixtures/captures/capture-f36c8273-aabc-522c-a4b2-6b47906366a7/image.png": "08f012e3f8adc1bddbe1f97557f90a5292658d7e5148e26bf8bdb59861ff8532",
+    "app/src/androidTest/assets/board-fixtures/captures/capture-f36c8273-aabc-522c-a4b2-6b47906366a7/manifest.json": "5553e23a126d5f5ca4f723f1b3345fa4dfc9652f3cbca33ea0317304e90d49ba",
+    "engine/src/test/resources/structure-reference/.gitattributes": "43168e781f99acad1cea63837fdacfcb95e52e61d2e3415b6086ec68cad4fca9",
+    "engine/src/test/resources/structure-reference/ATTRIBUTION.md": "6c397bd273997f0a0092de49ead4d42296457ac20a00156b28b415c4a4f4023f",
+    "engine/src/test/resources/structure-reference/gray.bin": "6b7f47d76be8a1c3955ec9605b157dc19cd9e0d78b0b1aeeea66181b40d23bae",
+    "engine/src/test/resources/structure-reference/lines.csv": "74309e8d48847405a9e85d5b9127c5ee030c1371b904a7c8a0bc651e3a64178e",
+    "engine/src/test/resources/structure-reference/metadata.json": "3b79983586734b7a3ff931a73f2a4b140b1403eb17a58fb36cf4724c007e0739",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/BoardAnalysisRegionTest.kt": "265aa644f91ab75655b206bffce0525ce73f507202487c76b4cbf80111a0ee77",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/BoardIlluminantTest.kt": "a350515e9d7b3fff5844f37b2fdf9d473cd376fd19b3b9f27694141f2c550d9d",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/BoardImageChangeTrackerTest.kt": "4b172a8914d11fddf9612b4788c9131224abfea365eab390992b27e45ec34470",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/BoardImageObservationTest.kt": "23496499e1f41230e0edd61df92722d8180ac1c76c9b7cfc3e77dd5149c0248f",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/BoardNumberGlyphsTest.kt": "bd2e045a3682eee1f36c821fbf46135851987d42b05379b6ee4451c74f44dd03",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/BoardNumberOrientationTest.kt": "3e5d7d561e71ac70a19326b8fe1e2bbf6852ba247583086338b52ad9e18938bb",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/BoardNumberRailTest.kt": "6b50082c30aaf2ec715e4a0e5f3b0a970fa863178708117b4bdee1ac2960548a",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/BoardNumberWindowRotationTest.kt": "7dd600b6ccc12de896da6cef5b278691dbf601ace26e0ad28a5d26660f53d90d",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/BoardObservationTest.kt": "4bb5d86d7e707a4866498876220c76509bca9794db1f8ee5092a7321635f81db",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/BoardRegistrationGuardTest.kt": "c3fc16f47a0dbf69f6b1955d5f9ba99ee7f20ee7d3708471c36835177ac9f924",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/BoardRingRoleFinderTest.kt": "f68442ffb9e0f7bbc7df51d3b34acf3dd41fe15b92ef2f8d889f89682718b6da",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/ColorBandEdgeFinderTest.kt": "5d65dc77a443a3660e0d662a20b4d70c74422c3ffc128dfdfafcbbea79a26c40",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/DiagnosticSequenceTest.kt": "b477dadfee8f04ce39b771a78546dd937bc3a72fbd46fea3bd683af290fb9de8",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/FrameContractTest.kt": "160a9c5112335ebfdc297541b2e56c871d38d187ba91f5a56183cbc9b728ff7d",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/ImageBoardCalibrationTest.kt": "d1256f3effedf5059759813fc577de5a1ec057c112dcf4cefac012d350d68de1",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/ModeRegressionTest.kt": "fb2f926d57fea0039643d12bc4acd5933d3483a1c97fafa56c67a9be0469879e",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/NeoRulesTest.kt": "ab5ecc9d962dae09650dd706205735fe1b34c3fb84ca4d6f6e691fc4a17e16fb",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/PreviewProjectionTest.kt": "c457f112c22af2ee5d3c156733a478061463e991d6b6df7fa8677a6f51523031",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/ProjectiveRingPairTest.kt": "0a2325b6eecc2705f2ce0fe6dab142a9fcf9e70525d3cae872af4c592b8bb518",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/RadialBoardFinderTest.kt": "4755b284003d3fe29f8349654acc1ff91b9b873d8cf1c94f0034b53c2b71cf8e",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/RectifiedSectorFinderTest.kt": "72097d0bdcb3ec6af4170f217ad3e81f5de18618a6331bf9e5a05568ef236512",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/RingEdgeFinderTest.kt": "371e4aae155a88e64eefbdc1df3046724273fe86412e7e953b5491f0990f7aa5",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/RingLumaRidgeFinderTest.kt": "237a5705535324f821887efe49ef378aba5e4125170c59ff99d7385865b90d0b",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/RuleEdgesTest.kt": "9085424be8597d462f29edcb96028285e11426c73aa188249eb412e48447c49d",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/SetupDraftTest.kt": "f7815dd99a68961e1c0e91c9a051488521da08a3fbf37d02dc5a49501be104e9",
+    "engine/src/test/kotlin/de/dartvision/neo/domain/SpeechProfileTest.kt": "f36fbfc7f95d68d672b42d49add5507ad6fdb9d002abde0e7126fc7ecf4389a1",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardAnalysisRegion.kt": "bd6a4fa17f1ac5fbb181314d093095c554a42cca4f0be1a074b1f61e75c3c093",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardIlluminant.kt": "7dc36d90ff60b84be41f2184942fac02df23cd7cb0d74b7609d124cce323b91a",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardImageChangeTracker.kt": "278e5d1d2afc9719f4e2609fd04408285643d0e3beba37d6d0a234048825cb54",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardLumaSampler.kt": "9e725ad03fb54eeeed4a8c14158c2b1ae441589856853982bd63b279883351eb",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardMath.kt": "475ad5cde8a9a20c19cf72b9295e33d80ffe95c0310100f9d06e45bd160ff633",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardNumberGlyphs.kt": "929564f273a6bd15eee590f5b1f37c3c054b894453c13f33155d046fabb53e51",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardNumberOrientation.kt": "9cfabdfa51a1d30afb049838a2a87ea757ba37c116d4996107caf0e41cd9b12b",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardNumberRail.kt": "c8c4523ed9e2bdb991c7c0ab3ed7859982151b012a80d467a3b924f21a0cf2d2",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardNumberWindows.kt": "650b4739ea9a9c1dbd14c61f5158eade56f2e80dbbf26fa5a57cbc01a2387abf",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardObservation.kt": "1df80cfa0054e729a48f0bc8a2daa5890ff74177a027a94fcffd9a71b4e09dda",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardRegistrationGuard.kt": "955e4af7c364a68d4efa1ad8485ed9d3c38efffc50fcbad35552e09519c93368",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/BoardRingRoleFinder.kt": "958792b1bb8e18f9d80dcbcc5930f5b01647e8c0e15552b60d6d01e3cae3f85c",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/ColorBandEdgeFinder.kt": "b8d20bb567d1d200eefaa837a97002bb6cc44ca8d752d6221e4e0bf3b16179a1",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/DartsCore.kt": "73468123c2f324b66575a41b54dec305439b4fb6efc4476d8ba494b1d1692ad3",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/DiagnosticSequence.kt": "800806b15516b3ca7ca8fa3c1fbef31ae4cdb70212264dffbf27491977e47c43",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/FrameContract.kt": "d9aa71663c67d21aee228da0742356ba8f30db1584403e381c155ca66ed0d8ce",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/ImageBoardCalibration.kt": "4661c00192712b925c6bd8ea5a3444f534e645fd53925e3fa3816ff3d97cadf5",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/LiveCalibrationTracker.kt": "2f7d2803f655f45dd9b00637fea6616b072ee35c6c222312670404da7094b8ab",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/PreviewProjection.kt": "b982e09a82678793032ed99aecef62c3bd23bc4400bde2d8341cc8c9f8360c09",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/ProjectiveRingPair.kt": "48bc241bb92bec2933018019e88c094388b3d91314f00d0d85de84e2f315c230",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/RadialBoardFinder.kt": "7a3cc99e13284c220a52488741748a7c4c78936a301c13992cd4f30ac3e76e83",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/RectifiedSectorFinder.kt": "885a5f8dcb0671bb884adfc0c33546f139c2262e870cef58a407be5bba6029c1",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/RingEdgeFinder.kt": "073c5fec3c3029a98dfbe8494365c1d98500e5232cf23ea8d7490e04eda8e3eb",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/RingLumaRidgeFinder.kt": "c8748896d1ed63941f4a0322725fd8a35b4f0a98a1582c254dda0db581b95031",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/SafetyContract.kt": "0286a62d8a5919aae4f4440a78062d9eb1bdcb04582814a0f30d29efd949b458",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/SetupDraft.kt": "b5d4a145820914004d7f855439a00533e2647f4a47e41e7ed903af3310d83e4c",
+    "engine/src/main/kotlin/de/dartvision/neo/domain/SpeechProfile.kt": "988cc00ac16f01d63b930cdb1a62a076dc7e2d985188752401b616a7ad5acbcf"
+  },
+  "command": [
+    "C:\\Projekte\\DartVision-NEO-Codex-Ultimate\\.local-tools\\gradle-8.13\\bin\\gradle.bat",
+    "--no-daemon",
+    "--console=plain",
+    ":engine:test",
+    ":app:testDebugUnitTest",
+    ":app:assembleDebug",
+    ":app:assembleDebugAndroidTest"
+  ],
+  "gradle_exit_code": 0,
+  "engine_junit": {
+    "tests": 142,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "app_jvm_test_reports": 0,
+  "apk": "DartVision-NEO-0.1-debug.apk",
+  "apk_sha256": "75709cfad87485ce8b004c895d388f7350860ec9dff6721f722f29fffbfc294c",
+  "test_apk": "app\\build\\outputs\\apk\\androidTest\\debug\\app-debug-androidTest.apk",
+  "test_apk_sha256": "441bba0fdb33b1cb437032f7a3d007ba6c1eebed0c698a82cc05174a242afcf8",
+  "application_id": "de.dartvision.neo.dev",
+  "hardware_validated": false,
+  "finished": "2026-11-24T14:27:16.931178+01:00"
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.RuleEdgesTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:42.837Z" hostname="DESKTOP-NTBKNUV" time="0.006">
+  <properties/>
+  <testcase name="checkoutRulesAndBullDouble" classname="de.dartvision.neo.domain.RuleEdgesTest" time="0.001"/>
+  <testcase name="shanghaiWinsOnlyWithAllThreeRingsInSameVisit" classname="de.dartvision.neo.domain.RuleEdgesTest" time="0.0"/>
+  <testcase name="invalidInputsAndRestoresLeaveCurrentStateUntouched" classname="de.dartvision.neo.domain.RuleEdgesTest" time="0.001"/>
+  <testcase name="cricketClosedTargetsCannotAwardPoints" classname="de.dartvision.neo.domain.RuleEdgesTest" time="0.0"/>
+  <testcase name="halfItHalvesOnMissedVisitAndUndoRestoresScore" classname="de.dartvision.neo.domain.RuleEdgesTest" time="0.0"/>
+  <testcase name="doubleOutBustRollsBackEntireVisitAndUndoRestoresIt" classname="de.dartvision.neo.domain.RuleEdgesTest" time="0.0"/>
+  <testcase name="fixedRoundGamesEndAfterAllPlayersAndSupportUndo" classname="de.dartvision.neo.domain.RuleEdgesTest" time="0.002"/>
+  <testcase name="doubleInAndBustRestoreUnopenedState" classname="de.dartvision.neo.domain.RuleEdgesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

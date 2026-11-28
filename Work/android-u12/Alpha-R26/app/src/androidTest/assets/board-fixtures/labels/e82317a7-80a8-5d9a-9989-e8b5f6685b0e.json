@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "kind": "board-annotation",
+  "capture_id": "e82317a7-80a8-5d9a-9989-e8b5f6685b0e",
+  "image_sha256": "92354bc482abbb57dbab430c766ad38123e4c2f7fed0508c2c7e7b297d34a5fe",
+  "manifest_sha256": "83af9ce77ab68d1ec8ed9767e3a3699aeaa426e6e669119ef778588b86b36ceb",
+  "coordinate_space": "buffer-edge-unrotated",
+  "source_kind": "synthetic-test",
+  "annotation_origin": "synthetic-generator",
+  "rights_review": "UNREVIEWED",
+  "board_state": "ABSENT",
+  "profile_id": null,
+  "box": null,
+  "keypoints": []
+}

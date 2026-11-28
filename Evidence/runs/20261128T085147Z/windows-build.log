@@ -1,0 +1,1359 @@
+DARTVISION NEO ULTIMATE - Windows Build
+23/23 Originale SHA-256 verifiziert
+Virtuelle Umgebung verwendet nicht Python 3.12/3.13 und wird neu erzeugt.
+Collecting numpy<3,>=2.0 (from -r Build\requirements-win.txt (line 1))
+  Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Collecting pillow<14,>=10.4 (from -r Build\requirements-win.txt (line 2))
+  Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl.metadata (9.3 kB)
+Collecting pyinstaller<9,>=6.11 (from -r Build\requirements-win.txt (line 3))
+  Using cached pyinstaller-6.22.3-py3-none-win_amd64.whl.metadata (8.5 kB)
+Collecting pytest<10,>=8 (from -r Build\requirements-win.txt (line 4))
+  Using cached pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting pyflakes<4,>=3 (from -r Build\requirements-win.txt (line 5))
+  Using cached pyflakes-3.4.0-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting altgraph (from pyinstaller<9,>=6.11->-r Build\requirements-win.txt (line 3))
+  Using cached altgraph-0.17.5-py2.py3-none-any.whl.metadata (7.5 kB)
+Collecting packaging>=22.0 (from pyinstaller<9,>=6.11->-r Build\requirements-win.txt (line 3))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pefile>=2022.5.30 (from pyinstaller<9,>=6.11->-r Build\requirements-win.txt (line 3))
+  Using cached pefile-2024.8.26-py3-none-any.whl.metadata (1.4 kB)
+Collecting pyinstaller-hooks-contrib>=2026.7 (from pyinstaller<9,>=6.11->-r Build\requirements-win.txt (line 3))
+  Using cached pyinstaller_hooks_contrib-2026.10-py3-none-any.whl.metadata (16 kB)
+Collecting pywin32-ctypes>=0.2.1 (from pyinstaller<9,>=6.11->-r Build\requirements-win.txt (line 3))
+  Using cached pywin32_ctypes-0.2.3-py3-none-any.whl.metadata (3.9 kB)
+Collecting setuptools>=42.0.0 (from pyinstaller<9,>=6.11->-r Build\requirements-win.txt (line 3))
+  Using cached setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting colorama>=0.4 (from pytest<10,>=8->-r Build\requirements-win.txt (line 4))
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting iniconfig>=2 (from pytest<10,>=8->-r Build\requirements-win.txt (line 4))
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting pluggy<2,>=1.6 (from pytest<10,>=8->-r Build\requirements-win.txt (line 4))
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest<10,>=8->-r Build\requirements-win.txt (line 4))
+  Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl (12.6 MB)
+Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl (7.3 MB)
+Using cached pyinstaller-6.22.3-py3-none-win_amd64.whl (1.5 MB)
+Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Using cached pyflakes-3.4.0-py2.py3-none-any.whl (63 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pefile-2024.8.26-py3-none-any.whl (74 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Using cached pyinstaller_hooks_contrib-2026.10-py3-none-any.whl (463 kB)
+Using cached pywin32_ctypes-0.2.3-py3-none-any.whl (30 kB)
+Using cached setuptools-84.2.1-py3-none-any.whl (876 kB)
+Using cached altgraph-0.17.5-py2.py3-none-any.whl (21 kB)
+Installing collected packages: altgraph, setuptools, pywin32-ctypes, pygments, pyflakes, pluggy, pillow, pefile, packaging, numpy, iniconfig, colorama, pytest, pyinstaller-hooks-contrib, pyinstaller
+Successfully installed altgraph-0.17.5 colorama-0.4.6 iniconfig-2.3.1 numpy-2.5.5 packaging-26.4 pefile-2024.8.26 pillow-13.0.0 pluggy-1.7.0 pyflakes-3.4.0 pygments-2.21.0 pyinstaller-6.22.3 pyinstaller-hooks-contrib-2026.10 pytest-9.2.0 pywin32-ctypes-0.2.3 setuptools-84.2.1
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\DVBuild\.venv\Scripts\python.exe -m pip install --upgrade pip
+........................................................................ [ 87%]
+..........                                                               [100%]
+82 passed in 19.22s
+.........                                                                [100%]
+9 passed in 2.90s
+293 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+294 INFO: Python: 3.12.10
+323 INFO: Platform: Windows-10-10.0.19045-SP0
+323 INFO: Python environment: C:\DVBuild\.venv
+324 INFO: wrote Build\DartVision-NEO-Ultimate.spec
+327 INFO: Removing temporary files and cleaning cache in C:\Users\mir\AppData\Local\pyinstaller
+334 INFO: Module search paths (PYTHONPATH):
+['C:\\DVBuild',
+ 'C:\\Users\\mir\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip',
+ 'C:\\Users\\mir\\AppData\\Local\\Programs\\Python\\Python312\\DLLs',
+ 'C:\\Users\\mir\\AppData\\Local\\Programs\\Python\\Python312\\Lib',
+ 'C:\\Users\\mir\\AppData\\Local\\Programs\\Python\\Python312',
+ 'C:\\DVBuild\\.venv',
+ 'C:\\DVBuild\\.venv\\Lib\\site-packages',
+ 'C:\\DVBuild',
+ 'C:\\DVBuild\\Trainer']
+886 INFO: checking Analysis
+886 INFO: Building Analysis because Analysis-00.toc is non existent
+886 INFO: Looking for Python shared library...
+886 INFO: Using Python shared library: C:\Users\mir\AppData\Local\Programs\Python\Python312\python312.dll
+886 INFO: Running Analysis Analysis-00.toc
+886 INFO: Target bytecode optimization level: 0
+886 INFO: Initializing module dependency graph...
+888 INFO: Initializing module graph hook caches...
+920 INFO: Analyzing modules for base_library.zip ...
+2171 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3310 INFO: Processing standard module hook 'hook-math.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4322 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6047 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7488 INFO: Caching module dependency graph...
+7532 INFO: Analyzing C:\DVBuild\launcher.py
+7579 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+7581 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+7956 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8076 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8093 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8212 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8673 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9027 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9030 INFO: SetuptoolsInfo: initializing cached setuptools info...
+10814 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+11137 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+11807 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+12410 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+12690 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+12863 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+14698 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+14922 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+15550 INFO: Processing module hooks (post-graph stage)...
+15923 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+16078 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+16094 INFO: Performing binary vs. data reclassification (929 entries)
+22352 INFO: Looking for ctypes DLLs
+22416 INFO: Analyzing run-time hooks ...
+22418 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+22421 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+22423 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+22426 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\DVBuild\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+22465 INFO: Creating base_library.zip...
+22490 INFO: Looking for dynamic libraries
+23287 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\DVBuild\\.venv\\Lib\\site-packages\\numpy.libs']
+23287 INFO: Extra DLL search directories (PATH): []
+24319 INFO: Warnings written to C:\DVBuild\Build\pyinstaller\DartVision-NEO-Ultimate\warn-DartVision-NEO-Ultimate.txt
+24460 INFO: Graph cross-reference written to C:\DVBuild\Build\pyinstaller\DartVision-NEO-Ultimate\xref-DartVision-NEO-Ultimate.html
+24536 INFO: checking PYZ
+24536 INFO: Building PYZ because PYZ-00.toc is non existent
+24536 INFO: Building PYZ (ZlibArchive) C:\DVBuild\Build\pyinstaller\DartVision-NEO-Ultimate\PYZ-00.pyz
+25111 INFO: Building PYZ (ZlibArchive) C:\DVBuild\Build\pyinstaller\DartVision-NEO-Ultimate\PYZ-00.pyz completed successfully.
+25139 INFO: checking PKG
+25139 INFO: Building PKG because PKG-00.toc is non existent
+25139 INFO: Building PKG (CArchive) DartVision-NEO-Ultimate.pkg
+25172 INFO: Building PKG (CArchive) DartVision-NEO-Ultimate.pkg completed successfully.
+25173 INFO: Bootloader C:\DVBuild\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+25173 INFO: checking EXE
+25173 INFO: Building EXE because EXE-00.toc is non existent
+25173 INFO: Building EXE from EXE-00.toc
+25173 INFO: Copying bootloader EXE to C:\DVBuild\Build\pyinstaller\DartVision-NEO-Ultimate\DartVision-NEO-Ultimate.exe
+25260 INFO: Copying icon to EXE
+25305 INFO: Copying 0 resources to EXE
+25305 INFO: Embedding manifest in EXE
+25348 INFO: Appending PKG archive to EXE
+25418 INFO: Fixing EXE headers
+25713 INFO: Building EXE from EXE-00.toc completed successfully.
+25729 INFO: checking COLLECT
+25729 INFO: Building COLLECT because COLLECT-00.toc is non existent
+25729 INFO: Building COLLECT COLLECT-00.toc
+27270 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+27308 INFO: Build complete! The results are available in: C:\DVBuild\dist
+23/23 Originale SHA-256 verifiziert
+Inno-Setup-Payload fertig: C:\DVBuild\Build\payload
+Inno Setup 6 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 6.7.3
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Users\mir\AppData\Local\Programs\Inno Setup 6\ISPPBuiltins.iss
+Parsing [Setup] section, line 3
+Parsing [Setup] section, line 4
+Parsing [Setup] section, line 5
+Parsing [Setup] section, line 6
+Parsing [Setup] section, line 7
+Parsing [Setup] section, line 8
+Parsing [Setup] section, line 9
+Parsing [Setup] section, line 10
+Parsing [Setup] section, line 11
+Parsing [Setup] section, line 12
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Creating output directory: C:\DVBuild\Output
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons (Setup.e32)
+   Updating version info (Setup.e32)
+Determining language code pages
+Parsing [Languages] section, line 20
+   Reading file: C:\Users\mir\AppData\Local\Programs\Inno Setup 6\Languages\German.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 20
+   Reading file: C:\Users\mir\AppData\Local\Programs\Inno Setup 6\Languages\German.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 22
+Parsing [Icons] section, line 26
+Parsing [Icons] section, line 27
+Parsing [Run] section, line 29
+Parsing [Files] section, line 24
+Compiling [Code] section
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: C:\DVBuild\Build\payload\DartVision-NEO-Ultimate.exe
+   Compressing: C:\DVBuild\Build\payload\launcher.py
+   Compressing: C:\DVBuild\Build\payload\PROMPT-LOOP-CODEX.md
+   Compressing: C:\DVBuild\Build\payload\Docs\Android-AGENTS.md
+   Compressing: C:\DVBuild\Build\payload\Docs\Android-ARCHITEKTUR.md
+   Compressing: C:\DVBuild\Build\payload\Docs\Android-PRODUKTUMFANG.md
+   Compressing: C:\DVBuild\Build\payload\Docs\Android-README.md
+   Compressing: C:\DVBuild\Build\payload\Docs\Android-RELEASE_GATES.md
+   Compressing: C:\DVBuild\Build\payload\Docs\Android-START_HIER.md
+   Compressing: C:\DVBuild\Build\payload\Docs\game-scenes.js
+   Compressing: C:\DVBuild\Build\payload\Docs\guide.js
+   Compressing: C:\DVBuild\Build\payload\Docs\PRUEFBERICHT.txt
+   Compressing: C:\DVBuild\Build\payload\Docs\START-HIER.html
+   Compressing: C:\DVBuild\Build\payload\Docs\media\Szenenfilm.mp4
+   Compressing: C:\DVBuild\Build\payload\Docs\media\Wertungsflaeche_2mm.mp4
+   Compressing: C:\DVBuild\Build\payload\Evidence\android-tools.txt
+   Compressing: C:\DVBuild\Build\payload\Evidence\game-scenes.log
+   Compressing: C:\DVBuild\Build\payload\Evidence\html-tests-linux.log
+   Compressing: C:\DVBuild\Build\payload\Evidence\HTML-Vorschau.png
+   Compressing: C:\DVBuild\Build\payload\Evidence\integration-tests-linux.log
+   Compressing: C:\DVBuild\Build\payload\Evidence\originale-inventar.json
+   Compressing: C:\DVBuild\Build\payload\Evidence\trainer-tests-linux.log
+   Compressing: C:\DVBuild\Build\payload\Evidence\windows-dependencies.txt
+   Compressing: C:\DVBuild\Build\payload\Evidence\windows-replay-report.json
+   Compressing: C:\DVBuild\Build\payload\Evidence\windows-trainer-tests.log
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\CURRENT-BUILD.txt
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T073901Z\u00-originals.json
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T073901Z\windows-dependencies.txt
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T073901Z\zip-artvision-neo-trainer--master.json
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T073901Z\zip-DartVision-NEO-Projektstand-2026-11-27.json
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T073901Z\zip-DartVision-NEO-Training-02-Szenenfilm.json
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T073901Z\zip-DartVision-NEO-Training-Raster-Wertungsflaeche_2mm.json
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T073901Z\zip-DartVision-NEO-Uebergabe-direkt-in-Codex.json
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T073901Z\zip-DartVision_Android_Projekt_Beta.json
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T073901Z\zip-summary.json
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T080225Z\ACCEPTANCE.md
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T080225Z\snapshot-before.json
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T080225Z\snapshot-before\Docs\guide.js
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T080225Z\snapshot-before\Docs\START-HIER.html
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T080225Z\snapshot-before\Trainer\tests\test_background.py
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T080225Z\snapshot-before\Trainer\tests\test_board.py
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T080225Z\snapshot-before\Trainer\trainer\board.py
+   Compressing: C:\DVBuild\Build\payload\Evidence\runs\20261128T085147Z\windows-build.log
+   Compressing: C:\DVBuild\Build\payload\Originale\Android\DartVision-NEO-Projektstand-2026-11-27.zip
+   Compressing: C:\DVBuild\Build\payload\Originale\Android\DartVision-NEO-Uebergabe-direkt-in-Codex.zip
+   Compressing: C:\DVBuild\Build\payload\Originale\Android\DartVision_Android_Projekt_Beta.zip
+   Compressing: C:\DVBuild\Build\payload\Originale\Bilder\-RfXYSuBa9rqHTfO03am8jvjyUjTXS_m2rAEUUwkVtmHJuF7aHcgrYZw3ATLf35RFM9a0ioJLyZCCLqbz9MmNtFUssX639MqTAb0QjIbFM-ttaZh7fEsM-wwj488t5NgMAHNz8eJ1bJChQTcTS6emtLqGhvaVfEQouiZljK1HjCl-_kFx8H2HWPjhEI4xy4a.jfif
+   Compressing: C:\DVBuild\Build\payload\Originale\Bilder\ChatGPT-Bild 27. Nov. 2026, 19_36_32.png
+   Compressing: C:\DVBuild\Build\payload\Originale\Bilder\ChatGPT-Bild 27. Nov. 2026, 19_36_46.jpg
+   Compressing: C:\DVBuild\Build\payload\Originale\Bilder\Hyperrealistisches Profi-Dartboard mit Chromdraht.png
+   Compressing: C:\DVBuild\Build\payload\Originale\Bilder\Professionelle Sisal-Dartscheibe im Detail.png
+   Compressing: C:\DVBuild\Build\payload\Originale\Dokumente\anweisung codex neuer chat start.txt
+   Compressing: C:\DVBuild\Build\payload\Originale\Dokumente\chat gpt deep-research-report.md
+   Compressing: C:\DVBuild\Build\payload\Originale\Dokumente\claude ai DartVision_NEO_Trainingsbeschleunigung_Recherche_2026-11-27.txt
+   Compressing: C:\DVBuild\Build\payload\Originale\Dokumente\DartVision_NEO_MASTERPROMPT_Alpha2_VOLLTEST_KALIBRIERUNG_ERKENNUNG (1).md
+   Compressing: C:\DVBuild\Build\payload\Originale\Dokumente\deepseek_text_20261127_5a7fdc.txt
+   Compressing: C:\DVBuild\Build\payload\Originale\Dokumente\Eingefügter Text(20261128-065326).txt
+   Compressing: C:\DVBuild\Build\payload\Originale\Dokumente\gemini ai DartVision NEO Training Und Tempo.docx
+   Compressing: C:\DVBuild\Build\payload\Originale\Dokumente\gok ai V02_ORIENTIERUNG_BESCHLEUNIGUNG_2026-11-27.txt
+   Compressing: C:\DVBuild\Build\payload\Originale\Dokumente\hhhh.txt
+   Compressing: C:\DVBuild\Build\payload\Originale\Dokumente\jjj.txt
+   Compressing: C:\DVBuild\Build\payload\Originale\Dokumente\manus ai -DartVision NEO_ schneller zu einer belastbaren Erkennung.md
+   Compressing: C:\DVBuild\Build\payload\Originale\FieldLab\DartVision-Field-Lab-1.1.0-portable.exe
+   Compressing: C:\DVBuild\Build\payload\Originale\Trainer\artvision-neo-trainer--master.zip
+   Compressing: C:\DVBuild\Build\payload\Originale\Training\DartVision-NEO-Training-02-Szenenfilm.zip
+   Compressing: C:\DVBuild\Build\payload\Originale\Training\DartVision-NEO-Training-Raster-Wertungsflaeche_2mm.zip
+   Compressing: C:\DVBuild\Build\payload\Trainer\.gitignore
+   Compressing: C:\DVBuild\Build\payload\Trainer\demo-simulation.png
+   Compressing: C:\DVBuild\Build\payload\Trainer\README.md
+   Compressing: C:\DVBuild\Build\payload\Trainer\requirements.txt
+   Compressing: C:\DVBuild\Build\payload\Trainer\run.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\samples\make_sample.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\samples\sample-board.png
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_background.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_board.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_cache.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_dataset.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_detector.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_entry.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_homography.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_quality.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_replay.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_scoring.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_scoring_stress.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_simulation.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tests\test_ultimate_regressions.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tools\build_all.bat
+   Compressing: C:\DVBuild\Build\payload\Trainer\tools\build_exe.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tools\installer.iss
+   Compressing: C:\DVBuild\Build\payload\Trainer\tools\live_demo.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\tools\release_check.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\app.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\background.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\board.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\cache.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\dataset.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\detector.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\gui.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\homography.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\quality.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\render.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\replay.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\scoring.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\simulation.py
+   Compressing: C:\DVBuild\Build\payload\Trainer\trainer\__init__.py
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-console-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-datetime-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-debug-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-errorhandling-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-fibers-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-fibers-l1-1-1.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-file-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-file-l1-2-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-file-l2-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-handle-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-heap-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-interlocked-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-kernel32-legacy-l1-1-1.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-libraryloader-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-localization-l1-2-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-memory-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-namedpipe-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-processenvironment-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-processthreads-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-processthreads-l1-1-1.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-profile-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-rtlsupport-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-string-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-synch-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-synch-l1-2-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-sysinfo-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-sysinfo-l1-2-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-timezone-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-core-util-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-conio-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-convert-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-environment-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-filesystem-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-heap-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-locale-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-math-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-private-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-process-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-runtime-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-stdio-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-string-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-time-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\api-ms-win-crt-utility-l1-1-0.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\base_library.zip
+   Compressing: C:\DVBuild\Build\payload\_internal\libcrypto-3.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\libffi-8.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\libssl-3.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\pyexpat.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\python312.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\select.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\tcl86t.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\tk86t.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\ucrtbase.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\unicodedata.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\VCRUNTIME140.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\VCRUNTIME140_1.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\zlib1.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\_asyncio.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_bz2.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_ctypes.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_decimal.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_elementtree.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_hashlib.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_lzma.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_multiprocessing.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_overlapped.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_queue.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_socket.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_ssl.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_tkinter.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_uuid.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\_wmi.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\fft\_pocketfft_umath.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\linalg\_umath_linalg.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\random\bit_generator.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\random\mtrand.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\random\_bounded_integers.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\random\_common.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\random\_generator.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\random\_mt19937.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\random\_pcg64.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\random\_philox.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\random\_sfc64.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\_core\_multiarray_tests.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy\_core\_multiarray_umath.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\DELVEWHEEL
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\entry_points.txt
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\INSTALLER
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\METADATA
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\RECORD
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\REQUESTED
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\WHEEL
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\LICENSE.txt
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\fft\pocketfft\LICENSE.md
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\linalg\lapack_lite\LICENSE.txt
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\ma\LICENSE
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\random\LICENSE.md
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\random\src\distributions\LICENSE.md
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\random\src\mt19937\LICENSE.md
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\random\src\pcg64\LICENSE.md
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\random\src\philox\LICENSE.md
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\random\src\sfc64\LICENSE.md
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\random\src\splitmix64\LICENSE.md
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\_core\include\numpy\libdivide\LICENSE.txt
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\_core\src\common\pythoncapi-compat\COPYING
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\_core\src\highway\LICENSE
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\_core\src\multiarray\dragon4_LICENSE.txt
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\_core\src\npysort\x86-simd-sort\LICENSE.md
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy-2.5.5.dist-info\licenses\numpy\_core\src\umath\svml\LICENSE
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy.libs\libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\numpy.libs\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll
+   Compressing: C:\DVBuild\Build\payload\_internal\PIL\_avif.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\PIL\_imaging.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\PIL\_imagingcms.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\PIL\_imagingft.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\PIL\_imagingtk.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\PIL\_webp.cp312-win_amd64.pyd
+   Compressing: C:\DVBuild\Build\payload\_internal\tcl8\8.4\platform-1.0.19.tm
+   Compressing: C:\DVBuild\Build\payload\_internal\tcl8\8.4\platform\shell-1.1.4.tm
+   Compressing: C:\DVBuild\Build\payload\_internal\tcl8\8.5\msgcat-1.6.1.tm
+   Compressing: C:\DVBuild\Build\payload\_internal\tcl8\8.5\tcltest-2.5.8.tm
+   Compressing: C:\DVBuild\Build\payload\_internal\tcl8\8.6\http-2.9.8.tm
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\auto.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\clock.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\history.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\init.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\package.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\parray.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\safe.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tclIndex
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tm.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\word.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\ascii.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\big5.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cns11643.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp1250.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp1251.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp1252.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp1253.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp1254.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp1255.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp1256.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp1257.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp1258.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp437.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp737.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp775.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp850.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp852.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp855.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp857.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp860.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp861.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp862.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp863.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp864.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp865.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp866.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp869.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp874.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp932.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp936.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp949.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\cp950.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\dingbats.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\ebcdic.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\euc-cn.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\euc-jp.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\euc-kr.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\gb12345.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\gb1988.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\gb2312-raw.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\gb2312.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso2022-jp.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso2022-kr.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso2022.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-1.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-10.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-11.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-13.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-14.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-15.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-16.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-2.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-3.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-4.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-5.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-6.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-7.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-8.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\iso8859-9.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\jis0201.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\jis0208.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\jis0212.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\koi8-r.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\koi8-ru.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\koi8-t.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\koi8-u.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\ksc5601.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macCentEuro.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macCroatian.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macCyrillic.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macDingbats.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macGreek.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macIceland.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macJapan.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macRoman.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macRomania.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macThai.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macTurkish.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\macUkraine.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\shiftjis.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\symbol.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\encoding\tis-620.enc
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\http1.0\http.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\http1.0\pkgIndex.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\af.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\af_za.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ar.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ar_in.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ar_jo.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ar_lb.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ar_sy.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\be.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\bg.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\bn.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\bn_in.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ca.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\cs.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\da.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\de.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\de_at.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\de_be.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\el.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_au.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_be.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_bw.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_ca.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_gb.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_hk.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_ie.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_in.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_nz.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_ph.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_sg.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_za.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\en_zw.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\eo.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_ar.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_bo.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_cl.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_co.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_cr.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_do.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_ec.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_gt.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_hn.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_mx.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_ni.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_pa.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_pe.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_pr.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_py.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_sv.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_uy.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\es_ve.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\et.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\eu.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\eu_es.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\fa.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\fa_in.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\fa_ir.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\fi.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\fo.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\fo_fo.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\fr.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\fr_be.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\fr_ca.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\fr_ch.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ga.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ga_ie.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\gl.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\gl_es.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\gv.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\gv_gb.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\he.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\hi.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\hi_in.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\hr.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\hu.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\id.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\id_id.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\is.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\it.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\it_ch.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ja.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\kl.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\kl_gl.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ko.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\kok.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\kok_in.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ko_kr.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\kw.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\kw_gb.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\lt.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\lv.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\mk.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\mr.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\mr_in.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ms.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ms_my.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\mt.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\nb.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\nl.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\nl_be.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\nn.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\pl.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\pt.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\pt_br.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ro.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ru.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ru_ua.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\sh.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\sk.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\sl.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\sq.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\sr.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\sv.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\sw.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ta.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\ta_in.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\te.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\te_in.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\th.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\tr.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\uk.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\vi.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\zh.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\zh_cn.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\zh_hk.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\zh_sg.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\msgs\zh_tw.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\opt0.4\optparse.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\opt0.4\pkgIndex.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\CET
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\CST6CDT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Cuba
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\EET
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Egypt
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Eire
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\EST
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\EST5EDT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\GB
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\GB-Eire
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\GMT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\GMT+0
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\GMT-0
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\GMT0
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Greenwich
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Hongkong
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\HST
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Iceland
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Iran
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Israel
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Jamaica
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Japan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Kwajalein
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Libya
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\MET
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\MST
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\MST7MDT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Navajo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\NZ
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\NZ-CHAT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Poland
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Portugal
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\PRC
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\PST8PDT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\ROC
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\ROK
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Singapore
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Turkey
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\UCT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Universal
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\UTC
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\W-SU
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\WET
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Zulu
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Abidjan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Accra
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Addis_Ababa
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Algiers
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Asmara
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Asmera
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Bamako
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Bangui
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Banjul
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Bissau
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Blantyre
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Brazzaville
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Bujumbura
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Cairo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Casablanca
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Ceuta
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Conakry
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Dakar
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Dar_es_Salaam
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Djibouti
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Douala
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\El_Aaiun
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Freetown
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Gaborone
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Harare
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Johannesburg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Juba
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Kampala
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Khartoum
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Kigali
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Kinshasa
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Lagos
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Libreville
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Lome
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Luanda
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Lubumbashi
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Lusaka
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Malabo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Maputo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Maseru
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Mbabane
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Mogadishu
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Monrovia
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Nairobi
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Ndjamena
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Niamey
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Nouakchott
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Ouagadougou
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Porto-Novo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Sao_Tome
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Timbuktu
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Tripoli
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Tunis
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Africa\Windhoek
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Adak
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Anchorage
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Anguilla
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Antigua
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Araguaina
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Aruba
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Asuncion
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Atikokan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Atka
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Bahia
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Bahia_Banderas
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Barbados
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Belem
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Belize
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Blanc-Sablon
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Boa_Vista
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Bogota
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Boise
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Buenos_Aires
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Cambridge_Bay
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Campo_Grande
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Cancun
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Caracas
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Catamarca
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Cayenne
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Cayman
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Chicago
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Chihuahua
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Ciudad_Juarez
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Coral_Harbour
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Cordoba
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Costa_Rica
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Creston
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Cuiaba
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Curacao
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Danmarkshavn
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Dawson
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Dawson_Creek
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Denver
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Detroit
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Dominica
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Edmonton
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Eirunepe
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\El_Salvador
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Ensenada
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Fortaleza
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Fort_Nelson
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Fort_Wayne
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Glace_Bay
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Godthab
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Goose_Bay
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Grand_Turk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Grenada
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Guadeloupe
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Guatemala
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Guayaquil
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Guyana
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Halifax
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Havana
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Hermosillo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Indianapolis
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Inuvik
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Iqaluit
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Jamaica
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Jujuy
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Juneau
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Knox_IN
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Kralendijk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\La_Paz
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Lima
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Los_Angeles
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Louisville
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Lower_Princes
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Maceio
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Managua
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Manaus
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Marigot
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Martinique
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Matamoros
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Mazatlan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Mendoza
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Menominee
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Merida
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Metlakatla
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Mexico_City
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Miquelon
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Moncton
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Monterrey
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Montevideo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Montreal
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Montserrat
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Nassau
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\New_York
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Nipigon
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Nome
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Noronha
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Nuuk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Ojinaga
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Panama
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Pangnirtung
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Paramaribo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Phoenix
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Port-au-Prince
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Porto_Acre
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Porto_Velho
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Port_of_Spain
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Puerto_Rico
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Punta_Arenas
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Rainy_River
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Rankin_Inlet
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Recife
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Regina
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Resolute
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Rio_Branco
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Rosario
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Santarem
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Santa_Isabel
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Santiago
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Santo_Domingo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Sao_Paulo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Scoresbysund
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Shiprock
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Sitka
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\St_Barthelemy
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\St_Johns
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\St_Kitts
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\St_Lucia
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\St_Thomas
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\St_Vincent
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Swift_Current
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Tegucigalpa
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Thule
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Thunder_Bay
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Tijuana
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Toronto
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Tortola
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Vancouver
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Virgin
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Whitehorse
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Winnipeg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Yakutat
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Yellowknife
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\Buenos_Aires
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\Catamarca
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\ComodRivadavia
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\Cordoba
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\Jujuy
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\La_Rioja
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\Mendoza
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\Rio_Gallegos
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\Salta
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\San_Juan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\San_Luis
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\Tucuman
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Argentina\Ushuaia
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Indiana\Indianapolis
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Indiana\Knox
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Indiana\Marengo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Indiana\Petersburg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Indiana\Tell_City
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Indiana\Vevay
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Indiana\Vincennes
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Indiana\Winamac
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Kentucky\Louisville
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\Kentucky\Monticello
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\North_Dakota\Beulah
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\North_Dakota\Center
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\America\North_Dakota\New_Salem
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\Casey
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\Davis
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\DumontDUrville
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\Macquarie
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\Mawson
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\McMurdo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\Palmer
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\Rothera
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\South_Pole
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\Syowa
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\Troll
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Antarctica\Vostok
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Arctic\Longyearbyen
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Aden
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Almaty
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Amman
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Anadyr
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Aqtau
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Aqtobe
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Ashgabat
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Ashkhabad
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Atyrau
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Baghdad
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Bahrain
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Baku
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Bangkok
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Barnaul
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Beirut
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Bishkek
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Brunei
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Calcutta
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Chita
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Choibalsan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Chongqing
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Chungking
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Colombo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Dacca
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Damascus
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Dhaka
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Dili
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Dubai
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Dushanbe
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Famagusta
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Gaza
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Harbin
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Hebron
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Hong_Kong
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Hovd
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Ho_Chi_Minh
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Irkutsk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Istanbul
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Jakarta
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Jayapura
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Jerusalem
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Kabul
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Kamchatka
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Karachi
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Kashgar
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Kathmandu
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Katmandu
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Khandyga
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Kolkata
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Krasnoyarsk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Kuala_Lumpur
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Kuching
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Kuwait
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Macao
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Macau
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Magadan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Makassar
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Manila
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Muscat
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Nicosia
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Novokuznetsk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Novosibirsk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Omsk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Oral
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Phnom_Penh
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Pontianak
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Pyongyang
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Qatar
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Qostanay
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Qyzylorda
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Rangoon
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Riyadh
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Saigon
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Sakhalin
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Samarkand
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Seoul
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Shanghai
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Singapore
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Srednekolymsk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Taipei
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Tashkent
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Tbilisi
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Tehran
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Tel_Aviv
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Thimbu
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Thimphu
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Tokyo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Tomsk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Ujung_Pandang
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Ulaanbaatar
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Ulan_Bator
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Urumqi
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Ust-Nera
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Vientiane
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Vladivostok
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Yakutsk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Yangon
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Yekaterinburg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Asia\Yerevan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\Azores
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\Bermuda
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\Canary
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\Cape_Verde
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\Faeroe
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\Faroe
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\Jan_Mayen
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\Madeira
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\Reykjavik
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\South_Georgia
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\Stanley
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Atlantic\St_Helena
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\ACT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Adelaide
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Brisbane
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Broken_Hill
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Canberra
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Currie
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Darwin
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Eucla
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Hobart
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\LHI
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Lindeman
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Lord_Howe
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Melbourne
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\North
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\NSW
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Perth
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Queensland
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\South
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Sydney
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Tasmania
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Victoria
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\West
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Australia\Yancowinna
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Brazil\Acre
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Brazil\DeNoronha
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Brazil\East
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Brazil\West
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Canada\Atlantic
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Canada\Central
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Canada\Eastern
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Canada\Mountain
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Canada\Newfoundland
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Canada\Pacific
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Canada\Saskatchewan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Canada\Yukon
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Chile\Continental
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Chile\EasterIsland
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+0
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+1
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+10
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+11
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+12
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+2
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+3
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+4
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+5
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+6
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+7
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+8
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT+9
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-0
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-1
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-10
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-11
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-12
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-13
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-14
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-2
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-3
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-4
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-5
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-6
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-7
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-8
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT-9
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\GMT0
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\Greenwich
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\UCT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\Universal
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\UTC
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Etc\Zulu
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Amsterdam
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Andorra
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Astrakhan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Athens
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Belfast
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Belgrade
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Berlin
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Bratislava
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Brussels
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Bucharest
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Budapest
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Busingen
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Chisinau
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Copenhagen
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Dublin
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Gibraltar
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Guernsey
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Helsinki
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Isle_of_Man
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Istanbul
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Jersey
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Kaliningrad
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Kiev
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Kirov
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Kyiv
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Lisbon
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Ljubljana
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\London
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Luxembourg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Madrid
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Malta
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Mariehamn
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Minsk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Monaco
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Moscow
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Nicosia
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Oslo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Paris
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Podgorica
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Prague
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Riga
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Rome
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Samara
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\San_Marino
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Sarajevo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Saratov
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Simferopol
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Skopje
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Sofia
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Stockholm
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Tallinn
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Tirane
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Tiraspol
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Ulyanovsk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Uzhgorod
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Vaduz
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Vatican
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Vienna
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Vilnius
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Volgograd
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Warsaw
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Zagreb
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Zaporozhye
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Europe\Zurich
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Indian\Antananarivo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Indian\Chagos
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Indian\Christmas
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Indian\Cocos
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Indian\Comoro
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Indian\Kerguelen
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Indian\Mahe
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Indian\Maldives
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Indian\Mauritius
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Indian\Mayotte
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Indian\Reunion
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Mexico\BajaNorte
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Mexico\BajaSur
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Mexico\General
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Apia
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Auckland
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Bougainville
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Chatham
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Chuuk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Easter
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Efate
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Enderbury
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Fakaofo
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Fiji
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Funafuti
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Galapagos
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Gambier
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Guadalcanal
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Guam
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Honolulu
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Johnston
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Kanton
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Kiritimati
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Kosrae
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Kwajalein
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Majuro
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Marquesas
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Midway
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Nauru
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Niue
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Norfolk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Noumea
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Pago_Pago
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Palau
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Pitcairn
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Pohnpei
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Ponape
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Port_Moresby
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Rarotonga
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Saipan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Samoa
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Tahiti
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Tarawa
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Tongatapu
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Truk
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Wake
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Wallis
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\Pacific\Yap
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\AST4
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\AST4ADT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\CST6
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\CST6CDT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\EST5
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\EST5EDT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\HST10
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\MST7
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\MST7MDT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\PST8
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\PST8PDT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\YST9
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\SystemV\YST9YDT
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\Alaska
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\Aleutian
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\Arizona
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\Central
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\East-Indiana
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\Eastern
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\Hawaii
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\Indiana-Starke
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\Michigan
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\Mountain
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\Pacific
+   Compressing: C:\DVBuild\Build\payload\_internal\_tcl_data\tzdata\US\Samoa
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\bgerror.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\button.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\choosedir.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\clrpick.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\comdlg.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\console.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\dialog.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\entry.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\focus.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\fontchooser.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\iconlist.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\icons.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\license.terms
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\listbox.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\megawidget.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\menu.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\mkpsenc.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgbox.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\obsolete.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\optMenu.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\palette.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\panedwindow.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\pkgIndex.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\safetk.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\scale.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\scrlbar.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\spinbox.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\tclIndex
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\tearoff.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\text.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\tk.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\tkfbox.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\unsupported.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\xmfbox.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\logo.eps
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\logo100.gif
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\logo64.gif
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\logoLarge.gif
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\logoMed.gif
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\pwrdLogo.eps
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\pwrdLogo100.gif
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\pwrdLogo150.gif
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\pwrdLogo175.gif
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\pwrdLogo200.gif
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\pwrdLogo75.gif
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\README
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\images\tai-ku.gif
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\cs.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\da.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\de.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\el.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\en.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\en_gb.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\eo.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\es.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\fi.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\fr.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\hu.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\it.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\nl.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\pl.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\pt.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\ru.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\sv.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\msgs\zh_cn.msg
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\altTheme.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\aquaTheme.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\button.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\clamTheme.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\classicTheme.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\combobox.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\cursors.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\defaults.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\entry.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\fonts.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\menubutton.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\notebook.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\panedwindow.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\progress.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\scale.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\scrollbar.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\sizegrip.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\spinbox.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\treeview.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\ttk.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\utils.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\vistaTheme.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\winTheme.tcl
+   Compressing: C:\DVBuild\Build\payload\_internal\_tk_data\ttk\xpTheme.tcl
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+
+Successful compile (121,687 sec). Resulting Setup program filename is:
+C:\DVBuild\Output\DartVision-NEO-Ultimate-Setup.exe
+
+FERTIG: C:\DVBuild\Output\DartVision-NEO-Ultimate-Setup.exe
+EXITCODE=0

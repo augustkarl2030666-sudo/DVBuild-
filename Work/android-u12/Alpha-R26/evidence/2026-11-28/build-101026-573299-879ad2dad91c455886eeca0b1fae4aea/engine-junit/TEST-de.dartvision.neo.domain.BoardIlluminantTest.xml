@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.BoardIlluminantTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:36.439Z" hostname="DESKTOP-NTBKNUV" time="0.078">
+  <properties/>
+  <testcase name="estimatesConsistentChromaticCastFromDistributedBrightFaces" classname="de.dartvision.neo.domain.BoardIlluminantTest" time="0.054"/>
+  <testcase name="leavesNeutralAndInconsistentLightingOutOfTheCorrectionPath" classname="de.dartvision.neo.domain.BoardIlluminantTest" time="0.023"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

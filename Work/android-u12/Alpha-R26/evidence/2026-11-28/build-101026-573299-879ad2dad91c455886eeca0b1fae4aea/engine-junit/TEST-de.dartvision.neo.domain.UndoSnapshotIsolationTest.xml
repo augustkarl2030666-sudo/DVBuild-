@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.UndoSnapshotIsolationTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:42.863Z" hostname="DESKTOP-NTBKNUV" time="0.026">
+  <properties/>
+  <testcase name="importedNestedCollectionsCannotChangeHistory" classname="de.dartvision.neo.domain.UndoSnapshotIsolationTest" time="0.001"/>
+  <testcase name="allModesAndPlayerCountsRoundTrip" classname="de.dartvision.neo.domain.UndoSnapshotIsolationTest" time="0.024"/>
+  <testcase name="invalidHistoryDoesNotReplacePreviouslyValidHistory" classname="de.dartvision.neo.domain.UndoSnapshotIsolationTest" time="0.0"/>
+  <testcase name="exportedRingSetCannotChangeHistory" classname="de.dartvision.neo.domain.UndoSnapshotIsolationTest" time="0.001"/>
+  <testcase name="exportedNestedCollectionsCannotChangeHistory" classname="de.dartvision.neo.domain.UndoSnapshotIsolationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

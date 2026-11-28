@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "kind": "board-replay-dataset",
+  "dataset_id": "8f6e6a01-45c8-54b3-8bda-ec83c1f7a705",
+  "experiment": {
+    "id": "owned-fixture-v1-two-pixel-half-box",
+    "max_error_px": 2.0,
+    "min_box_iou": 0.5
+  },
+  "samples": [
+    {
+      "capture_dir": "captures/capture-f36c8273-aabc-522c-a4b2-6b47906366a7",
+      "annotation": "labels/f36c8273-aabc-522c-a4b2-6b47906366a7.json",
+      "annotation_sha256": "66f0939eb27af9e4c9f22019d06eaf909d6f532f859273cc02862c65b152e70e",
+      "split": "test",
+      "groups": {
+        "room": "owned-scene-family-v1",
+        "camera": "owned-renderer-v1",
+        "board": "owned-pattern-v1"
+      }
+    },
+    {
+      "capture_dir": "captures/capture-a8a61921-c17e-5c30-9ef0-d6c381ea2f12",
+      "annotation": "labels/a8a61921-c17e-5c30-9ef0-d6c381ea2f12.json",
+      "annotation_sha256": "4eb4ebb9cc27a2f9ce82b5de4cf926e96a7f6c6963acbf3b88ce8a6a7727a334",
+      "split": "test",
+      "groups": {
+        "room": "owned-scene-family-v1",
+        "camera": "owned-renderer-v1",
+        "board": "owned-pattern-v1"
+      }
+    },
+    {
+      "capture_dir": "captures/capture-e82317a7-80a8-5d9a-9989-e8b5f6685b0e",
+      "annotation": "labels/e82317a7-80a8-5d9a-9989-e8b5f6685b0e.json",
+      "annotation_sha256": "5877fa4cec55cf01ddeb5165ca8087cd6aae77b877858578bb2bd95d8967a629",
+      "split": "test",
+      "groups": {
+        "room": "owned-scene-family-v1",
+        "camera": "owned-renderer-v1",
+        "board": "owned-pattern-v1"
+      }
+    },
+    {
+      "capture_dir": "captures/capture-081b9026-34ae-5bba-83f6-8667542f41f1",
+      "annotation": "labels/081b9026-34ae-5bba-83f6-8667542f41f1.json",
+      "annotation_sha256": "bd72cb7450d7aa7f2caa655aa3f5aaaa12db7a01281992dc9f346c176f1ba7bf",
+      "split": "test",
+      "groups": {
+        "room": "owned-scene-family-v1",
+        "camera": "owned-renderer-v1",
+        "board": "owned-pattern-v1"
+      }
+    },
+    {
+      "capture_dir": "captures/capture-5ec54e77-6b92-44b9-83fb-89a60b45fd42",
+      "annotation": "labels/5ec54e77-6b92-44b9-83fb-89a60b45fd42.json",
+      "annotation_sha256": "e768883b540f53024fd614bf5accb62e585af35545850b399be2a8d998da4804",
+      "split": "test",
+      "groups": {
+        "room": "avd-api36-color-pattern",
+        "camera": "avd-emulated-camera-v1",
+        "board": "no-board-virtual-scene"
+      }
+    }
+  ]
+}

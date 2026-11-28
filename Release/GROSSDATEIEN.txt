@@ -1,0 +1,9 @@
+# Grossdateien
+
+GitHub lehnt eine einzelne Git-Datei über 100 MB ab. Diese fünf eindeutigen Lieferdateien werden als Release-Anhänge hochgeladen. Kopien unter Build\payload und Bau-Caches bleiben lokal.
+
+fc82a0d0d0d7f8b660ab149eeebf6960431c6e1600a98b2879a244c46dc96de9  708044041  DartVision-NEO-Ultimate-Setup.exe
+2e757ec7e30ba837f1869748342d5193a94f2467b1bdf7d1b34b494c1fe725ba  278626571  DartVision-NEO-Projektstand-2026-11-27.zip
+48963b273559ff111998ef1bdd3fb318b315a7cedb54300ab14dc1c0edea25a0  151815494  DartVision-NEO-Training-Raster-Wertungsflaeche_2mm.zip
+4d308b7e79b906b2ca47098b2b25e308051e583a164277239120e9401cc58e30  151815288  Wertungsflaeche_2mm.mp4
+d3cc4b633fe3affc943860189b79c0bd0b8dd0490022b896ad362419337273de  159250585  DartVision-NEO-0.1-debug.apk

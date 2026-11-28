@@ -1,0 +1,12 @@
+DARTVISION NEO ULTIMATE – EINZELPAKET MIT PROMPT-LOOP
+
+Die vollständige 767-MiB-ZIP konnte nicht über den Chat bereitgestellt werden. Dieses Paket enthält den Build, Trainer, HTML, Simulationen, Forschung, Prompt und 18 Originaldateien. Fünf große Originale und zwei daraus abgeleitete MP4s werden lokal ergänzt.
+
+1. ZIP nach C:\DVBuild (neuer Ordner) entpacken.
+2. Python 3.12/3.13 x64 und Inno Setup 6 installieren, falls fehlend.
+3. ALLES-IN-EINE-ZIP.bat starten; den Ordner der Originaldateien angeben. Der Import prüft die Originale und entpackt die Filme. Bei Erfolg entsteht die vollständige Gesamt-ZIP neben dem Arbeitsordner.
+4. PROMPT-LOOP-CODEX.md öffnen und vollständig an Codex übergeben.
+5. BUILD-UND-SETUP.bat starten; Output\DartVision-NEO-Ultimate-Setup.exe wird auf Windows gebaut.
+6. Docs\START-HIER.html öffnen.
+
+Fehlende große Originale: siehe Evidence/originale-inventar.json. Bei fehlenden oder veränderten Dateien bricht der Import ab. Keine echte Windows-/Modell-/Hardwareabnahme in dieser Umgebung.

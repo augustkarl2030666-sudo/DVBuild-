@@ -1,0 +1,6 @@
+KOMPAKTPAKET
+1. Alles nach C:\DVBuild entpacken.
+2. Python 3.12 x64 und Inno Setup 6 installieren.
+3. ORIGINALE-IMPORTIEREN.bat starten. Als Ordner den Speicherort deiner Originalarchive eingeben.
+4. Erst nach vollstaendigem Import BUILD-UND-SETUP.bat starten.
+Die grossen Originale werden lokal uebernommen, die beiden MP4s daraus extrahiert.

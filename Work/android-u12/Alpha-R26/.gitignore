@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+__pycache__/
+.local-tools/
+.idea/
+local.properties
+**/build/
+*.iml
+*.apk
+*.aab
+*.keystore
+*.jks
+
+.recovery-operation.lock
+.recovery-operation.pending.json

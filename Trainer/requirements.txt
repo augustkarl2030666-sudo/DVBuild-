@@ -1,0 +1,12 @@
+# Core (Laufzeit)
+numpy>=2.0,<3
+pillow>=10.4,<14
+
+# Optional: bessere Board-Erkennung (wird automatisch genutzt, wenn installiert)
+# opencv-python>=4.10
+
+# Build (nur für die EXE-Erzeugung unter Windows)
+pyinstaller>=6.21,<9
+pytest>=8
+
+pyflakes>=3,<4

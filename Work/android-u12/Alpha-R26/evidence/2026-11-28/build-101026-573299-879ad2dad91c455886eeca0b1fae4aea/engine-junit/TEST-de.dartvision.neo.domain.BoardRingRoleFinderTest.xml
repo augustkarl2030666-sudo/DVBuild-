@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.BoardRingRoleFinderTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:37.192Z" hostname="DESKTOP-NTBKNUV" time="0.34">
+  <properties/>
+  <testcase name="finerBandColorsFillUnknownSamplesButDoNotOverrideContradictions" classname="de.dartvision.neo.domain.BoardRingRoleFinderTest" time="0.265"/>
+  <testcase name="verifiesBothColorBandsAndMeasuresBullTransitionsInTheSamePlane" classname="de.dartvision.neo.domain.BoardRingRoleFinderTest" time="0.024"/>
+  <testcase name="contradictoryColorsAndMissingBullRemainSeparateRejections" classname="de.dartvision.neo.domain.BoardRingRoleFinderTest" time="0.05"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

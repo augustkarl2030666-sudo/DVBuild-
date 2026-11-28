@@ -1,0 +1,33 @@
+# ADR008 – Pixelbasierter Farbring-Kandidat im gemeinsamen Vision-Pfad
+
+23.11.2026, auf Forschungs-/Produktvertrag22.11.2026 aufgebaut. Produktziel unverändert: echte autonome Dartwertung ohne verpflichtende Handkalibrierung. Diese Stufe lokalisiert vorläufige Ringmerkmale, keine Sektoren, Dartspitzen oder Punkte.
+
+## Quelle und Werkzeugentscheidung
+
+[OpenCV Android-Bezugswege](https://opencv.org/opencv4android-usage-models/) und [offizielle Android-Anleitung](https://docs.opencv.org/4.11.0/d5/df8/tutorial_dev_with_OCV_on_Android.html) dokumentieren das vom OpenCV-Team veröffentlichte Maven-AAR und die lokale native Initialisierung. Gepinnt org.opencv:opencv4.14.0; POM nennt Apache-2.0. Die [Maven-Veröffentlichung](https://repo.maven.apache.org/maven2/org/opencv/opencv/4.14.0/) liefert die geprüften SHA256-Sidecars. AAR123380341B, SHA2566d11b40f6a54113dafe8540b1237b637193cb21e83deb11bc53d6757d35d494d; POM84229e927bea328a98e3f883ccd39bd1f7f86c4902160dbeef0e405a895f1bcd. Keine Modellgewichte, Konten oder Cloud-Inferenz.
+
+[OpenCV Formanalyse](https://docs.opencv.org/4.x/d3/dc0/group__imgproc__shape.html) beschreibt Konturhierarchie und AMS-Ellipsenanpassung. Verwendet werden HSV-Masken, lokale Morphologie, RETR_TREE und fitEllipseAMS. Allein eine Ellipse beweist keine Scheibe. Zwei getrennte verschachtelte farbige Annuli, geschlossene Konturen, Abstände/Flächenverhältnisse, Residuen, Größen-/Randgrenzen und beide Farben liefern lediglich einen Kandidaten. Mehrere getrennte Kandidaten bleiben AMBIGUOUS.
+
+## Integrität, Lizenz und Android-Paket
+
+tools/opencv.lock.properties und opencv-notices.lock.json pinnen Quelle/Version/SHA. prepare_opencv.py prüft zuerst POM-Identität und Lizenz, danach alle Bytes vor Verwendung. Falsche/unterbrochene Downloads werden erhalten und abgewiesen. Cache ausschließlich .local-tools/opencv. Das App-Gradleskript prüft den AAR-SHA erneut **vor** Auflösung des lokalen Datei-AARs. Der vorhandene Kotlin2.2.21-Pfad bleibt erhalten; das POM nennt zusätzlich das ältere kotlin-stdlib-jdk8, dessen Laufzeitkompatibilität durch tatsächliche Kompilierung/native Tests geprüft wird.
+
+Unveränderte OpenCV-Lizenz und52 gepinnte Upstream-/LLVM-libc++-/SDK-Lizenz-/Notice-Dateien werden als App-Assets mitgeführt. Nach nativem BuildInfo-Befund wurden auch die im AAR enthaltenen Intel-IPP-, ADE-, TBB- und ITT-Komponenten berücksichtigt. Das offizielle319074395B-Android-SDK-ZIP mit SHA e8cfaf2e51f2e2127a6ede91718d1ef7587f8b6e62db922816e7c33a1f1116a7 liefert33 zusätzliche Originalhinweise. Intel-IPP verwendet die Intel Simplified Software License mit Bedingungen für unveränderte Binärweitergabe; nicht pauschal als Apache-Software ausgeben. ITT-BSD-Bedingungen und die im SDK enthaltene alternative GPL-Datei werden unverändert mitgeführt. Dateiquellen/Hashes sind dokumentiert; dies ist noch kein vollständiger Release-SBOM-/Lizenzabschluss für das Gesamtprodukt. Hashgebundene Bild-/JSON-Fixtures und Lizenztexte sind per .gitattributes gegen Zeilenendenkonvertierung geschützt. Nur eigene Raster und ein künstliches Emulator-Farbmuster wurden als Android-Testassets aufgenommen, keine Personen-/Gerätefotos.
+
+Ein sauberer Checkout benötigt das große SDK-ZIP nicht erneut: Die gepinnten, versionierten Originalhinweise werden nach SHA-Prüfung in den leeren Projektcache übernommen. Der echte Preflight wurde hierfür in einer isolierten Projekt-Testwurzel mit unveränderten ursprünglichen Artefaktbytes und blockiertem Netzwerk ausgeführt:52 Notice-Dateien wiederhergestellt, ursprünglicher AAR-Hash unverändert. Neue/fehlende SDK-Hinweise werden niemals ungeprüft ersetzt. APK-Neubau und finale native Regression berücksichtigen die vervollständigten Assets.
+
+OpenCV-Manifest bringt ACCESS_NETWORK_STATE ein; es wird im eigenen Manifest entfernt. Der Build prüft das **gepackte** Paket auf unerwartete Netzwerk-, Audio- und Speicherrechte. initLocal verwendet die enthaltenen nativen Bibliotheken, keinen OpenCV-Manager-/Onlinedownload. 64-Bit-ELF-LOAD-Ausrichtung und APK-ZIP-Ausrichtung werden auf16KiB geprüft. Das ersetzt keinen16KiB-Gerätelauf. Alle4 ABIs bleiben im Debug-APK; Größe/Runtime-Last und vollständiger Release-Check bleiben messpflichtig.
+
+## Datenfluss und Grenzen
+
+CameraX kopiert auf dem eigenen Analyseexecutor jeden zehnten Frame in eine kurzlebige Bitmap, analysiert den expliziten Crop bei maximal320Pixeln Kantenlänge und gibt nur unveränderliche Frame-/Kandidatenwerte weiter. Ohne Diagnose-Einwilligung werden keine Bilder gespeichert. Bei bestätigter Aufnahme wird dieselbe private Bitmap nach Analyse/Proxy-Close an den getrennten Capture-Worker übergeben; sonst direkt recycelt. Keine zusätzlichen Bildschlangen.
+
+BoardObservation bleibt an Kamera, Frame, Generation, Crop, Rotation und beobachteten Zoom gekoppelt. Alte Generationen gelangen nicht an UI. Stop/Zoom/Torch/Bindung löschen alte Beobachtung/Overlay. Die kopierte PreviewProjection bildet72 Buffer-Outlinepunkte in Viewkoordinaten ab; alle müssen gültig sein. Eine gelbe Kandidatenkontur ändert weder Layout noch Spielstand. Profil immer UNKNOWN, orientationKnown=false, scoringReady=false; diese Rechte sind nicht als Konstruktorparameter freischaltbar. Kein Kamera-Commit in Spiel-/Scoring-Engine.
+
+Farb-/Ringparameter sind geometrische Heuristiken und Coverage-Zähler, keine kalibrierte Modellwahrscheinlichkeit. Das Verfahren hat Grenzen bei Licht, Drahtlücken, Verdeckung, starker Perspektive und nichtfarbigen Profilen. Die universelle Produktanforderung bleibt; weitere Bildmodelle/Orientierungsbelege und reale unabhängige Daten sind nötig. Aus dem Winkel der Bildellipse darf niemals die D20-Orientierung abgeleitet werden.
+
+## Reproduzierter Perspektivfehler
+
+Erster native Test liefert frontal einen Kandidaten, verwirft die perspektivische Fixture. Diagnosen: äußere Kontur sehr gute Ellipsenresiduen, aber feste skalierte Abtastung nur45/72 Farbpunkte, Coverage0,625 unter unveränderter0,65-Schwelle. Inner-/Außenkanten sind unter Perspektive unterschiedliche Koniken und haben unterschiedliche Mittelpunkte. Die Annahme konzentrischer Skalierung war falsch.
+
+Reparatur: zweite Ellipse an tatsächlicher Lochkontur fitten, positive Strahl-/Konik-Schnittpunkte berechnen und dazwischen abtasten. Schwellen und vorhandene Perspektiv-/Negativtests bleiben unverändert. Der Testdateipfad wurde zusätzlich vom nicht schreibbaren Instrumentation-Paket in den eigenen UUID-benannten Ziel-App-Testcache korrigiert; kein Nutzerdaten-Clear. Vorherige Fehlläufe/Diagnosen bleiben unverändert in evidence/2026-11-23/board-candidate-cycle. Abschließende Test-/Replay-/Hostbelege und Restarbeit stehen im dortigen CYCLE_REPORT.md.

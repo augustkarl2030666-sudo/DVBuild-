@@ -1,0 +1,57 @@
+{
+  "type": "android-emulator",
+  "serial": "emulator-5556",
+  "started": "2026-11-27T21:18:29.392100+01:00",
+  "result": "PASS",
+  "physical_camera_test": false,
+  "physical_device_test": false,
+  "avd": "neo-api36",
+  "build_receipt": "evidence/2026-11-27/build-211521-040236-3ddf2cfb0c4b4a909a4dd1c4cf8fc939/receipt.json",
+  "apk_sha256": "5391a341226e37a95266cc340df0993d8d9445c9e3b50dc6ad9efb1e25329bdd",
+  "test_apk_sha256": "95b70eaa91cc9e663f13e8a65fbbc474ecdcc81043ecaf32bceda5ec8bf0163a",
+  "api": "36",
+  "hardware": "ranchu",
+  "virtual_camera_fixture": {
+    "path": ".local-tools/test-media/printed-reference-1502289625-emulator-framing.png",
+    "sha256": "a4f6f3486900b88a9e8b249774287496c7eeb0371e3518d4bd1107aa239a950b",
+    "kind": "image"
+  },
+  "camera_start_receipt": "evidence/2026-11-27/emulator-start-211717-447330.json",
+  "verified_launcher_pid": 11660,
+  "virtual_camera_permission_granted": true,
+  "instrumentation": {
+    "tests": [
+      {
+        "id": "de.dartvision.neo.CameraFrameDeviceTest#cameraImageFixtureProducesAStableLiveGeometryAndPreviewProjection",
+        "status": "PASS",
+        "code": 0,
+        "current": 1
+      }
+    ],
+    "counts": {
+      "PASS": 1,
+      "FAIL": 0,
+      "ERROR": 0,
+      "SKIP": 0
+    },
+    "errors": [],
+    "proof_markers": [
+      {
+        "test": "de.dartvision.neo.CameraFrameDeviceTest#cameraImageFixtureProducesAStableLiveGeometryAndPreviewProjection",
+        "key": "neoLiveCameraProof",
+        "value": "a4f6f3486900b88a9e8b249774287496c7eeb0371e3518d4bd1107aa239a950b"
+      }
+    ],
+    "declared_counts": [
+      1
+    ],
+    "final_codes": [
+      "-1"
+    ],
+    "summary_counts": [
+      1
+    ]
+  },
+  "tests": 1,
+  "finished": "2026-11-27T21:18:57.964120+01:00"
+}

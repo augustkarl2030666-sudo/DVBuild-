@@ -1,0 +1,5 @@
+numpy>=2.0,<3
+pillow>=10.4,<14
+pyinstaller>=6.11,<9
+pytest>=8,<10
+pyflakes>=3,<4

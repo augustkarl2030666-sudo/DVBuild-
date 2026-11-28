@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "kind": "local-diagnostic-capture",
+  "capture_id": "a8a61921-c17e-5c30-9ef0-d6c381ea2f12",
+  "capture_group_id": "df97a909-f5d5-5cca-9713-ebc5e14d5c74",
+  "captured_at_utc": "2026-11-22T23:05:06.587629+00:00",
+  "source_kind": "synthetic-test",
+  "consent_local_diagnostic": true,
+  "pixel_origin": "imageproxy-buffer-unrotated",
+  "image_file": "image.png",
+  "image_sha256": "39e06298b63dea6be51835e5ac12c271ef5afe47346013b4f52bf890c2604fa6",
+  "image_bytes": 3371,
+  "width": 320,
+  "height": 240,
+  "rotation_degrees": 90,
+  "crop": {
+    "left": 0,
+    "top": 0,
+    "right": 320,
+    "bottom": 240
+  },
+  "camera_id": "owned-renderer-v1",
+  "timestamp_ns": 2,
+  "frame_id": 2,
+  "generation_id": 1,
+  "zoom_state_ratio": null,
+  "board_profile": "UNKNOWN",
+  "annotation_status": "UNLABELLED",
+  "split_group": null,
+  "training_permitted": false,
+  "physical_validation_proof": false
+}

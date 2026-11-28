@@ -1,0 +1,31 @@
+{
+  "type": "device",
+  "result": "SIGNED_UPDATE_AND_SAME_GAME",
+  "device_model": "SM-A556B",
+  "api": "36",
+  "checked_at": "2026-11-27T19:07:14.289478+00:00",
+  "app_id": "de.dartvision.neo.dev",
+  "previous_apk_sha256": "972a42a830eb44bfc3803ed32efc1bf6b41b7ca7bc3fc58d37233616ad1db401",
+  "apk_sha256": "ae225503f026fbbf2225a7b86c6be105ab9f8adcb7fb56e8380544faea515eca",
+  "test_apk_sha256": "a58de5121730f1572e3916ef47a9b70def76dbaf20273d7b4a37ca057f061797",
+  "build_receipt": "evidence/2026-11-27/build-200009-144199-6b217a2e0b1c4c7590f09b37573d7397/receipt.json",
+  "signer_sha256": "e1f5bce2bc024dd78dc9337811c47eeae67ed195e010439a135a4de140501b49",
+  "selected_test_scores": [
+    "1501",
+    "1501"
+  ],
+  "prior_ui_game_state_equal": true,
+  "reopened_setup_in_same_game": true,
+  "zoom_control_invoked": true,
+  "actual_setup_zoom_before": 1.0,
+  "actual_setup_zoom_after": 1.25,
+  "actual_game_zoom": 1.25,
+  "shared_camera_indicators_visible": true,
+  "camera_client_active": true,
+  "autofocus_log": [
+    "11-27 20:06:45.828  7849  7849 D NeoFocus: autofocus boardTarget=false successful=true",
+    "11-27 20:07:04.198  7849  7849 D NeoFocus: autofocus boardTarget=false successful=true",
+    "11-27 20:07:10.962  7849  7849 D NeoFocus: autofocus boardTarget=false successful=true"
+  ],
+  "physical_board_geometry_validated": false
+}

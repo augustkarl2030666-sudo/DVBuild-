@@ -1,0 +1,32 @@
+{
+  "kind": "physical-a55-user-requested-screenshot",
+  "capture": "single-frame-from-live-screen-stream",
+  "taken_at": "2026-11-27T20:15:23.436391+00:00",
+  "model": "SM-A556B",
+  "frames_observed": 1,
+  "screen_px": [
+    1170,
+    540
+  ],
+  "screenshot_local_path": ".local-tools/test-media/a55-kalibrierung-alles-gruen-20261127-211523-363223.png",
+  "sha256": "a94816b3f4848ae12043f88e20282fbb1600891ebdcd8b05ca1c6b831392084b",
+  "green_samples_by_label": [
+    260,
+    236,
+    156,
+    192
+  ],
+  "green_overlay_caption_pixels": 359,
+  "apk_sha256": "98e2d20052772615212e52afb4776fd2bd9f84c2cbb9c3696e249a8ad13e04d9",
+  "zoom_displayed": 4.0,
+  "visually_checked": true,
+  "physical_standard_board": false,
+  "states_visible": [
+    "Scheibe",
+    "Winkel",
+    "Licht",
+    "Ruhe"
+  ],
+  "overlay_text": "SCHEIBE AUSGERICHTET",
+  "calibration_duration_measured": false
+}

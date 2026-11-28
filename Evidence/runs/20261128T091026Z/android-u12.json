@@ -1,0 +1,18 @@
+{
+  "result": "PARTIAL",
+  "source_zip": "Originale/Android/DartVision-NEO-Projektstand-2026-11-27.zip",
+  "work_copy": "C:\\DVBuild\\Work\\android-u12\\Alpha-R26",
+  "extracted_files": 450,
+  "build_exit_code": 0,
+  "receipt": "C:\\DVBuild\\Work\\android-u12\\Alpha-R26\\evidence\\2026-11-28\\build-101026-573299-879ad2dad91c455886eeca0b1fae4aea\\receipt.json",
+  "engine_junit": {"tests": 203, "failures": 0, "errors": 0, "skipped": 0},
+  "app_unit_tests": "NO_SOURCE",
+  "apk": "C:\\DVBuild\\Work\\android-u12\\Alpha-R26\\DartVision-NEO-0.1-debug.apk",
+  "apk_bytes": 159250585,
+  "apk_sha256": "d3cc4b633fe3affc943860189b79c0bd0b8dd0490022b896ad362419337273de",
+  "test_apk_sha256": "cc3b42e1dbb07bfc6c383dab556b61515f2953ef44e75ce7463f41b69b3a6644",
+  "application_id": "de.dartvision.neo.dev",
+  "hardware_validated": false,
+  "emulator_run": false,
+  "device_attached": false
+}

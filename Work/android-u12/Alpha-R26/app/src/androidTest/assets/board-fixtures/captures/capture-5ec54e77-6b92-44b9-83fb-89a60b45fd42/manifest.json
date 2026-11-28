@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "kind": "local-diagnostic-capture",
+  "capture_id": "5ec54e77-6b92-44b9-83fb-89a60b45fd42",
+  "capture_group_id": "bda705f4-6439-4dfb-9798-9aaeba3fc3a8",
+  "captured_at_utc": "2026-11-22T22:46:23.782563Z",
+  "source_kind": "android-emulator",
+  "consent_local_diagnostic": true,
+  "pixel_origin": "imageproxy-buffer-unrotated",
+  "image_file": "image.png",
+  "image_sha256": "cdaed3988c4d389214ebd65d80e11495992f83244d123d1b294f7ee66bc4d88a",
+  "image_bytes": 2891,
+  "width": 640,
+  "height": 480,
+  "rotation_degrees": 90,
+  "crop": {
+    "left": 0,
+    "top": 0,
+    "right": 640,
+    "bottom": 480
+  },
+  "camera_id": "1",
+  "timestamp_ns": 64734394360,
+  "frame_id": 2,
+  "generation_id": 8,
+  "zoom_state_ratio": 1,
+  "board_profile": "UNKNOWN",
+  "annotation_status": "UNLABELLED",
+  "split_group": null,
+  "training_permitted": false,
+  "physical_validation_proof": false
+}

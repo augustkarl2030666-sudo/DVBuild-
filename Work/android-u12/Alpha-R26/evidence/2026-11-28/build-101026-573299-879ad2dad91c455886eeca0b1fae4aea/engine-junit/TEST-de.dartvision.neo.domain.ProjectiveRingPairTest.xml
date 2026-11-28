@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.ProjectiveRingPairTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:38.724Z" hostname="DESKTOP-NTBKNUV" time="0.176">
+  <properties/>
+  <testcase name="continuousBoundDetectsARejectedDenominatorBetweenOutlineVertices" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.0"/>
+  <testcase name="nestedEllipsesWithDifferentShapeDoNotPretendToBeConcentricCircles" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.007"/>
+  <testcase name="commonProjectiveCirclesRecoverAnUnorientedRelativeMetric" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.014"/>
+  <testcase name="middleEdgesCanInvalidateAValidExtremalPair" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.022"/>
+  <testcase name="orderTranslationAndUniformScaleCannotChangeConsistency" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.015"/>
+  <testcase name="locallyCompatiblePairsCanFailTheSharedModel" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.003"/>
+  <testcase name="wrongIndependentCenterAndOffsetRingsAreRejected" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.015"/>
+  <testcase name="resultCannotGrantRingIdentityOrCalibratedScoring" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.026"/>
+  <testcase name="fourOrderedBandEdgesFitOneProjectionFromTheIndependentCenter" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.021"/>
+  <testcase name="duplicateEdgesOutsideCentersAndNonfiniteInputsFailClosed" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.01"/>
+  <testcase name="minimumDenominatorMatchesContinuousProjectiveCircle" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.01"/>
+  <testcase name="reversedAndDuplicateBandEdgesCannotPass" classname="de.dartvision.neo.domain.ProjectiveRingPairTest" time="0.033"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

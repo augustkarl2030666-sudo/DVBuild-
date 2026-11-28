@@ -1,0 +1,29 @@
+{
+  "run_id": "20261128T085147Z",
+  "closing_note": "Windows-Setup gebaut am 28.11.2026. Installer nicht gestartet. Release bleibt ROT.",
+  "root": "C:\\DVBuild",
+  "gate": "U16",
+  "release": "ROT",
+  "next": "Besitzer startet Output\\DartVision-NEO-Ultimate-Setup.exe selbst und wählt einen neuen, leeren Ordner. Modell und Geräteabnahme bleiben blockiert. Android-JVM und Debug-APK sind belegt, Emulator und A55 nicht.",
+  "snapshot": "Evidence/runs/20261128T080225Z/snapshot-before",
+  "setup_exe": "Output/DartVision-NEO-Ultimate-Setup.exe",
+  "setup_bytes": 708044041,
+  "setup_sha256": "fc82a0d0d0d7f8b660ab149eeebf6960431c6e1600a98b2879a244c46dc96de9",
+  "build_log": "Evidence/runs/20261128T085147Z/windows-build.log",
+  "last_success": [
+    "23/23 Originale SHA-256 im Build-Lauf",
+    "pytest Trainer/tests auf Python 3.12.10: 82 passed in 19.22s",
+    "pytest Build/test_integration.py auf Python 3.12.10: 9 passed in 2.90s",
+    "PyInstaller und ISCC, Exitcode 0",
+    "Output/SHA256.txt stimmt mit der Setup-EXE überein",
+    "Android build-apk.py Exitcode 0, Engine-JVM 203/0/0/0, Debug-APK SHA-256 d3cc4b633fe3affc943860189b79c0bd0b8dd0490022b896ad362419337273de",
+    "Frühere Läufe: GUI-Smoke, Filme, 17 Replays, Edge-Anleitung"
+  ],
+  "blockers": [
+    "ONNX-Gewichte mit SHA-256 ddc167227e98365192d8864682704216d52fc1b18614c1e5c5980cd41ee93725 fehlen",
+    "Keine reale Scheibe, kein Operator, kein Gerätetest",
+    "androidTest nicht ausgeführt, kein Emulator, kein Galaxy A55",
+    "Installation nicht ausgeführt und nicht freigegeben"
+  ],
+  "resume": "Lies PROMPT-LOOP-CODEX.md und Control/STATE.json. Setup-EXE und Hash sind belegt. Starte den Installer nicht ohne neue Freigabe. Wiederhole den Build nicht ohne Codeänderung. Nächster sachlicher Schritt ist die vom Besitzer gestartete Installation in einen neuen leeren Ordner, danach Modell und Geräteabnahme."
+}

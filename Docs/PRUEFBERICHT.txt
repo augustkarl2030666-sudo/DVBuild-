@@ -1,0 +1,29 @@
+DARTVISION NEO ULTIMATE 0.1.6 – ABNAHMEBERICHT
+Stand: 28.11.2026
+
+LIEFERUMFANG
+23 Originaldateien aus der Bibliothek (inklusive der 15 ausdrücklich genannten Dateien und ergänzender Bilder/Android-Beta). Originale unverändert; SHA-256 und Größe in Evidence/originale-inventar.json. Die zwei MP4s wurden zusätzlich bytegleich entpackt, damit die HTML-Anleitung sie direkt abspielen kann.
+
+BELEGT IN DIESER UMGEBUNG (LINUX)
+- Trainer: 77 Tests bestanden, zwei Pillow-Deprecation-Warnungen. Siehe Evidence/trainer-tests-linux.log.
+- Integration: 8 Tests, einschließlich 23 Original-SHA-256, sicherer ZIP-Entpackung, 17 vollständiger Spielverläufe und bytegleicher Originalfilme. Siehe Evidence/integration-tests-linux.log.
+- Kotlin: 17/17 vollständige deterministische Partien mit unverändertem DartsCore.kt aus dem Projektstand vom 27.11.2026. Abgeleitete Spielzustände in Docs/game-scenes.js; Generator und Original-Kotlin-Datei unter Build/scenes. Keine Aussage über die Android-Kamera oder alle Regelvarianten.
+- FFprobe: beide Videos H.264, 1920 × 1080; Dauer Szenenfilm 383,4 Sekunden, Wertungsfläche 1513,4 Sekunden. Kein Tonstream in den gelieferten Dateien. Keine reale Tip-Ground-Truth daraus abgeleitet.
+- JavaScript: node --check für guide.js und game-scenes.js bestanden.
+
+NICHT ABGENOMMEN / BLOCKER
+- Browser-Laufzeittest der HTML-Anleitung konnte hier aufgrund der Browser-Administratorrichtlinie (ERR_BLOCKED_BY_ADMINISTRATOR sowohl file:// als auch localhost) nicht ausgeführt werden. Interaktion, Videoanzeige und Annotationsexport müssen unter Windows geprüft werden. Der fehlgeschlagene Testversuch steht in Evidence/html-tests-linux.log.
+- Windows-EXE und Inno-Setup-Installer wurden NICHT in dieser Linux-Umgebung erstellt, installiert oder gestartet. Der beigefügte Windows-Build erzeugt sie lokal; er stoppt bei fehlenden Originalen oder nicht bestandenen Tests. Keine Code-Signatur oder Windows-Zertifizierung.
+- Mitgeliefertes Field Lab ist eine separate Original-EXE; nicht ausgeführt und nicht sicherheitszertifiziert. Android-Originale nicht geändert.
+- Die 17 Spiele sind Replays aus echter Kotlin-Regelengine; interaktiver Python-Matchtrainer enthält 8 eigene Spielmodi. 8 Kamera-Sollabläufe sind didaktische Simulationen, keine realen Nachweise.
+- Manuelle Video-Annotation exportiert ein separates JSON-Format (PNG-Daten-URL + Pixelkoordinaten). Kein automatisches Modelltraining, keine direkte APK-/Modellintegration. Für tatsächliches Training müssen unabhängige reale Kontaktpunkte und der Android-Datenadapter validiert werden. Bekannte Sollpunkte in synthetischen Geometrieprüfungen sind kein unabhängig erkannter Tip.
+- Freigabestatus Android bleibt ROT gemäß Originaldokument. Die Windows-Zentrale ersetzt keine Hardware-/Feldabnahme.
+- Der zusätzlich genannte ChatGPT-Freigabelink konnte nicht abgerufen werden (Cache miss). Berücksichtigt wurden die im Projekt sichtbaren Anforderungen und materialisierten Anhänge.
+
+BUILD-ENTSCHEIDUNGEN
+- Drei Download-ZIPs in denselben Ordner entpacken; wegen großer Originalarchive und Videos getrennt geliefert.
+- Standardziel C:\Projekte\DartVision-NEO-Ultimate, vorhandene Ordner nicht überschreiben. Arbeitsdaten unter %USERPROFILE%\DartVision-NEO-Arbeitsdaten; Trainer-Cache unter %USERPROFILE%\.dartvision-trainer-cache.
+- Erstbuild Internet für PyPI-Abhängigkeiten; installierter Trainer offline. Python 3.12/3.13 x64, Inno Setup 6 erforderlich.
+- Vollständige Windows-Abnahme nach HTML-Checkliste durchführen. Kein Release behaupten, bevor diese bestanden ist.
+
+NACHTRAG GESAMTPAKET: Die drei ursprünglichen Downloadarchive wurden zu einer einzigen ZIP zusammengeführt. Der Master-Prompt-Loop ergänzt die vorhandenen offenen Windows-/ML-/Android-Abnahmegates; er ist kein Nachweis ihrer Erfüllung.

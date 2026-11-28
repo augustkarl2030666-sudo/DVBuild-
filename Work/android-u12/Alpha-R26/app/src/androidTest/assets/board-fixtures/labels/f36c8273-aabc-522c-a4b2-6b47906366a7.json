@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "kind": "board-annotation",
+  "capture_id": "f36c8273-aabc-522c-a4b2-6b47906366a7",
+  "image_sha256": "08f012e3f8adc1bddbe1f97557f90a5292658d7e5148e26bf8bdb59861ff8532",
+  "manifest_sha256": "5553e23a126d5f5ca4f723f1b3345fa4dfc9652f3cbca33ea0317304e90d49ba",
+  "coordinate_space": "buffer-edge-unrotated",
+  "source_kind": "synthetic-test",
+  "annotation_origin": "synthetic-generator",
+  "rights_review": "UNREVIEWED",
+  "board_state": "PRESENT",
+  "profile_id": "SYNTHETIC_STEEL20",
+  "box": [
+    75.0,
+    35.0,
+    245.0,
+    205.0
+  ],
+  "keypoints": [
+    {
+      "id": "D20_OUTER",
+      "x": 160.0,
+      "y": 35.0,
+      "visibility": "VISIBLE"
+    },
+    {
+      "id": "D6_OUTER",
+      "x": 245.0,
+      "y": 120.0,
+      "visibility": "VISIBLE"
+    },
+    {
+      "id": "D3_OUTER",
+      "x": 160.0,
+      "y": 205.0,
+      "visibility": "VISIBLE"
+    },
+    {
+      "id": "D11_OUTER",
+      "x": 75.0,
+      "y": 120.0,
+      "visibility": "VISIBLE"
+    },
+    {
+      "id": "BULL_CENTER",
+      "x": 160.0,
+      "y": 120.0,
+      "visibility": "VISIBLE"
+    }
+  ]
+}

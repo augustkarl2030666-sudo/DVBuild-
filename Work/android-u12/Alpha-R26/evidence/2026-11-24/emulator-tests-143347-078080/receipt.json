@@ -1,0 +1,18 @@
+{
+  "type": "android-emulator",
+  "serial": "emulator-5554",
+  "started": "2026-11-24T14:33:47.078080+01:00",
+  "result": "PASS",
+  "physical_camera_test": false,
+  "physical_device_test": false,
+  "avd": "neo-api36",
+  "build_receipt": "evidence/2026-11-24/build-142603-322050/receipt.json",
+  "apk_sha256": "75709cfad87485ce8b004c895d388f7350860ec9dff6721f722f29fffbfc294c",
+  "test_apk_sha256": "441bba0fdb33b1cb437032f7a3d007ba6c1eebed0c698a82cc05174a242afcf8",
+  "api": "36",
+  "hardware": "ranchu",
+  "virtual_camera_permission_granted": true,
+  "offline_speech_engine": "com.reecedunn.espeak",
+  "tests": 60,
+  "finished": "2026-11-24T14:35:23.319255+01:00"
+}

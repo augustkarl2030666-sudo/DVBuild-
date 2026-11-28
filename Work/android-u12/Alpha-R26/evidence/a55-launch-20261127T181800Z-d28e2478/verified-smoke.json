@@ -1,0 +1,27 @@
+{
+  "type": "device",
+  "result": "PASS_DEVELOPMENT_SMOKE",
+  "device_model": "SM-A556B",
+  "api": 36,
+  "app_id": "de.dartvision.neo.dev",
+  "apk_sha256": "865a5bd10a9a776d246de69173b10309f96141af698859017e8fda7b606b0d27",
+  "launch_receipt_sha256": "1f816ee693bb157d0be0beb16995ba8af5275527a4e26960672a650c0b8a7199",
+  "independent_log_sha256": "e34e8491fe279cb63a7c7a876bc180bb2f8b1e699df0561ca71d2332a1ad1d74",
+  "verified_at": "2026-11-27T19:42:14.651758+01:00",
+  "camera_permission": "GRANTED",
+  "camera_id": "0",
+  "physical_frame_status": "CAMERAX_GUIDE_STATUS",
+  "manual_score_sequence": [
+    501,
+    481,
+    481,
+    501,
+    501
+  ],
+  "process_count": 3,
+  "tts_preview": "NEW_SPEECH_AUDIO_STREAM",
+  "human_listening": "NOT_CONFIRMED",
+  "live_board_geometry": "NOT_RUN",
+  "real_throw": "NOT_RUN",
+  "release_candidate": false
+}

@@ -1,0 +1,16 @@
+# Lokale Bau-Caches. Neu erzeugt durch BUILD-UND-SETUP.bat und tools/build-apk.py.
+.venv/
+Build/payload/
+Build/pyinstaller/
+dist/
+Work/android-u12/Alpha-R26/.local-tools/
+Work/android-u12/Alpha-R26/app/build/
+**/__pycache__/
+**/.pytest_cache/
+
+# GitHub lehnt Git-Blobs über 100 MB ab. Die eindeutigen Dateien stehen als Release-Anhang.
+Output/DartVision-NEO-Ultimate-Setup.exe
+Originale/Android/DartVision-NEO-Projektstand-2026-11-27.zip
+Originale/Training/DartVision-NEO-Training-Raster-Wertungsflaeche_2mm.zip
+Docs/media/Wertungsflaeche_2mm.mp4
+Work/android-u12/Alpha-R26/DartVision-NEO-0.1-debug.apk

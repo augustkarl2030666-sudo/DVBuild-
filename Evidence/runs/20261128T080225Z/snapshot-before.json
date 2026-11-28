@@ -1,0 +1,32 @@
+[
+  {
+    "path": "Trainer/trainer/board.py",
+    "bytes": 3411,
+    "sha256": "505e536b9dc54be2653314f97b29e05e3733c95e0486297de619e2f814612e38"
+  },
+  {
+    "path": "Trainer/tests/test_board.py",
+    "bytes": 2826,
+    "sha256": "77759fce76236d3a7466efd4722893d18a343262d15dd969c2ec8823de8aa007"
+  },
+  {
+    "path": "Trainer/tests/test_background.py",
+    "bytes": 1058,
+    "sha256": "64dc91d1d46493cac8c45bb5e87019ec2b3821a21cacd6d9f27eec34f2a2ee9e"
+  },
+  {
+    "path": "Build/test_html.py",
+    "bytes": 2496,
+    "sha256": "3e1fa641f1456a282b6a66c846d61f29f50fd2244bb91339aab671ef0bcc88b2"
+  },
+  {
+    "path": "Docs/guide.js",
+    "bytes": 12014,
+    "sha256": "d59400451810d0fbb7a7d2c7fd80dbc3c041391a2a36fea2af9ed148e1b154fa"
+  },
+  {
+    "path": "Docs/START-HIER.html",
+    "bytes": 17201,
+    "sha256": "23267c8a7a1095d4e94c273820b0cd1b90aef5e01caaf955e5a723fe3996c038"
+  }
+]

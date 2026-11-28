@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "kind": "board-annotation",
+  "capture_id": "5ec54e77-6b92-44b9-83fb-89a60b45fd42",
+  "image_sha256": "cdaed3988c4d389214ebd65d80e11495992f83244d123d1b294f7ee66bc4d88a",
+  "manifest_sha256": "2049efaa1e5dc3786580d8d678d885f2d62cf1a1d5ad35bf037133ed17bc667b",
+  "coordinate_space": "buffer-edge-unrotated",
+  "source_kind": "android-emulator",
+  "annotation_origin": "human-unreviewed",
+  "rights_review": "UNREVIEWED",
+  "board_state": "ABSENT",
+  "profile_id": null,
+  "box": null,
+  "keypoints": []
+}

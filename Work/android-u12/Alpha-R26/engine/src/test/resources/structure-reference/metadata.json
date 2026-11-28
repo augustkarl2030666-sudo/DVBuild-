@@ -1,0 +1,9 @@
+{
+  "kind": "recorded-feature-development-fixture",
+  "image_sha256": "e8f542abd8801f527346d8cb83aea1157f457b26fb8205ee7fa0dc725c22e4ef",
+  "gray_sha256": "6b7f47d76be8a1c3955ec9605b157dc19cd9e0d78b0b1aeeea66181b40d23bae",
+  "lines_sha256": "74309e8d48847405a9e85d5b9127c5ee030c1371b904a7c8a0bc651e3a64178e",
+  "annotation_review": "UNLABELLED",
+  "blind_test_eligible": false,
+  "physical_validation_proof": false
+}

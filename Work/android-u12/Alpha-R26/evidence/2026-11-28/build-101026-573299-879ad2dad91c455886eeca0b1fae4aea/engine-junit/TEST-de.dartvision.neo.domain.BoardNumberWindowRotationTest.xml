@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.BoardNumberWindowRotationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:36.964Z" hostname="DESKTOP-NTBKNUV" time="0.052">
+  <properties/>
+  <testcase name="sensorRotationReorientsPrintedWindowsWithoutMovingTheirSectorCenters" classname="de.dartvision.neo.domain.BoardNumberWindowRotationTest" time="0.052"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

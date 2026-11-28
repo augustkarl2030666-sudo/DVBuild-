@@ -1,0 +1,309 @@
+COMMAND "C:\Program Files\Eclipse Adoptium\jdk-17.0.21.9-hotspot\bin\java.exe" -version
+openjdk version "17.0.21" 2026-10-20
+OpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)
+OpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)
+OpenCV Android AAR/POM/license SHA-256 and native ELF alignment verified
+DOWNLOAD https://services.gradle.org/distributions/gradle-8.13-bin.zip
+Gradle archive SHA-256: 20f1b1176237254a6fc204d8434196fa11a4cfb387567519c61556e8710aed78
+COMMAND C:\DVBuild\Work\android-u12\Alpha-R26\.local-tools\gradle-8.13\bin\gradle.bat --no-daemon --console=plain :engine:test :app:testDebugUnitTest :app:assembleDebug :app:assembleDebugAndroidTest --rerun-tasks --no-build-cache
+
+Welcome to Gradle 8.13!
+
+Here are the highlights of this release:
+ - Daemon JVM auto-provisioning
+ - Enhancements for Scala plugin and JUnit testing
+ - Improvements for build authors and plugin developers
+
+For more details see https://docs.gradle.org/8.13/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.13/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+> Task :engine:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :engine:processResources NO-SOURCE
+> Task :engine:processTestResources
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :engine:compileKotlin
+> Task :app:checkDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+
+> Task :engine:compileKotlin
+w: file:///C:/DVBuild/Work/android-u12/Alpha-R26/engine/src/main/kotlin/de/dartvision/neo/domain/GuideTarget.kt:6:24 Non-public primary constructor is exposed via the generated 'copy()' method of the 'data' class.
+
+The generated 'copy()' will change its visibility in future releases.
+
+To suppress the warning do one of the following:
+- Annotate the data class with the '@ConsistentCopyVisibility' annotation.
+- Use the '-Xconsistent-data-class-copy-visibility' compiler flag.
+- Annotate the data class with the '@ExposedCopyVisibility' annotation 
+  (Discouraged, but can be used to keep binary compatibility).
+
+To learn more, see the documentation of the '@ConsistentCopyVisibility' and '@ExposedCopyVisibility' annotations.
+
+This will become an error in language version 2.5. See https://youtrack.jetbrains.com/issue/KT-11914.
+w: file:///C:/DVBuild/Work/android-u12/Alpha-R26/engine/src/main/kotlin/de/dartvision/neo/domain/RectifiedSectorFinder.kt:8:36 Non-public primary constructor is exposed via the generated 'copy()' method of the 'data' class.
+
+The generated 'copy()' will change its visibility in future releases.
+
+To suppress the warning do one of the following:
+- Annotate the data class with the '@ConsistentCopyVisibility' annotation.
+- Use the '-Xconsistent-data-class-copy-visibility' compiler flag.
+- Annotate the data class with the '@ExposedCopyVisibility' annotation 
+  (Discouraged, but can be used to keep binary compatibility).
+
+To learn more, see the documentation of the '@ConsistentCopyVisibility' and '@ExposedCopyVisibility' annotations.
+
+This will become an error in language version 2.5. See https://youtrack.jetbrains.com/issue/KT-11914.
+w: file:///C:/DVBuild/Work/android-u12/Alpha-R26/engine/src/main/kotlin/de/dartvision/neo/domain/RingLumaRidgeFinder.kt:10:34 Non-public primary constructor is exposed via the generated 'copy()' method of the 'data' class.
+
+The generated 'copy()' will change its visibility in future releases.
+
+To suppress the warning do one of the following:
+- Annotate the data class with the '@ConsistentCopyVisibility' annotation.
+- Use the '-Xconsistent-data-class-copy-visibility' compiler flag.
+- Annotate the data class with the '@ExposedCopyVisibility' annotation 
+  (Discouraged, but can be used to keep binary compatibility).
+
+To learn more, see the documentation of the '@ConsistentCopyVisibility' and '@ExposedCopyVisibility' annotations.
+
+This will become an error in language version 2.5. See https://youtrack.jetbrains.com/issue/KT-11914.
+w: file:///C:/DVBuild/Work/android-u12/Alpha-R26/engine/src/main/kotlin/de/dartvision/neo/domain/RingLumaRidgeFinder.kt:22:36 Non-public primary constructor is exposed via the generated 'copy()' method of the 'data' class.
+
+The generated 'copy()' will change its visibility in future releases.
+
+To suppress the warning do one of the following:
+- Annotate the data class with the '@ConsistentCopyVisibility' annotation.
+- Use the '-Xconsistent-data-class-copy-visibility' compiler flag.
+- Annotate the data class with the '@ExposedCopyVisibility' annotation 
+  (Discouraged, but can be used to keep binary compatibility).
+
+To learn more, see the documentation of the '@ConsistentCopyVisibility' and '@ExposedCopyVisibility' annotations.
+
+This will become an error in language version 2.5. See https://youtrack.jetbrains.com/issue/KT-11914.
+
+> Task :app:compressDebugAssets
+> Task :engine:compileJava NO-SOURCE
+> Task :engine:classes UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses
+> Task :engine:jar
+> Task :app:mergeDebugJniLibFolders
+> Task :app:desugarDebugFileDependencies
+> Task :app:validateSigningDebug
+> Task :app:mergeDebugNativeLibs
+> Task :app:processDebugManifestForPackage
+> Task :engine:compileTestKotlin
+> Task :app:mergeExtDexDebug
+> Task :engine:compileTestJava NO-SOURCE
+> Task :engine:testClasses
+> Task :engine:test
+> Task :app:mergeLibDexDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:preDebugAndroidTestBuild SKIPPED
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libc++_shared.so, libimage_processing_util_jni.so, libopencv_java4.so, libsurface_util_jni.so. Run with --info option to learn more.
+
+> Task :app:processDebugResources
+> Task :app:checkDebugAndroidTestAarMetadata
+> Task :app:generateDebugAndroidTestResValues
+> Task :app:mapDebugAndroidTestSourceSetPaths
+> Task :app:generateDebugAndroidTestResources
+> Task :app:mergeDebugAndroidTestResources
+> Task :app:processDebugAndroidTestManifest
+> Task :app:javaPreCompileDebugAndroidTest
+> Task :app:mergeDebugAndroidTestShaders
+> Task :app:compileDebugAndroidTestShaders NO-SOURCE
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeDebugAndroidTestAssets
+> Task :app:desugarDebugAndroidTestFileDependencies
+> Task :app:processDebugAndroidTestResources
+> Task :app:compressDebugAndroidTestAssets
+> Task :app:checkDebugAndroidTestDuplicateClasses
+> Task :app:mergeDebugAndroidTestJniLibFolders
+> Task :app:mergeLibDexDebugAndroidTest
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebugAndroidTest
+> Task :app:writeDebugAndroidTestSigningConfigVersions
+> Task :app:mergeExtDexDebugAndroidTest
+
+> Task :app:compileDebugKotlin
+w: file:///C:/DVBuild/Work/android-u12/Alpha-R26/app/src/main/java/de/dartvision/neo/CameraController.kt:323:25 Condition is always 'true'.
+w: file:///C:/DVBuild/Work/android-u12/Alpha-R26/app/src/main/java/de/dartvision/neo/NeoActivity.kt:73:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///C:/DVBuild/Work/android-u12/Alpha-R26/app/src/main/java/de/dartvision/neo/NeoActivity.kt:74:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:dexBuilderDebug
+> Task :app:compileDebugUnitTestKotlin NO-SOURCE
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes NO-SOURCE
+> Task :app:testDebugUnitTest NO-SOURCE
+> Task :app:mergeDebugGlobalSynthetics
+> Task :app:mergeProjectDexDebug
+> Task :app:mergeDebugJavaResource
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+> Task :app:compileDebugAndroidTestKotlin
+w: file:///C:/DVBuild/Work/android-u12/Alpha-R26/app/src/androidTest/java/de/dartvision/neo/EventStoreDeviceTest.kt:212:85 Type argument for reified type parameter 'T' was inferred to the intersection of ['Comparable<*>' & 'Serializable']. Reification of an intersection type results in the common supertype being used. This may lead to subtle issues and an explicit type argument is encouraged. This will become an error in a future release. See https://youtrack.jetbrains.com/issue/KT-71420.
+w: file:///C:/DVBuild/Work/android-u12/Alpha-R26/app/src/androidTest/java/de/dartvision/neo/OfflineSpeechDeviceTest.kt:46:26 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///C:/DVBuild/Work/android-u12/Alpha-R26/app/src/androidTest/java/de/dartvision/neo/OfflineSpeechDeviceTest.kt:106:26 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+
+> Task :app:compileDebugAndroidTestJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderDebugAndroidTest
+> Task :app:mergeDebugAndroidTestGlobalSynthetics
+> Task :app:processDebugAndroidTestJavaRes
+> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:mergeDebugAndroidTestJavaResource
+> Task :app:packageDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect
+> Task :app:assembleDebugAndroidTest
+
+BUILD SUCCESSFUL in 5m 40s
+69 actionable tasks: 69 executed
+COMMAND C:\Users\mir\AppData\Local\Android\Sdk\build-tools\35.0.0\aapt2.exe dump badging C:\DVBuild\Work\android-u12\Alpha-R26\app\build\outputs\apk\debug\app-debug.apk
+package: name='de.dartvision.neo.dev' versionCode='1' versionName='0.1.0-foundation-alpha' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+minSdkVersion:'26'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.CAMERA'
+uses-permission: name='de.dartvision.neo.dev.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'DartVision NEO'
+application-label-af:'DartVision NEO'
+application-label-am:'DartVision NEO'
+application-label-ar:'DartVision NEO'
+application-label-as:'DartVision NEO'
+application-label-az:'DartVision NEO'
+application-label-be:'DartVision NEO'
+application-label-bg:'DartVision NEO'
+application-label-bn:'DartVision NEO'
+application-label-bs:'DartVision NEO'
+application-label-ca:'DartVision NEO'
+application-label-cs:'DartVision NEO'
+application-label-da:'DartVision NEO'
+application-label-de:'DartVision NEO'
+application-label-el:'DartVision NEO'
+application-label-en-AU:'DartVision NEO'
+application-label-en-CA:'DartVision NEO'
+application-label-en-GB:'DartVision NEO'
+application-label-en-IN:'DartVision NEO'
+application-label-en-XC:'DartVision NEO'
+application-label-es:'DartVision NEO'
+application-label-es-US:'DartVision NEO'
+application-label-et:'DartVision NEO'
+application-label-eu:'DartVision NEO'
+application-label-fa:'DartVision NEO'
+application-label-fi:'DartVision NEO'
+application-label-fr:'DartVision NEO'
+application-label-fr-CA:'DartVision NEO'
+application-label-gl:'DartVision NEO'
+application-label-gu:'DartVision NEO'
+application-label-hi:'DartVision NEO'
+application-label-hr:'DartVision NEO'
+application-label-hu:'DartVision NEO'
+application-label-hy:'DartVision NEO'
+application-label-in:'DartVision NEO'
+application-label-is:'DartVision NEO'
+application-label-it:'DartVision NEO'
+application-label-iw:'DartVision NEO'
+application-label-ja:'DartVision NEO'
+application-label-ka:'DartVision NEO'
+application-label-kk:'DartVision NEO'
+application-label-km:'DartVision NEO'
+application-label-kn:'DartVision NEO'
+application-label-ko:'DartVision NEO'
+application-label-ky:'DartVision NEO'
+application-label-lo:'DartVision NEO'
+application-label-lt:'DartVision NEO'
+application-label-lv:'DartVision NEO'
+application-label-mk:'DartVision NEO'
+application-label-ml:'DartVision NEO'
+application-label-mn:'DartVision NEO'
+application-label-mr:'DartVision NEO'
+application-label-ms:'DartVision NEO'
+application-label-my:'DartVision NEO'
+application-label-nb:'DartVision NEO'
+application-label-ne:'DartVision NEO'
+application-label-nl:'DartVision NEO'
+application-label-or:'DartVision NEO'
+application-label-pa:'DartVision NEO'
+application-label-pl:'DartVision NEO'
+application-label-pt:'DartVision NEO'
+application-label-pt-BR:'DartVision NEO'
+application-label-pt-PT:'DartVision NEO'
+application-label-ro:'DartVision NEO'
+application-label-ru:'DartVision NEO'
+application-label-si:'DartVision NEO'
+application-label-sk:'DartVision NEO'
+application-label-sl:'DartVision NEO'
+application-label-sq:'DartVision NEO'
+application-label-sr:'DartVision NEO'
+application-label-sr-Latn:'DartVision NEO'
+application-label-sv:'DartVision NEO'
+application-label-sw:'DartVision NEO'
+application-label-ta:'DartVision NEO'
+application-label-te:'DartVision NEO'
+application-label-th:'DartVision NEO'
+application-label-tl:'DartVision NEO'
+application-label-tr:'DartVision NEO'
+application-label-uk:'DartVision NEO'
+application-label-ur:'DartVision NEO'
+application-label-uz:'DartVision NEO'
+application-label-vi:'DartVision NEO'
+application-label-zh-CN:'DartVision NEO'
+application-label-zh-HK:'DartVision NEO'
+application-label-zh-TW:'DartVision NEO'
+application-label-zu:'DartVision NEO'
+application: label='DartVision NEO' icon=''
+application-debuggable
+launchable-activity: name='de.dartvision.neo.NeoActivity'  label='' icon=''
+feature-group: label=''
+  uses-feature-not-required: name='android.hardware.camera'
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+main
+other-receivers
+other-services
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--' 'af' 'am' 'ar' 'as' 'az' 'be' 'bg' 'bn' 'bs' 'ca' 'cs' 'da' 'de' 'el' 'en-AU' 'en-CA' 'en-GB' 'en-IN' 'en-XC' 'es' 'es-US' 'et' 'eu' 'fa' 'fi' 'fr' 'fr-CA' 'gl' 'gu' 'hi' 'hr' 'hu' 'hy' 'in' 'is' 'it' 'iw' 'ja' 'ka' 'kk' 'km' 'kn' 'ko' 'ky' 'lo' 'lt' 'lv' 'mk' 'ml' 'mn' 'mr' 'ms' 'my' 'nb' 'ne' 'nl' 'or' 'pa' 'pl' 'pt' 'pt-BR' 'pt-PT' 'ro' 'ru' 'si' 'sk' 'sl' 'sq' 'sr' 'sr-Latn' 'sv' 'sw' 'ta' 'te' 'th' 'tl' 'tr' 'uk' 'ur' 'uz' 'vi' 'zh-CN' 'zh-HK' 'zh-TW' 'zu'
+densities: '160' '240' '320' '480' '640'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+COMMAND C:\Users\mir\AppData\Local\Android\Sdk\build-tools\35.0.0\zipalign.exe -c -P 16 4 C:\DVBuild\Work\android-u12\Alpha-R26\app\build\outputs\apk\debug\app-debug.apk
+
+COMMAND C:\Users\mir\AppData\Local\Android\Sdk\build-tools\35.0.0\apksigner.bat verify --verbose C:\DVBuild\Work\android-u12\Alpha-R26\app\build\outputs\apk\debug\app-debug.apk
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+APK C:\DVBuild\Work\android-u12\Alpha-R26\DartVision-NEO-0.1-debug.apk
+SHA256 d3cc4b633fe3affc943860189b79c0bd0b8dd0490022b896ad362419337273de
+JVM {'tests': 203, 'failures': 0, 'errors': 0, 'skipped': 0}
+Evidence: C:\DVBuild\Work\android-u12\Alpha-R26\evidence\2026-11-28\build-101026-573299-879ad2dad91c455886eeca0b1fae4aea

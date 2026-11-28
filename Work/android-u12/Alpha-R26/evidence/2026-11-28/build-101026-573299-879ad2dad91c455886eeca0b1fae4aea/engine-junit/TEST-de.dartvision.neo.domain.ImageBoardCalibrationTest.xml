@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.ImageBoardCalibrationTest" tests="29" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:38.119Z" hostname="DESKTOP-NTBKNUV" time="0.518">
+  <properties/>
+  <testcase name="sparseQualitySamplingRejectsMissingLastCropPixelWithoutRequiringPadding" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.015"/>
+  <testcase name="mapsObservedSectorsAndRadialZonesThroughCroppedAndRotatedImages" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.025"/>
+  <testcase name="calibratedSamplingRejectsMissingCropTailEvenOutsideBoardAperture" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.13"/>
+  <testcase name="publishedGridCannotAlterIndividualCoordinates" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.009"/>
+  <testcase name="publishedRingRadiiCannotChangeMeasuredScoringGeometry" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.003"/>
+  <testcase name="framingCanUseVerifiedRingsBeforeNumberOrientation" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.014"/>
+  <testcase name="anUnconfirmedPoseDoesNotBridgeUnknownOrConflictingEvidence" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.01"/>
+  <testcase name="liveOverlayMovesWithAnAcceptedSmallGeometryChange" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.001"/>
+  <testcase name="weakEvidenceAndLongGapsBreakTheStableSequence" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.001"/>
+  <testcase name="localAnalysisRegionKeepsItsRawImageCoordinatesInTheFullCameraFrame" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.001"/>
+  <testcase name="samplesTheExactFrameThatConfirmedTheCalibration" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.044"/>
+  <testcase name="publishedSectorBoundariesCannotChangeValidatedGeometry" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.002"/>
+  <testcase name="gridRetainsAllAnalyticRingAndSectorCoordinates" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.024"/>
+  <testcase name="onlyRecentFramesFromTheSameCameraMayRecoverAfterAShake" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.0"/>
+  <testcase name="onePartialMeasurementCanBridgeThreeFullProposals" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.001"/>
+  <testcase name="imageReferenceOnlySurvivesAShortMatchingRecalibration" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.152"/>
+  <testcase name="automaticFramingKeepsTheNumberRingAndCapsZoom" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.007"/>
+  <testcase name="preservesRegisteredPoseBrieflyForLocalSectorJitterOnly" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.016"/>
+  <testcase name="requiresFreshRegistrationToBridgeOneConflictingProposal" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.001"/>
+  <testcase name="rejectedD20ColorCannotBeChangedIntoAnAcceptedCalibration" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.0"/>
+  <testcase name="liveCalibrationRequiresStableFreshFramesAndDiscardsMotionOrGenerationChanges" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.002"/>
+  <testcase name="unresolvedConflictExpiresDespiteRegisteredIntermediateFrames" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.0"/>
+  <testcase name="separatesVisibleOutsideBoardFromUncertainAndGuardsMeasuredEdges" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.008"/>
+  <testcase name="requiresNumberingAndMeasuredNonContradictoryRingRoles" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.001"/>
+  <testcase name="onlyFreshMatchingRegistrationCanRetainAnEstablishedPose" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.001"/>
+  <testcase name="samplesCalibratedLumaWithPaddedRowsAndAMovedBufferPosition" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.033"/>
+  <testcase name="publishedGridCannotLoseOrReplaceLines" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.007"/>
+  <testcase name="partialFrameCannotReplaceEitherOfTheTwoFollowingCompleteProposals" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.002"/>
+  <testcase name="partialWindowExpiresAndAContradictoryFullProposalStartsOver" classname="de.dartvision.neo.domain.ImageBoardCalibrationTest" time="0.002"/>
+  <system-out><![CDATA[GRID_ANALYTIC_POINTS=1336
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

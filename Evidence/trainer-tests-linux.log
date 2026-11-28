@@ -1,0 +1,10 @@
+........................................................................ [ 93%]
+.....                                                                    [100%]
+=============================== warnings summary ===============================
+tests/test_background.py::test_deterministic
+tests/test_background.py::test_deterministic
+  /mnt/data/DartVision-NEO-Ultimate/Trainer/tests/test_background.py:31: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+    assert list(a.getdata()) == list(b.getdata())
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+77 passed, 2 warnings in 15.44s

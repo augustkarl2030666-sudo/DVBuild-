@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.FrameContractTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:37.908Z" hostname="DESKTOP-NTBKNUV" time="0.028">
+  <properties/>
+  <testcase name="rejectsOutsideNonfiniteAndInvalidGeometry" classname="de.dartvision.neo.domain.FrameContractTest" time="0.007"/>
+  <testcase name="changedCropRotationCameraOrZoomStateInvalidatesPreviousResult" classname="de.dartvision.neo.domain.FrameContractTest" time="0.014"/>
+  <testcase name="lumaUsesCropPaddingPixelStrideAndBufferPosition" classname="de.dartvision.neo.domain.FrameContractTest" time="0.004"/>
+  <testcase name="invalidMetadataCannotBecomeAFramePacket" classname="de.dartvision.neo.domain.FrameContractTest" time="0.002"/>
+  <testcase name="rejectsDuplicateOrOutOfOrderTimestamps" classname="de.dartvision.neo.domain.FrameContractTest" time="0.0"/>
+  <testcase name="cropCornersRotateClockwiseAndRoundTrip" classname="de.dartvision.neo.domain.FrameContractTest" time="0.0"/>
+  <testcase name="truncatedPlaneIsRejectedInsteadOfPartialSuccess" classname="de.dartvision.neo.domain.FrameContractTest" time="0.001"/>
+  <testcase name="stopAndRebindRejectOldGenerationsAndKeepUniqueFrameIds" classname="de.dartvision.neo.domain.FrameContractTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

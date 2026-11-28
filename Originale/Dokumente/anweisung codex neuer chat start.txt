@@ -1,0 +1,58 @@
+# DartVision NEO – Start im neuen Chat
+
+Kopiere diesen Auftrag in einen neuen, leeren lokalen Codex-Chat.
+
+> Setze die Entwicklung von DartVision NEO ab dem lokalen Sicherheitscheckpunkt fort. Das vollständige Projektziel, der Produktvertrag und die Arbeitsgrenzen gelten unverändert. Lies zuerst die AGENTS.md des Übergabe-Worktrees, dann das Übergabeprotokoll und checkpoint.json. Lies anschließend den dort gesicherten Originalauftrag und die verbindlichen Handoff-Dateien. Prüfe die beiden Git-Roots, APK-Hashes, Receipts, Pending-Marker und den lokalen Emulator, bevor du Änderungen machst. Verwende den vorhandenen Arbeitsstand. Arbeite im isolierten Alpha-Root weiter und ergänze die Zielverfolgung unter Erhalt der bisherigen Historie. Der erste offene Schritt ist die native Android-Validierung des Linienfilters auf dem bereits gebauten Diagnose-APK-Paar. Folge dem exakten Einstieg im Protokoll. Lass die Release-Gates offen, bis die vorgesehenen Nachweise vorliegen.
+
+- Übergabe-Worktree `C:/Users/mir/.codex/worktrees/4ef7/DartVision-NEO-Codex-Ultimate`
+- Alpha-Arbeitsroot `C:/Projekte/DartVision-NEO-R26/alpha`
+- [Übergabeprotokoll](UEBERGABEPROTOKOLL.md) · [Maschinenlesbarer Checkpoint](checkpoint.json) · [Gesicherter Originalauftrag](ORIGINAL_ZIELAUFTRAG.md)
+
+Der bisherige Chat ist auf Benutzerwunsch beendet. Die Arbeit im neuen Chat beginnt mit dem neuen Auftrag des Benutzers.
+
+
+
+
+
+# DartVision NEO – Sicherheitscheckpunkt und Übergabe vom 27.11.2026
+
+
+
+Der Benutzer hat die Entwicklung für die Übergabe an einen neuen, leeren Chat gestoppt. Der Stand ist lokal gesichert. Produkt- und Projektziel gelten vollständig weiter. Marktfreigabe ROT, Masterloop 0/42 formal angenommen, 0/24 Pflicht-Gates am exakten Release-Kandidaten, G20 N/A. Der Status einzelner historischer Entwicklungs-Gates steht in der Zielverfolgung.
+
+## Bindende Dateien und Arbeitsorte
+
+1. Übergabe-Worktree `C:/Users/mir/.codex/worktrees/4ef7/DartVision-NEO-Codex-Ultimate`. Vor Änderungen `AGENTS.md`, die Handoff-Dateien in der vorgesehenen Reihenfolge und `tracking/ZIELE_STATUS.json` lesen. Die vorherigen drei uncommitteten Quelländerungen im Übergabe-Worktree blieben unangetastet. Ein Git-Patch und die vollständige Statusinventur liegen in diesem Checkpoint. [Zielverfolgung](../../tracking/ZIELE_STATUS.json) · [Entwicklungsprotokoll](../../tracking/ENTWICKLUNGSPROTOKOLL.md)
+2. Isolierter Android-Root `C:/Projekte/DartVision-NEO-R26/alpha`, Branch `codex/j02-native-schema`, Checkpoint `2727fbc3873eb87681429f2226e40638ab9d1e05`, vorheriger Android-geprüfter Quellstand `4cc3ba4b2c75be230ea3ea7a194d9a37a22d3af0`. Die App-Arbeit findet hier statt. Builddaten und lokale Datencaches liegen weiterhin dort.
+3. Die ursprüngliche R25/R26-Übergabe ist nachweislich importiert. SHA-256 des Archivs `631ad54c4a2391dd6dd59175900b9cbda280efe17282b052fc94a41bd0147d16`, 697 äußere und 625 R25-Einträge geprüft. Die Original-Gate-Register stehen unter `control/v5-original`, die abgeleiteten unter `control/v5-intake`. [Archivimport](../../control/v5-original/archive-import.json) · [Taskgraph](../../control/v5-original/TASK_GRAPH.json) · [Originalauftrag](ORIGINAL_ZIELAUFTRAG.md)
+4. Ziel bleibt der möglichst berührungsfreie, offline nutzbare Wohnzimmer-Dartautomat für 1–8 Spieler und 17 Modi. Standard-Steeldartscheiben mit 20 Segmenten in unterschiedlichen Größen, ein Smartphone, keine verpflichtenden Zusatzringe, keine Kinderscheiben. ARCore ist nach bestandener nutzbarer Vision-Alpha optional. Keine Kosten, kein Push, alte Projekte und Apps geschützt, physisches Gerät nur mit separater Zustimmung. Sichere Pause bei unklarer Wertung.
+
+## Jetzt gesicherter Arbeitsstand
+
+- Android enthält den Linienfilter mit zwei Kontrastmasken, Auswertung der geraden und ungeraden Sektorfenster und einem Vergleich der Zahlenfolge. Er wird im Diagnosepfad ausgeführt und protokolliert Drehungsindex sowie Zeit unter `detached native inside=… phase=… nanos=…`. Der Prüfstand enthält den Auswerter und die Vorbereitung des zusätzlichen Fotosatzes. Die reguläre Kalibrierungsentscheidung verwendet weiterhin ihren bisherigen Pfad.
+- Der aktuelle Offline-Build ist abgeschlossen, APK-Signatur, Paket-ID und exakte Build-Eingaben sind geprüft. JVM **193/193** ohne Fehler oder SKIP, statisch **32/32**. Die 182 kompilierten Kotlin-Engine-Klassen wurden mit dem Build-Receipt abgeglichen. Auf diesem APK-Paar wurde **keine neue Android-Instrumentierung** ausgeführt. [Build-Receipt](build-receipt.json) · [Rohlog](build.log)
+- Der Versuch zur Vorbereitung des zusätzlichen Pinned-Dartscribe-Fotosatzes endete mit Windows-DNS-Fehler `getaddrinfo failed`. Die bisherigen zwei geprüften Fotoarchive bleiben verfügbar. Eine Reserve-Auswertung wurde weder begonnen noch als bestanden gewertet. [Downloadprotokoll](prepare-reserve.log)
+- Für den aktuellen Checkpoint laufen kein Projekt-Emulator und kein Build-Prozess. Ein Start eines neuen Emulators oder einer Hintergrundaufgabe war nicht Teil dieser Übergabe. Die früheren Emulator-Gastlaufwerke sind weiterhin archiviert. Bei fünf geschlossenen Gast-Overlays wurde verlustfreie Dateikompression angewendet und der logische SHA-256 jedes Overlays geprüft. [Speicherprotokoll](disk-recovery.log)
+
+## APKs und Rücksetzpunkte
+
+- **Aktuelle Diagnose-APK:** `C:/Projekte/DartVision-NEO-R26/alpha/DartVision-NEO-0.1-debug.apk`, SHA-256 `865a5bd10a9a776d246de69173b10309f96141af698859017e8fda7b606b0d27`. Test-APK unter `app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk`, SHA-256 `d077f83063840d900bb887c5adb30525393547e11f10da7806871d74792eb361`.
+- **Vorheriges bereits Android-geprüftes APK-Paar:** App-SHA-256 `eaf4685bba1d827ece334e956cd4771ed0680c8f06e20df98b349238addd737c`, App-Kopie unter `alpha/.local-tools/v02-android-line-filter-previous-20261127/DartVision-NEO-0.1-debug.apk`. Die Test-APK hat denselben SHA-256 wie oben. API-36-Replays und 23 gezielte Android-Fälle gelten für dieses ältere App-APK. [Voriger Bericht](../v5-v02-native-detached-digits-20261127/PRUEFSTAND.md)
+- **R26-Alpha-Prüfartefakt:** `C:/Projekte/DartVision-NEO-R26/DartVision-NEO-Vision-Alpha-R26-Pruefstand-debug.apk`, SHA-256 `c8fe424664032b70da2189963db4fbf1e3e7f48a98658ef5f3a309c51e68ad9d`. R26 3/3 als früherer lokaler Prüfstand. 67 Android-Fälle über mehrere passende Einzel- und Sammelläufe auf dem damaligen exakten Paar. [R26-Abschlussbericht](../r26-completion-20261127/PRUEFSTAND.md)
+- **J02:** Entwurfswiederherstellung, Meldung nach Prozessabbruch, transaktionale Wurfgrenzen und Undo sind lokal belegt. Die formale Zielgeräteabnahme bleibt offen. [J02-Bericht](../v5-j02-draft-recovery-20261127/PRUEFSTAND.md)
+
+## Fachliche Schlussfolgerungen bisher
+
+- V02. Ringgeometrie und Zahlenorientierung getrennt messen. Auf dem vorigen Satz mit 20 neuen Fotos fanden sich acht vollständige Sektormuster und kein voller Vorschlag. Das frühere Laborverfahren mit Linienfilter erreichte 4/4 Zielfotos und 12/20 ältere Aufnahmen. Auf Fenstern aus Android-Geometrie erreichte derselbe Windows-Host-Filter 9/17 richtige Drehungen, 0 falsche akzeptierte und 0/3.400 vertauschte Kontrollen. Der aktuell gesicherte native Android-Port ist als Gerätetest noch offen. [Vorige Auswertung](../v5-v02-native-detached-digits-20261127/comparison.json)
+- D02/D03. Der Host-Zeitabgleich wurde korrigiert und am Windows-Host regressionsgeprüft. Die reale Entnahme-Stillfolge ergab 0/3 bestätigte Rückkehrbilder und 3/3 bei künstlich exakt leerem Schlussbild. Für D03b fehlen autorisierte reale Videoereignisse mit bekannter erster freier Ansicht und unabhängigen Wurf- und Kontaktmarkierungen. [Zeitabgleich](../v5-d03a-video-timing-20261127/PRUEFSTAND.md) · [Entnahme](../v5-d02-current-takeout-replay-20261127/PRUEFSTAND.md)
+- Physische Kamera, reale Darttreffer, Abpraller, automatische Buchung, freihändiger Spielerwechsel, Langlauf und Marktfreigabe sind offene Abnahmen. Bewertung erst mit echten Kontaktbeweisen, geprüfter Kalibrierung und transaktionalem Journal. Diese Grenzen dürfen nicht durch vereinfachten Produktumfang umgangen werden.
+
+## Exakter Wiedereinstieg
+
+1. Im Alpha-Root `git status --short`, `git rev-parse HEAD` und den Status von `.recovery-operation.pending.json` prüfen. `tools/build_binding.py::verified_build` muss den aktuellen Receipt `evidence/2026-11-27/build-183320-340315-20172036cab34a6ead8b538bd78513c3/receipt.json` und beide oben genannten Hashes bestätigen. Bereits vorhandene Archiv- und Gerätedaten erhalten.
+2. Speicherbedarf vor einer Emulatoroperation prüfen. Beim Checkpoint lag der freie Platz nahe der bereits beobachteten Emulator-Untergrenze. Die zuletzt erfolgreich getestete Option ist `python -B tools/start-emulator.py --disable-file-backed-ram`. Bereits installierte App-/Test-APKs am exakten Projekt-AVD vor Installation lesen. Wenn die Hashes abweichen, den bisherigen Projekt-AVD archivieren und aus der geprüften leeren QCOW2-Basis einen separaten Test-AVD aufbauen. Kein Überschreiben, kein `-wipe-data`, kein Umgehen der Speicherprüfung. Der Basis-SHA-256 lautet `48d6753085207cbbdf6b1c2bc9416af3fe92ad42f6000ed5cfa49103ed0f9997`.
+3. Sofort ausführbare Eingaben nach erfolgreichem Boot sind `.local-tools/dartscribe/v02-fresh-groups-20261127-full.zip` mit Referenz-SHA-256 `a1682d72d4142ba275d6e8c427e87e57eec676a503a053151cc65f829ee65621` und `.local-tools/dartscribe/marked-geometry-reproducible.zip` mit `4eb11b4a12e717f0ed65f6586bdfdba121045cebb2cc18e413136dfc1e7c9b30`. Ausführen mit `python -B tools/dartscribe_geometry.py run <Archiv> --reference-sha256 <Hash> --trace`. Geloggte Android-Phasen, innere Kontrollen und Laufzeiten erfassen, reguläre App-Ausgabe je Foto mit dem früheren Stand vergleichen.
+4. Die dritte Stichprobe nur nach funktionierendem Zugriff auf den gepinnten Dartscribe-Publisher vorbereiten. `prepare_reserve.py <Alpha-Root>` erneut verwenden und prüfen, dass keine Teilarchive voreilig als vollständig behandelt werden. `evaluate_native.py` erwartet derzeit alle drei Replays. Sind nur die zwei vorhandenen Sätze ausführbar, den Vergleich explizit auf diese beiden begrenzen und die Reserve separat als offen dokumentieren.
+5. Die 23 explizit benannten Methoden aus `../v5-v02-native-rail-radii-20261127/regression-selection.log` auf dem exakten Diagnosepaar ausführen. Gezählt werden nur tatsächlich bestandene Methoden. Messwerte und Prüfsummen im bestehenden Laufordner ergänzen, danach `python -B tools/codex_gate_check.py`. Kein direktes Einschalten des neuen Pfads ohne geprüfte Negativfälle und Budget der Live-Kamera. Weiterarbeit nach den READY-Aufgaben des unveränderten Zielverfolgungsloops.
+
+[Startauftrag für den neuen Chat](START_NEUER_CHAT.md) · [Maschinenlesbarer Checkpoint](checkpoint.json)

@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+from pathlib import Path
+import xml.etree.ElementTree as ET
+import re
+root=Path(__file__).resolve().parents[1]
+checks=[]
+def check(name,value):
+    checks.append((name,bool(value)))
+manifest=(root/'app/src/main/AndroidManifest.xml').read_text()
+xml=ET.parse(root/'app/src/main/AndroidManifest.xml')
+check('valid Android Manifest',xml is not None)
+check('no INTERNET permission', 'android.permission.INTERNET' not in manifest)
+check('Vision alpha manifest without ARCore', 'com.google.ar.core' not in manifest and 'android.hardware.camera.ar' not in manifest)
+check('no biometric audio permissions', 'RECORD_AUDIO' not in manifest and 'FACE' not in manifest)
+check('separate development app ID', 'applicationId = "de.dartvision.neo.dev"' in (root/'app/build.gradle.kts').read_text())
+check('isolated engine module', ':engine' in (root/'settings.gradle.kts').read_text())
+check('new UI, no monolithic old MainActivity', not (root/'app/src/main/java/de/dartvision/neo/MainActivity.kt').exists())
+check('engine Kotlin source', (root/'engine/src/main/kotlin/de/dartvision/neo/domain/DartsCore.kt').exists())
+check('new normalized geometry', (root/'engine/src/main/kotlin/de/dartvision/neo/domain/BoardMath.kt').exists())
+check('camera uses FIT_CENTER', 'FIT_CENTER' in (root/'app/src/main/java/de/dartvision/neo/CameraController.kt').read_text())
+check('CameraX preview', 'ProcessCameraProvider' in (root/'app/src/main/java/de/dartvision/neo/CameraController.kt').read_text())
+check('Torch control', 'enableTorch' in (root/'app/src/main/java/de/dartvision/neo/CameraController.kt').read_text())
+check('Zoom control', 'setZoomRatio' in (root/'app/src/main/java/de/dartvision/neo/CameraController.kt').read_text())
+check('Camera image closes first in finally',re.search(r'finally\s*\{\s*image\.close\(\)(?:;|\s*\})', (root/'app/src/main/java/de/dartvision/neo/CameraController.kt').read_text()) is not None)
+check('New screens as separate file', (root/'app/src/main/java/de/dartvision/neo/NeoScreens.kt').exists())
+check('1–8 players in count screen','(1..8).forEach' in (root/'app/src/main/java/de/dartvision/neo/NeoScreens.kt').read_text())
+check('17 modes driven by enum', 'GameMode.values()' in (root/'app/src/main/java/de/dartvision/neo/NeoScreens.kt').read_text())
+check('no global ScrollView game screen', 'NeoStyle.scroll(c,root)' not in (root/'app/src/main/java/de/dartvision/neo/NeoScreens.kt').read_text().split('fun game(')[1])
+check('system insets applied', 'WindowInsetsCompat.Type.systemBars()' in (root/'app/src/main/java/de/dartvision/neo/NeoActivity.kt').read_text())
+check('local events table','CREATE TABLE events' in (root/'app/src/main/java/de/dartvision/neo/EventStore.kt').read_text())
+check('unique event id', 'id TEXT PRIMARY KEY' in (root/'app/src/main/java/de/dartvision/neo/EventStore.kt').read_text())
+check('transactional commit','db.beginTransaction()' in (root/'app/src/main/java/de/dartvision/neo/EventStore.kt').read_text())
+check('no destructive migration','Keine destruktive Migration' in (root/'app/src/main/java/de/dartvision/neo/EventStore.kt').read_text())
+check('undo history serialized', 'persistedUndoHistory()' in (root/'app/src/main/java/de/dartvision/neo/GameCodec.kt').read_text())
+check('restore undo history', 'restoreUndoHistory(' in (root/'app/src/main/java/de/dartvision/neo/GameCodec.kt').read_text())
+check('speech on true turn change', 'speech.turn(g.current.name)' in (root/'app/src/main/java/de/dartvision/neo/NeoActivity.kt').read_text())
+activity=(root/'app/src/main/java/de/dartvision/neo/NeoActivity.kt').read_text(encoding='utf-8')
+throw_handler=activity.split('private fun commitHit(',1)[1].split('private fun undo(',1)[0]
+check('no name on each throw', 'speech.throwResult(hit, saved.previousThrows)' in throw_handler and 'speech.turn(' not in throw_handler)
+check('Vision alpha without ARCore dependency', 'com.google.ar:core' not in (root/'app/build.gradle.kts').read_text())
+check('no autonomous commit in camera analyzer','commitHit(' not in (root/'app/src/main/java/de/dartvision/neo/CameraController.kt').read_text())
+check('separate device test DB', 'neo-device-test-' in (root/'app/src/androidTest/java/de/dartvision/neo/EventStoreDeviceTest.kt').read_text())
+check('Windows script uses exact App ID','de.dartvision.neo.dev' in (root/'tools/device-smoke.ps1').read_text(encoding='utf-8-sig'))
+check('original 0.8 package name absent','de.dartvision.live' not in (root/'app/src/main/java/de/dartvision/neo/NeoActivity.kt').read_text())
+for name,status in checks:print(('PASS' if status else 'FAIL')+': '+name)
+print(f'STATIC: {sum(x[1] for x in checks)}/{len(checks)} PASS')
+if not all(x[1] for x in checks):raise SystemExit(1)

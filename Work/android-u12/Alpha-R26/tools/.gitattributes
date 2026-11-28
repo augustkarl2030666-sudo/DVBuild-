@@ -1,0 +1,4 @@
+# These independently hashed Python tools must retain their tested bytes.
+board_references.py -text
+test_board_references.py -text
+test_flickr_references.py -text

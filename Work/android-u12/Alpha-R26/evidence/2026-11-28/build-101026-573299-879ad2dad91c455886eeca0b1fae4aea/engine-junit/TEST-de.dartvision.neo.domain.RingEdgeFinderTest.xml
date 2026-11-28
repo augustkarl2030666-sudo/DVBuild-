@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.RingEdgeFinderTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:41.465Z" hostname="DESKTOP-NTBKNUV" time="0.219">
+  <properties/>
+  <testcase name="alternateRayOutliersDoNotMoveTheTrueEllipse" classname="de.dartvision.neo.domain.RingEdgeFinderTest" time="0.009"/>
+  <testcase name="missingPixelEvidenceDoesNotReturnTheProposalAsAMeasurement" classname="de.dartvision.neo.domain.RingEdgeFinderTest" time="0.054"/>
+  <testcase name="repeatedLocationsCannotForgeAngularCoverageWithDifferentIndices" classname="de.dartvision.neo.domain.RingEdgeFinderTest" time="0.004"/>
+  <testcase name="sampledOutlineBoundsAcceptTheMarginAndRejectTheFirstOutsideSample" classname="de.dartvision.neo.domain.RingEdgeFinderTest" time="0.008"/>
+  <testcase name="degenerateAndNonfiniteInputsAreRejected" classname="de.dartvision.neo.domain.RingEdgeFinderTest" time="0.008"/>
+  <testcase name="trainingOnlyAndAnOpenArcCannotClaimClosedRingSupport" classname="de.dartvision.neo.domain.RingEdgeFinderTest" time="0.007"/>
+  <testcase name="actualPixelsSupportShiftedEllipseRatherThanTheCoarseProposal" classname="de.dartvision.neo.domain.RingEdgeFinderTest" time="0.113"/>
+  <testcase name="measuredEvidenceIsCopiedAndCannotGrantRingIdentityOrScoring" classname="de.dartvision.neo.domain.RingEdgeFinderTest" time="0.001"/>
+  <testcase name="projectiveRingHasFreeCenterAndIndependentAngularChecks" classname="de.dartvision.neo.domain.RingEdgeFinderTest" time="0.013"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

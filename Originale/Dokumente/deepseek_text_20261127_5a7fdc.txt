@@ -1,0 +1,228 @@
+================================================================================
+DARTVISION NEO - RECHERCHE- UND UMSETZUNGSBERICHT
+Datei: deekseek.txt
+Erstellt: 2026-11-27 (Europe/Berlin)
+Bezug: Projektstand Commit 0affe54, APK 35067f1628c31a7e12bd4f6ae475b5aaa1ccc2f911fb7aa0640fc9ef75be6c5b
+Status: Rechercheergebnis, keine Laufzeitfreigabe, Release weiterhin ROT
+================================================================================
+
+1. UEBERPRUEFUNG DES AKTUELLEN PROJEKTSTANDS
+--------------------------------------------------------------------------------
+- Letzter lokaler Commit: 0affe54
+- Arbeitsbaum: sauber
+- Debug-APK: DartVision-NEO-0.1-debug.apk
+- APK-SHA256: 35067f1628c31a7e12bd4f6ae475b5aaa1ccc2f911fb7aa0640fc9ef75be6c5b
+- JVM-Tests: 50 bestanden, 0 Fehler, 0 uebersprungen
+- Android-Emulator-Tests: 25 bestanden (API36 AOSP, 360x640dp)
+- Host-Regressionen mit dieser APK bestanden:
+  * 8 Spielernamen ueber echten Prozessstopp erhalten
+  * Alte 3 Partien / 7 Ereignisse exakt unveraendert
+  * Punkte 20 -> Neustart 20 -> Undo 0 -> Neustart 0
+  * Kameraberechtigung verweigert: Kamera- und Rundenstatus getrennt,
+    Journal und Setup-Entwurf unveraendert
+- Offen und im Wiederaufsetzpunkt korrekt benannt:
+  * reale Kamera-, Scheiben- und Dartwurftests
+  * automatische Kalibrierung
+  * echte Treffererkennung und transaktionale Punktebuchung
+  * TTS-Hoertests, echter AR-Modus, Blinddaten, Langlauf
+- Bewertung: Stand ist konsistent und gut belegt. Die begonnene
+  Datenquellen-Recherche ist der richtige naechste Schritt.
+
+Lokale Referenzdateien:
+- Wiederaufsetzpunkt:
+  C:\Projekte\DartVision-NEO-Codex-Ultimate\tracking\WIEDERAUFNAHME.md
+- Zielverfolgung:
+  C:\Projekte\DartVision-NEO-Codex-Ultimate\tracking\ZIELE_STATUS.json
+- Letzter Zyklusbericht:
+  C:\Projekte\DartVision-NEO-Codex-Ultimate\evidence\2026-11-22\projection-cycle\CYCLE_REPORT.md
+- Release-Gates:
+  C:\Projekte\DartVision-NEO-Codex-Ultimate\RELEASE_GATES.md
+
+
+2. BEWERTUNG DER DATENQUELLEN
+--------------------------------------------------------------------------------
+
+2.1 DeepDarts - wissenschaftliches Keypoint-Modell
+- Paper (CVPR 2021 Workshop, CVSports):
+  https://openaccess.thecvf.com/content/CVPR2021W/CVSports/html/McNally_DeepDarts_Modeling_Keypoints_as_Objects_for_Automatic_Scorekeeping_in_Darts_CVPRW_2021_paper.html
+- Projekt-/Datensatzseite bei IEEE Dataport (Suche nach "DeepDarts"):
+  https://ieee-dataport.org/
+  Hinweis: Fuer den Download ist ein IEEE-Account erforderlich. Die
+  Kennzeichnung ist "Open Access", die kommerzielle Lizenz ist jedoch
+  nicht eindeutig ausgewiesen.
+- Inhalt: ca. 16.000 Bilder mit Keypoints fuer Dartspitzen und
+  Board-Kalibrierungspunkten.
+- Belegte Genauigkeit laut Paper: 94,7 Prozent bei ca. 15.000 Bildern,
+  84 Prozent bei nur 830 Bildern mit Transfer Learning.
+- Eignung: sehr gut als Forschungs- und Pretraining-Basis.
+- Risiko: Lizenz vor einer Veroeffentlichung klaeren. Fuer rein private
+  Wohnzimmer-Nutzung unproblematisch.
+
+2.2 DeepDarts - Quellcode und Modellgewichte
+- Repository:
+  https://github.com/wmcnally/deep-darts
+- Lizenzdatei im Repository (vor Nutzung pruefen):
+  https://github.com/wmcnally/deep-darts/blob/master/LICENSE
+- Lizenzabfrage ueber die GitHub-API (maschinenlesbar):
+  https://api.github.com/repos/wmcnally/deep-darts/license
+- Repository-Metadaten:
+  https://api.github.com/repos/wmcnally/deep-darts
+- Dateibaum des Repositories:
+  https://api.github.com/repos/wmcnally/deep-darts/git/trees/master?recursive=1
+- Hinweis: Eine Code-Lizenz (z. B. MIT oder Apache-2.0) gilt nicht
+  automatisch fuer mitgelieferte Modellgewichte. Gewichte separat pruefen.
+- Eignung: direkt nutzbar fuer Transfer Learning und TFLite-Export.
+
+2.3 Roboflow-Datensaetze fuer Dartspitzen
+- Plattform und Suche:
+  https://universe.roboflow.com/
+  Suchbegriffe: "Dart Tip Detection", "DartsAI", "darttest"
+- Bekannte Projekte mit MIT-Kennzeichnung laut Projektseite:
+  * "Dart Tip Detection": ca. 1.108 Bilder, Keypoint-Detektion
+  * "DartsAI" und "darttest": Keypoint- bzw. Objektdetektion
+- Hinweis: Den exakten Projektpfad jeweils auf der Roboflow-Universe-
+  Seite suchen; die URLs enthalten projektabhaengige Pfade und wurden
+  hier bewusst nicht erfunden.
+- Eignung: gut fuer Feinabstimmung und schnelle Zwischentests,
+  lizenzrechtlich unkritischer als DeepDarts.
+
+2.4 Eigene Wohnzimmer-Aufnahmen
+- Umfang: 150 bis 300 gezielte Bilder
+- Variation: Lichtverhaeltnisse, Kamerawinkel, Dartpositionen,
+  Board-Zustand, Hintergrund
+- Rechte: eigene Daten, volle Verfuegbarkeit
+- Eignung: unverzichtbar fuer die private Zielumgebung und zur
+  Erfuellung des unveraenderlichen Produktvertrags.
+
+
+3. METHODE FUER SCHNELLERES FERTIG-TRAINING
+--------------------------------------------------------------------------------
+
+Schritt 1: Vortrainiertes Keypoint-Modell uebernehmen
+- Statt bei null zu trainieren, wird das DeepDarts-Modell als Basis
+  verwendet und feinabgestimmt.
+- Groesster Zeitgewinn: Die grundlegende Keypoint-Erkennung fuer
+  Dartspitzen und Board-Punkte muss nicht neu gelernt werden.
+
+Schritt 2: Transfer Learning mit wenigen eigenen Bildern
+- Laut Paper reichen 830 Bilder mit Transfer Learning fuer 84 Prozent.
+- Fuer das Wohnzimmer sind 150 bis 300 eigene Aufnahmen realistisch.
+- Ergebnis: an die reale Umgebung angepasstes Modell in wenigen Tagen.
+
+Schritt 3: Gezielte Datenerweiterung (Augmentation)
+- Rotation, Skalierung, perspektivische Verzerrung, Beleuchtungs- und
+  Kontrastvarianten.
+- Ziel: Generalisierung erhoehen, ohne mehr real aufnehmen zu muessen.
+
+Schritt 4: TFLite-Export und On-Device-Inferenz
+- Konvertierung nach TensorFlow Lite fuer lokale Inferenz ohne Cloud.
+- Passt zum Produktvertrag: offline, privat, keine kostenpflichtigen
+  Dienste.
+- Die vorhandene CameraX-Pipeline mit FramePacket und PreviewProjection
+  kann die Inferenz direkt auf den Analyse-Frames ausfuehren.
+
+Schritt 5: Fokus auf die kritischen Gates
+- Board-Keypoints fuer automatische Kalibrierung nutzen.
+- Dartspitzen-Keypoints pro Frame erkennen und an die bestehende
+  Frame-Generation koppeln.
+- Punktebuchung erst nach stabiler, eindeutiger Erkennung, einmalig und
+  transaktional.
+- Emulator-Tests mit echten Testbildern, nicht nur synthetisch.
+
+Werkzeuge und Dokumentation (alle kostenlos, offizielle Quellen):
+- TensorFlow Lite / LiteRT:
+  https://ai.google.dev/edge/litert
+- TensorFlow Lite (klassische Doku):
+  https://www.tensorflow.org/lite
+- Google Colab fuer kostenloses Fine-Tuning:
+  https://colab.research.google.com/
+- Android CameraX Transformations-Doku:
+  https://developer.android.com/media/camera/camerax/transform-output
+- Android PreviewView-Referenz:
+  https://developer.android.com/reference/androidx/camera/view/PreviewView
+- Android ImageInfo (Sensor-zu-Buffer-Matrix):
+  https://developer.android.com/reference/androidx/camera/core/ImageInfo
+- Android CameraControl (Zoom):
+  https://developer.android.com/reference/androidx/camera/core/CameraControl
+
+
+4. ZEITPLAN FUER DEN NAECHSTEN ZYKLUS
+--------------------------------------------------------------------------------
+Schritt                                              Aufwand   Ergebnis
+--------------------------------------------------------------------------------
+DeepDarts-Repo klonen, Modell laden, Inferenz auf    1 Tag     Nachweis, dass
+5 Testbildern testen                                          Modell laeuft
+150-300 eigene Bilder aufnehmen und annotieren       2-3 Tage  Feinabstimmungs-
+(hilfsweise halbautomatisch)                                  datensatz
+Transfer Learning / Fine-Tuning (eigene GPU oder     1-2 Tage  Angepasstes
+kostenlose Colab-Instanz)                                     Modell mit
+                                                              messbarer
+                                                              Genauigkeit
+TFLite-Export und Integration in CameraController    2 Tage    On-Device-
+                                                              Inferenz im
+                                                              Emulator
+Emulator-Tests mit echten Dart-Bildern plus          2 Tage    Belegte Treffer-
+Regressionen                                                  erkennung, keine
+                                                              Regression
+--------------------------------------------------------------------------------
+GESAMT                                               ca. 8-10  Erste echte
+                                                     Tage      Treffererkennung
+                                                              und Kalibrierung
+
+
+5. WICHTIGE EINSCHRAENKUNGEN
+--------------------------------------------------------------------------------
+- Die DeepDarts-Lizenz ist auf IEEE Dataport nicht eindeutig als
+  kommerziell nutzbar gekennzeichnet.
+- Fuer die private Wohnzimmer-Nutzung ist das unproblematisch.
+- Vor einer Veroeffentlichung muss die Lizenz geklaert werden.
+- Die Roboflow-Datensaetze mit MIT-Kennzeichnung sind hier unkritischer.
+- Emulator- und synthetische Ergebnisse sind kein Nachweis fuer echte
+  Kamera-, Scheiben- oder Dartwurf-Erkennung.
+- Ohne physisches Geraet bleibt Gate G04 blockiert.
+- Keine Funktion wird als fertig gemeldet, die nicht getestet ist.
+- Release-Status bleibt ROT.
+
+
+6. FAZIT
+--------------------------------------------------------------------------------
+Der schnellste Weg ist die Kombination aus DeepDarts-Pretraining,
+150 bis 300 eigenen Bildern, Transfer Learning und TFLite-Export.
+Damit kann die Treffererkennung in etwa 8 bis 10 Tagen erstmals belegt
+werden, ohne den Produktvertrag zu verletzen. Der aktuelle Projektstand
+ist dafuer eine gute Basis: Frame-Vertraege und die getestete
+ViewPort-Abbildung sind genau die Infrastruktur, die jetzt mit einem
+Modell gefuellt werden muss.
+
+
+7. QUELLENVERZEICHNIS (ALLE LINKS AUSGESCHRIEBEN)
+--------------------------------------------------------------------------------
+Wissenschaft und Datensaetze:
+[01] https://openaccess.thecvf.com/content/CVPR2021W/CVSports/html/McNally_DeepDarts_Modeling_Keypoints_as_Objects_for_Automatic_Scorekeeping_in_Darts_CVPRW_2021_paper.html
+[02] https://ieee-dataport.org/
+[03] https://github.com/wmcnally/deep-darts
+[04] https://github.com/wmcnally/deep-darts/blob/master/LICENSE
+[05] https://api.github.com/repos/wmcnally/deep-darts
+[06] https://api.github.com/repos/wmcnally/deep-darts/license
+[07] https://api.github.com/repos/wmcnally/deep-darts/git/trees/master?recursive=1
+[08] https://universe.roboflow.com/
+
+Machine Learning und Deployment:
+[09] https://ai.google.dev/edge/litert
+[10] https://www.tensorflow.org/lite
+[11] https://colab.research.google.com/
+
+Android und CameraX:
+[12] https://developer.android.com/media/camera/camerax/transform-output
+[13] https://developer.android.com/reference/androidx/camera/view/PreviewView
+[14] https://developer.android.com/reference/androidx/camera/core/ImageInfo
+[15] https://developer.android.com/reference/androidx/camera/core/CameraControl
+
+Hinweis zu [02] und [08]: Die exakten projektabhaengigen Pfade wurden
+nicht erfunden. Bitte auf der jeweiligen Plattform mit den genannten
+Suchbegriffen aufrufen und die konkrete URL anschliessend hier
+nachtragen.
+
+================================================================================
+ENDE DER DATEI
+================================================================================

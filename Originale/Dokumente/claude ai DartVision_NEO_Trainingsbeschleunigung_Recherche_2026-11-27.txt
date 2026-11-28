@@ -1,0 +1,214 @@
+DARTVISION NEO – RECHERCHE: SCHNELLERE TRAININGSMETHODE (GATES G13/G14)
+Zeitstempel: 27. November 2026
+Ausgangslage laut Audit (Stand 26.11.2026): ca. 18 Wochen Aufwand für 8.000 manuell
+geworfene und annotierte Darts (45 Sek. Erfassung + 120 Sek. Annotation pro Wurf,
+20 Std./Woche).
+
+Ziel dieser Recherche: Methoden finden, mit denen DartVision NEO deutlich schneller
+und mit weniger manuellem Aufwand fertig trainiert werden kann, ohne den
+unveränderlichen Produktvertrag (vollautomatischer, berührungsfreier Dartautomat)
+zu verändern.
+
+================================================================
+1. NICHT BEI NULL ANFANGEN: OFFENE DATENSÄTZE & VORTRAINIERTE MODELLE
+================================================================
+
+Für exakt dieses Problem (automatische Dart-Erkennung/-Wertung per Einzelkamera-
+bild) existiert bereits publizierte Forschung samt Code, Gewichten und Datensätzen:
+
+- DeepDarts (McNally et al., CVSports 2021): Keypoint-Detektor, der Dart-Spitzen UND
+  4 Kalibrierungspunkte des Baords in einem Bild erkennt. Wichtig: Auf einem
+  zweiten, schwierigeren Datensatz mit NUR 830 Bildern (statt 16.000) erreichten die
+  Autoren per Transfer Learning + aufgabenspezifischer Datenaugmentierung bereits
+  84,0% Testgenauigkeit. Code und Datensätze sind frei verfügbar.
+  Paper: https://arxiv.org/abs/2105.09880
+  Code/Repo: https://github.com/wmcnally/deep-darts
+  Datensatz (IEEE DataPort): https://ieee-dataport.org/open-access/deepdarts-dataset
+  (alternative Permalinks: https://ieee-dataport.org/node/4367 und
+  https://ieee-dataport.org/comment/1584)
+
+- "Scored" (Der-Penz, 2025): Offenes Projekt, das ein YOLOv11-Keypose-Modell auf
+  Einzelkamerabildern trainiert, um 4 Board-Kalibrierungspunkte plus Dart-Spitze und
+  -Flight zu erkennen. Direkt als Startpunkt für eigenes Fine-Tuning nutzbar.
+  Repo: https://github.com/der-penz/scored
+
+- Roboflow Universe: Mehrere öffentliche, bereits annotierte Dart-Datensätze mit
+  tausenden Bildern (Dart-Spitze/-Flight-Klassen), inkl. direkt nutzbarer, bereits
+  trainierter Modelle:
+  https://universe.roboflow.com/niklas-bommersbach-jyjff/dart-scorer
+  (Datensatz-Version mit Exportformaten für YOLO, Pascal VOC, TFRecord, PaliGemma):
+  https://universe.roboflow.com/niklas-bommersbach-jyjff/dart-scorer/dataset/16
+  https://universe.roboflow.com/dart-qhrs1/dart-scoring-5lanc
+  Weitere "dart-arrows"-Datensätze mit je 300 bis über 2.000 Bildern sind über die
+  Roboflow-Suche auffindbar.
+
+- Praxisbericht mit YOLOv8 auf Raspberry Pi (zum Abgleich der eigenen Pipeline):
+  https://www.instructables.com/Automatic-Dart-Score-Calculator
+
+NUTZEN FÜR GATE G13/G14: Statt 8.000 eigene Würfe von Grund auf zu labeln, lässt
+sich ein Modell zunächst auf den oben genannten offenen Datensätzen vortrainieren
+bzw. von den vorhandenen Checkpoints (DeepDarts, "Scored", Roboflow-Modelle) aus
+weitertrainieren. Danach werden nur noch so viele eigene, auf die exakte
+Kamera/Board/Beleuchtungs-Situation von DartVision NEO zugeschnittene Bilder
+nachtrainiert ("Fine-Tuning"), wie zum Schließen der verbleibenden Lücke nötig sind
+– laut DeepDarts-Paper können das Größenordnungen weniger als 8.000 Bilder sein.
+
+================================================================
+2. AUTOMATISCHES VORLABELN STATT 120 SEK. VON HAND PRO WURF
+================================================================
+
+Der mit 120 Sekunden pro Wurf veranschlagte Annotationsaufwand lässt sich durch
+automatisches Vorlabeln ("Model-in-the-loop") drastisch senken: Ein Modell schlägt
+die Markierung vor, ein Mensch korrigiert nur noch die Fehler, statt jede Box von
+Hand zu zeichnen.
+
+- Grounded SAM (Grounding DINO + Segment Anything Model 2): Kombination aus einem
+  "Open-Vocabulary"-Objektdetektor (erkennt Objekte anhand von Textbeschreibungen,
+  auch ohne eigenes Training) und einem Segmentierungsmodell. Wird in mehreren
+  aktuellen Arbeiten zur automatischen Datenannotation eingesetzt.
+  Grounded-SAM-Paper: https://arxiv.org/pdf/2401.14159
+  SAM für automatische Annotation (Grounding-DINO-Textprompts):
+  https://arxiv.org/abs/2406.19057
+  MATLAB-Anleitung "Grounded SAM" für automatische Polygon-Labels aus Videoframes:
+  https://www.mathworks.com/help/vision/ug/automate-ground-truth-polygon-labeling-using-grounding-dino-and-segment-anything-model-or-grounded-sam-model.html
+
+- VisioFirm (2026, Forschungsarbeit zu einem browserbasierten Annotationstool auf
+  Basis von Grounding DINO + SAM2): Berichtet eine Reduktion des manuellen
+  Annotationsaufwands um bis zu 90% bei vergleichbarer Label-Qualität.
+  Paper: https://arxiv.org/pdf/2509.04180v1.pdf
+
+- Automatisierte Datenannotation mit großen multimodalen Modellen (Masterarbeit):
+  Zeigt, wie Grounding-DINO-Vorschläge + kurze manuelle Korrektur + aktives Lernen
+  kombiniert werden, um den Annotationsaufwand systematisch zu senken.
+  https://scholarspace.library.gwu.edu/concern/gw_etds/3x816n678
+
+- Roboflow bietet dafür fertige Werkzeuge direkt in der Annotations-Oberfläche:
+  "Label Assist" (eigenes/öffentliches Modell schlägt Boxen für ein geöffnetes Bild
+  vor) und "Auto Label" (automatisches Labeln des gesamten Datensatzes mit einem
+  Foundation-Modell wie SAM 3, GPT- oder Gemini-Modellen oder einem eigenen
+  trainierten Modell).
+  Übersicht: https://docs.roboflow.com/annotate/ai-labeling
+  Label Assist im Detail: https://docs.roboflow.com/datasets/annotate/annotate/ai-labeling/model-assisted-labeling
+  Ankündigung/Hintergrund: https://blog.roboflow.com/announcing-label-assist
+  Vergleich von drei Labeling-Workflows (manuell / Model-in-the-Loop mit aktivem
+  Lernen / vollautomatisch synthetisch) inkl. Playbook:
+  https://roboflow.com/blog/ai-data-labeling
+
+NUTZEN FÜR GATE G13/G14: Sobald ein erstes, auch nur grob funktionierendes Modell
+aus Schritt 1 vorliegt, kann es selbst als Vorlabel-Werkzeug für neue eigene Würfe
+dienen ("Bootstrapping"). Die 120 Sekunden pro Wurf werden dadurch zu einer
+kurzen Kontrolle/Korrektur statt einer Komplettannotation von Grund auf.
+
+================================================================
+3. SYNTHETISCHE TRAININGSDATEN STATT ZUSÄTZLICHER ECHTER WÜRFE
+================================================================
+
+Für kleine, schwer zu erfassende Objekte (wie eine Dart-Spitze im Bild) zeigt die
+aktuelle Forschung, dass computergenerierte ("synthetische") Trainingsbilder reale
+Aufnahmen und Annotation teilweise ersetzen können – bei synthetischen Bildern
+entstehen die Labels automatisch, ohne jede manuelle Arbeit:
+
+- Übersichtsstudie zu synthetischen Daten speziell für kleine Objekte in der
+  Industrie (YOLOv5/YOLOv7): https://arxiv.org/pdf/2401.12729v2.pdf
+- Synthetische Daten für kleine/seltene Objekte mit Unreal Engine 5 (2026):
+  https://digitalcommons.uncfsu.edu/college_health_science_technology/1210
+- MSc-Arbeit zu Objekterkennung bei kleinen Objekten, Vergleich synthetisch vs.
+  real vs. kombiniert: https://norma.ncirl.ie/9312/1/gonzalomauriciobugue%C3%B1ocuadra.pdf
+- "An Annotation Saved is an Annotation Earned": rein synthetisches Training von
+  Objekterkennung aus 3D-Modellen, Label kommen beim Rendern kostenlos mit:
+  https://arxiv.org/pdf/1902.09967
+  Nachfolgende Arbeit "Structured Domain Randomization":
+  https://arxiv.org/pdf/1810.10093
+- Domain Randomization + YOLOv11 (2025/2026) sowie NVIDIA-Isaac-Sim-Studie zu
+  Sim-to-Real-Transfer in der Industrie (zeigt: Mischung aus etwas echten Daten +
+  viel synthetischen Daten schließt die Domänenlücke am besten):
+  https://arxiv.org/pdf/2509.15045v1
+  https://arxiv.org/pdf/2603.28670
+  https://arxiv.org/pdf/2506.07539
+- "LeagueAI": automatisch generierte, domänenrandomisierte Trainingsdaten für
+  Objekterkennung, als Blaupause für ein eigenes kleines Rendering-Setup geeignet:
+  https://arxiv.org/pdf/1905.13546
+- Domain Randomization bei sehr kleinen Objekten (Flugplatz-Fremdkörpererkennung,
+  nur 1,81% reale Objektbilder + synthetische Hintergründe reichten für deutliche
+  Genauigkeitssteigerung): https://arxiv.org/abs/2309.13264v1
+
+NUTZEN FÜR GATE G13/G14: Ein 3D-Modell von Board + Darts (z. B. in Blender oder
+einer Spiele-Engine) mit zufälliger Dart-Position, -Winkel, Beleuchtung, Hintergrund
+und Kameraperspektive liefert praktisch beliebig viele automatisch gelabelte
+Trainingsbilder. Die durchgängige Erkenntnis der Studien: rein synthetisch
+trainierte Modelle performen auf echten Bildern etwas schlechter, aber die
+Kombination "viele synthetische + wenige echte" Bilder kommt nah an "nur echte,
+aber sehr viele" Bilder heran – bei einem Bruchteil des Erfassungs-/Annotations-
+aufwands.
+
+================================================================
+4. WENIGER, ABER GEZIELTER ANNOTIEREN: AKTIVES LERNEN
+================================================================
+
+Statt alle 8.000 Würfe gleichmäßig von Hand zu labeln, markiert aktives Lernen
+("Model-in-the-Loop" in der Roboflow-Quelle oben) nur die Bilder zur manuellen
+Kontrolle, bei denen das aktuelle Modell am unsichersten ist. Bilder, die das Modell
+bereits zuverlässig erkennt, werden übernommen, ohne erneut Zeit zu investieren.
+Quelle (Playbook mit KPIs für diesen Workflow): https://roboflow.com/blog/ai-data-labeling
+
+================================================================
+5. KONKRETER KOMBINIERTER VORSCHLAG FÜR DARTVISION NEO
+================================================================
+
+1. Startgewichte: DeepDarts- oder "Scored"-Checkpoint (bzw. ein Roboflow-
+   Community-Modell) laden statt bei null zu trainieren.
+2. Vortraining/Fine-Tuning auf den offenen Roboflow-/DeepDarts-Datensätzen, damit
+   das Modell Dart-Spitzen und Kalibrierungspunkte grundsätzlich schon erkennt.
+3. Eigene Erfassung (Samsung A55, Zielkamera-Setup) nur noch in deutlich
+   kleinerer Stichprobe, dafür gezielt auf die eigene Kamera-/Licht-/Board-Situation.
+4. Jedes neu erfasste eigene Bild automatisch vom eigenen (bereits brauchbaren)
+   Zwischenmodell oder per Grounded-SAM/Roboflow-Auto-Label vorlabeln lassen;
+   Mensch korrigiert nur noch Fehler statt komplett neu zu zeichnen.
+5. Datensatz zusätzlich mit synthetisch gerenderten Board+Dart-Bildern (Domain
+   Randomization) auffüllen, vor allem für seltene Fälle (extreme Winkel, dichte
+   Dart-Cluster, Gegenlicht).
+6. Aufgabenspezifische Datenaugmentierung wie im DeepDarts-Paper zusätzlich auf
+   jedes reale Bild anwenden, um die effektive Datenmenge je Aufnahme zu
+   vervielfachen.
+7. Aktives Lernen einsetzen, um die ohnehin reduzierte manuelle Prüfung auf die
+   wirklich unsicheren Fälle zu konzentrieren.
+
+Wie stark sich die veranschlagten 18 Wochen dadurch konkret verkürzen, hängt von
+den exakten Akzeptanzkriterien der Gates G13/G14 ab (z. B. geforderte
+Erkennungsgenauigkeit unter realen Wohnzimmerbedingungen) – die oben zitierten
+Arbeiten zeigen aber durchgängig Einsparungen beim Annotationsaufwand von
+typischerweise 50-90% gegenüber rein manueller Erfassung/Annotation, je nach
+Kombination der Methoden.
+
+================================================================
+QUELLEN (vollständig ausgeschrieben)
+================================================================
+https://arxiv.org/abs/2105.09880
+https://github.com/wmcnally/deep-darts
+https://ieee-dataport.org/open-access/deepdarts-dataset
+https://ieee-dataport.org/node/4367
+https://ieee-dataport.org/comment/1584
+https://github.com/der-penz/scored
+https://universe.roboflow.com/niklas-bommersbach-jyjff/dart-scorer
+https://universe.roboflow.com/niklas-bommersbach-jyjff/dart-scorer/dataset/16
+https://universe.roboflow.com/dart-qhrs1/dart-scoring-5lanc
+https://www.instructables.com/Automatic-Dart-Score-Calculator
+https://arxiv.org/pdf/2401.14159
+https://arxiv.org/abs/2406.19057
+https://www.mathworks.com/help/vision/ug/automate-ground-truth-polygon-labeling-using-grounding-dino-and-segment-anything-model-or-grounded-sam-model.html
+https://arxiv.org/pdf/2509.04180v1.pdf
+https://scholarspace.library.gwu.edu/concern/gw_etds/3x816n678
+https://docs.roboflow.com/annotate/ai-labeling
+https://docs.roboflow.com/datasets/annotate/annotate/ai-labeling/model-assisted-labeling
+https://blog.roboflow.com/announcing-label-assist
+https://roboflow.com/blog/ai-data-labeling
+https://arxiv.org/pdf/2401.12729v2.pdf
+https://digitalcommons.uncfsu.edu/college_health_science_technology/1210
+https://norma.ncirl.ie/9312/1/gonzalomauriciobugue%C3%B1ocuadra.pdf
+https://arxiv.org/pdf/1902.09967
+https://arxiv.org/pdf/1810.10093
+https://arxiv.org/pdf/2509.15045v1
+https://arxiv.org/pdf/2603.28670
+https://arxiv.org/pdf/2506.07539
+https://arxiv.org/pdf/1905.13546
+https://arxiv.org/abs/2309.13264v1

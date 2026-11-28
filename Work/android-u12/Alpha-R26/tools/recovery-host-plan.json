@@ -1,0 +1,1 @@
+{"schema":1,"tasks":[{"id":"STATIC","action":"static","depends":[],"timeout_seconds":30},{"id":"HISTORICAL_GATE_AUDIT","action":"gate-audit","depends":[],"timeout_seconds":30},{"id":"HOST_REGRESSION","action":"host-unit","depends":["STATIC"],"timeout_seconds":90}]}

@@ -1,0 +1,118 @@
+{
+  "type": "static",
+  "checked": "2026-11-24T14:27:45.314988+01:00",
+  "result": "PASS",
+  "checks": {
+    "successful_build": true,
+    "all_sources_exact": true,
+    "apk_exact": true,
+    "test_apk_exact": true,
+    "protected_originals_exact": true,
+    "project_git_root": true,
+    "no_remotes": true
+  },
+  "build_receipt": "evidence/2026-11-24/build-142603-322050/receipt.json",
+  "sources_checked": 188,
+  "apk_sha256": "75709cfad87485ce8b004c895d388f7350860ec9dff6721f722f29fffbfc294c",
+  "protected_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "f8ceed633317dd5972c9308cb82c5e80a4af971e5d2a1d8bc5af19d0274e1211",
+      "match": true
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/01_ULTIMATIVER_CODEX_MASTERPROMPT.md",
+      "sha256": "f8d05590e7a2e9314b09024bc04c882feba32f68280dcf479c6cf10ef6e49321",
+      "match": true
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/02_ZIELVERFOLGUNGS_LOOP.md",
+      "sha256": "6a414f2a85ca818c8e9cacd848050dcb1469645e0231f7f00acbfc6e560e8264",
+      "match": true
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/03_UNVERAENDERLICHER_PRODUKTVERTRAG.md",
+      "sha256": "25654cc6d37112878ef9f39c1bb8e7b1091cde6d017232abae3aa46e17ef6f0e",
+      "match": true
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/04_CHAT_CHRONIK_LINKS.md",
+      "sha256": "1215f3c6051086f0bad53c7cf4e3d6fb120e851b542fde2dae5ec97b9f99af67",
+      "match": true
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/05_QUELLEN_UND_RECHERCHE.md",
+      "sha256": "7a573112ab674ae3261ca467b701cb2983795e88998ee2f905e53dd350a3f0d0",
+      "match": true
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/06_GESAMT_INTEGRATION_UND_TESTMATRIX.md",
+      "sha256": "68a11e5eaad5ad520bb5569856916bb32d7cca39d3270b8073fea0e6e650578a",
+      "match": true
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/07_WINDOWS_CODEx_SETUP.md",
+      "sha256": "e023ae3c788eee2c81b9bb003040817d914b9fe2ef83f242611d38899b48a3ad",
+      "match": true
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/08_TECHNIK_ENTSCHEIDUNGSRADAR.md",
+      "sha256": "2268d95d217c771ae450a37d7dc12b15c31aa152fe91e50a3f8e39718bea851a",
+      "match": true
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/09_VOLLSTAENDIGEN_ORIGINALCHAT_EXPORTIEREN.md",
+      "sha256": "31e7240cb369e8dac2c461fe6310ea53d0a82c5eb5690338a93c1a0412413ff7",
+      "match": true
+    },
+    {
+      "path": "CODEX_HANDOFF_2026-11-22/START_HIER.md",
+      "sha256": "1c44eaf2fabd517f62366a806ac869318f83addec73844bc844dc23ff10e6575",
+      "match": true
+    },
+    {
+      "path": "reference-only/DartVision_LIVE_0_5_ULTIMATIVER_GESAMTMASTERPLAN_R3.md",
+      "sha256": "f075ca8246feb2575a7f61fd3b3973dbc2c2cf45236aedea9d8eee83c0e8d44f",
+      "match": true
+    },
+    {
+      "path": "reference-only/DartVision_LIVE_0_7_ULTIMATIVER_UMBAUPLAN_POSITIONIERUNG_R4.md",
+      "sha256": "6caefc06cb183be451c5ec6543d83046be6ebd18f03ae992fa2672fe09a79943",
+      "match": true
+    },
+    {
+      "path": "reference-only/DartVision_LIVE_0_8_ADAPTIVE_SCHEIBEN_ALPHA.zip",
+      "sha256": "15eac6333d01a557c2304f54e1bb9c9d60aadab94ce18c57ff182f7cf14f149e",
+      "match": true
+    },
+    {
+      "path": "reference-only/DartVision_NEO_0_1_1_CODEX_HANDOFF_GRADLE_FIX.zip",
+      "sha256": "96759185c8f2f6edf1f179f3284143a5741b12df1850c156841d8732e6ae65b9",
+      "match": true
+    },
+    {
+      "path": "reference-only/DartVision_NEO_MASTERPLAN_NEUAUFBAU_R1.md",
+      "sha256": "865b04ef8f9ad5e14319e05f711a2b823f9479266eb7c4e81ba4cc84478e4256",
+      "match": true
+    },
+    {
+      "path": "reference-only/README_READ_ONLY.md",
+      "sha256": "56676ad0d8946406def902a74b8a60087224f6f8701a3ff72e1408c19f512272",
+      "match": true
+    },
+    {
+      "path": "reference-only/REFERENCE_SHA256.json",
+      "sha256": "2a4c64c9c38f5ef160d2a4f2a47512f9fb983a6e9853b86cdc06c7bc9708b64b",
+      "match": true
+    },
+    {
+      "path": "reference-only/dartautomat-karella-e-master-wandgeraet-mit-muenzpruefer.jpg",
+      "sha256": "80dcdbdd2121ed5e5906bf274678c80541129300d4a32a26e25a726558c19b6a",
+      "match": true
+    }
+  ],
+  "git_root": "C:/Projekte/DartVision-NEO-Codex-Ultimate",
+  "remotes": [],
+  "physical_device_count": 0,
+  "physical_device_states": []
+}

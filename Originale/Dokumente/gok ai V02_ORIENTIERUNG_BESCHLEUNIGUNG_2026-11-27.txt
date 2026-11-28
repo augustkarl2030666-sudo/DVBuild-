@@ -1,0 +1,152 @@
+DartVision NEO – Beschleunigung der Zahlenorientierung / Kalibrierung
+=======================================================================
+Recherche- und Methodenstand
+Erstellt: Freitag, 27. November 2026, ca. 18:25–18:40 CET
+Status: Marktfreigabe ROT | Formale Abnahme 0/42 | Release-Kandidaten-Gates 0/24
+Produktvertrag unverändert verbindlich.
+
+1. Geprüfter aktueller Engpass (Stand 27.11.2026)
+-------------------------------------------------
+- Geometrie (Sektorgrenzen) funktioniert bereits auf einem Teil der Fotos (8/20 mit vollständigen 20 Sektoren).
+- Zahlenorientierung scheitert systematisch:
+  - Entweder zu wenige über die Scheibe verteilte Schienenfenster
+  - Oder zu schwache / zu wenige akzeptierte Ziffern
+- Radius 1,20 (statt 1,18) liefert mehr Fenster (z. B. Bild 15: 11 → 14), aber keine neue sichere Orientierung.
+- Auf 4 Originalfotos mit sichtbaren Ziffern findet keine getestete Schienenvariante etwas.
+- Konsequenz: Zeichenerkennung ohne vorausgesetzte Zahlenschiene + robustere Orientierungsstrategie sind der nächste Schritt.
+- Bisherige Belege (u. a.):
+  runs/v5-v02-fresh-board-groups-20261127/
+  runs/v5-v02-rail-window-sweep-20261127/
+  runs/v5-v02-native-rail-radii-20261127/
+  runs/v5-v02-detached-digits-20261127/
+
+2. Empfohlene Hauptmethode zur schnellen Fertigstellung
+-------------------------------------------------------
+Gesamtring-Template-Korrelation (bewährt in praxisnahen Single-Camera-Systemen)
+
+Ablauf:
+1. Einmalig (aus dem besten Foto mit 20 Sektorgrenzen oder manuell bestätigt) den gesamten Zahlenring
+   in Board-Koordinaten sampeln und als Template speichern (1-D-Radialprofil oder 2-D-Polar-Abwicklung).
+2. Bei jedem neuen Bild den Ring polar abwickeln bzw. radial samplen.
+3. Die 20 möglichen Sektorverschiebungen (0…19) gegen das Template korrelieren
+   (Normalized Cross-Correlation / NCC oder äquivalent).
+4. Die Verschiebung mit dem höchsten Score ist die Orientierung der 20.
+
+Vorteile gegenüber der aktuellen Pipeline:
+- Benötigt nur EIN gutes Referenz-Template (nicht 20 perfekte Einzelziffern).
+- Robust gegen unscharfe, teilweise verdeckte oder kontrastarme einzelne Ziffern.
+- In der Praxis: 165 von 165 Fotos aus 15 Webcam-Sessions mit einem Template aus einer Session.
+- Sehr gut mit der bereits vorhandenen Geometrie (Bull + Sektorgrenzen) kombinierbar.
+- Offline, keine Cloud, keine ARCore-Pflicht → Produktvertrag konform.
+
+Quelle / Vorbild:
+https://github.com/cruleon/darts_vader
+https://medium.com/@cruleon/dart-s-vader-how-i-taught-a-webcam-to-keep-score-b23a637484c8
+
+Ergänzende / parallele Methoden (priorisiert)
+--------------------------------------------
+A) Polar-Unwrapping + klassisches Template-Matching oder kleines CNN nur auf dem Ring
+   - Ringmaske aus zwei konzentrischen Kreisen → Polar-Koordinatentransformation → Linearisierung
+   - Danach OCR / Template-Matching auf dem abgewickelten Band
+   - Literaturbeispiel (ähnliche Ring-OCR): Online Ring-Masked Polar-Domain OCR
+     https://www.esenyurt.edu.tr/uploads/2026/06/dfmb4b2slidst-online_ring_masked_polar_domain_ocr_and_subpixel_metrology_for_circular_injector_screws.pdf
+
+B) Rot/Grün-Farbparität als harte 36°-Einschränkung
+   - Reduziert den Suchraum der Orientierung auf 2 Möglichkeiten statt 20
+   - Sofort einbaubar, geringe Kosten
+
+C) dartscribe-ähnliche Orientation-Klassifikation (YOLO11n)
+   - crossings.onnx: Bull + Double/Treble-Kreuzungen
+   - orientation.onnx: 20 Klassen (wie viele Segmente die 20 von oben gedreht ist)
+   - Eingabe: Board auf 512×512 rectified
+   - Hugging Face / Modell:
+     https://huggingface.co/geforcefan/dartscribe
+     https://github.com/geforcefan/dartscribe
+   - Nur priorisieren, wenn Template-Korrelation nicht ausreicht.
+
+D) Verbesserte Detached-Digit-Pipeline (Fallback für die 4 schwierigen Fotos)
+   - Adaptive Threshold + lange Striche entfernen + Multi-Scale Template
+   - Bereits angefangen in runs/v5-v02-detached-digits-20261127/
+
+Was nicht priorisieren (Zeitfresser)
+------------------------------------
+- Weiteres Feintuning nur des Schienenradius (1.18 vs 1.20)
+- Vollständiges Deep-Learning-OCR-Training von Grund auf
+- Physische Gerätetests, bevor Orientierung auf den vorhandenen 20 Fotos stabil ≥ 80–90 % ist
+
+3. Konkreter nächster Arbeitsplan (beschleunigt)
+------------------------------------------------
+1. Gesamtring-Template aus dem besten der 8 Fotos mit 20 Sektorgrenzen extrahieren.
+2. Gegen alle 20 Fotos der aktuellen Stichprobe korrelieren (Fail-First-Test + Messwerte).
+3. Parallel: Detached-Digit-Messung auf den 4 schwierigen Fotos fertigstellen und als Fallback behalten.
+4. Rot/Grün-Parität als 36°-Constraint einbauen.
+5. Sobald Orientierung auf ≥ 15/20 Fotos stabil → Kalibrierungsvorschlag wieder aktivieren und
+   bestehende Android-Replays (instrumented) laufen lassen.
+6. Erst danach weitere Gates (physisches Gerät, TTS, echte Würfe, Blindtests).
+
+4. Weitere relevante Quellen (alle Links ausgeschrieben)
+--------------------------------------------------------
+Open-Source- und Praxis-Systeme:
+- https://github.com/cruleon/darts_vader
+- https://medium.com/@cruleon/dart-s-vader-how-i-taught-a-webcam-to-keep-score-b23a637484c8
+- https://huggingface.co/geforcefan/dartscribe
+- https://github.com/geforcefan/dartscribe
+- https://github.com/OpenDartboard/OpenDartboard
+- https://raw.githubusercontent.com/OpenDartboard/OpenDartboard/main/src/detector/geometry/calibration/orientation_processing.cpp
+- https://raw.githubusercontent.com/OpenDartboard/OpenDartboard/main/src/detector/geometry/calibration/geometry_calibration.cpp
+- https://github.com/bnww/dart-sense
+- https://github.com/bnww/dart-sense/blob/main/get_scores.py
+- https://github.com/hanneshoettinger/opencv-steel-darts
+- https://github.com/vassdoki/opencv-darts
+- https://github.com/YellowFive5/DartboardRecognition
+- https://github.com/DartCaller/darts-recognition
+- https://github.com/LarsG21/Darts_Project
+- https://github.com/Der-Penz/Scored
+- https://github.com/KorniiVlasenko/Darts-Game-Analysis-OpenCV
+
+Wissenschaftliche / verwandte Ansätze:
+- DeepDarts (Keypoints as Objects): https://arxiv.org/abs/2105.09880
+  HTML-Version: https://ar5iv.labs.arxiv.org/html/2105.09880
+- Real-time optical dart detection (5 Kameras, 99.63 %): https://journals.sagepub.com/doi/10.3233/ICG-230214
+- Patent Automated Dart Scoring: https://patents.justia.com/patent/20220341716
+- Ring-Masked Polar OCR (Industrie): https://www.esenyurt.edu.tr/uploads/2026/06/dfmb4b2slidst-online_ring_masked_polar_domain_ocr_and_subpixel_metrology_for_circular_injector_screws.pdf
+
+Allgemeine CV-Hilfen (Template Matching / Digit Recognition):
+- https://docs.opencv.org/4.x/d3/dc0/group__imgproc__shape.html
+- https://www.mindee.com/blog/digit-recognition-python-opencv
+- https://stackoverflow.com/questions/79210341/opencv-template-matching-for-playing-cards
+- https://github.com/toouki/Fastest_Image_Pattern_Matching_python
+
+DartLab / verwandte Architektur-Notizen (2026):
+- https://site-two-alpha-44.vercel.app/docs/erkennungsarchitektur/
+- https://site-two-alpha-44.vercel.app/mvp/
+
+5. Technische Skizze für die Ring-Template-Korrelation (Implementierungsrichtung)
+--------------------------------------------------------------------------------
+- Board bereits geometrisch kalibriert → Zentrum + Double-Outer-Radius bekannt.
+- Radialband (z. B. 1.05 … 1.35 × Double-Outer) in Polar-Koordinaten abwickeln
+  (θ = 0…360°, r normalisiert).
+- Intensitätsprofil oder Gradientenprofil über θ mitteln → 1-D-Signatur (Länge z. B. 360 oder 720).
+- Template einmalig aus Referenzbild speichern.
+- Für neues Bild: 20 zyklische Shifts (18° Schritte) berechnen, NCC oder Cosine-Similarity.
+- Optional: 2-D-Korrelation auf dem abgewickelten Ringbild (robuster gegen lokale Störungen).
+- Score-Schwelle + Verteilungsprüfung der unterstützten Sektoren beibehalten.
+- Fail-First: Wenn max. Score unter Schwelle → Fallback auf Detached-Digit oder manuelle Bestätigung
+  (nur einmalig, danach Template speichern).
+
+6. Erwarteter Effekt auf den Zielverfolgungs-Loop
+-------------------------------------------------
+- Orientierungs-Gate (Teil von V02 / Kalibrierung) kann deutlich schneller von „0 Kalibrierungsvorschlägen“
+  auf stabile Vorschläge gebracht werden.
+- Danach können die bestehenden instrumentierten Android-Replays und Host-Regressionen wieder laufen.
+- Physische Kamera-/Wurf-Gates bleiben danach der nächste echte Blocker.
+- Keine Vereinfachung des Produktvertrags: vollautomatisch, möglichst berührungsfrei, offline, evidenzbasiert.
+
+7. Hinweis zur Datei und Weiterarbeit
+-------------------------------------
+Diese Datei fasst die Recherche vom 27.11.2026 zusammen und enthält alle Links ausgeschrieben.
+Sie ersetzt keine Belege in evidence/ oder tracking/ZIELE_STATUS.json.
+Bei Fortsetzung: zuerst Fail-First-Test der Ring-Template-Korrelation auf den vorhandenen 20 Fotos
+dokumentieren, dann in den Gate-Status und das Entwicklungsprotokoll aufnehmen.
+
+Ende der Datei.

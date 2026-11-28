@@ -1,0 +1,2043 @@
+{
+  "summary": [
+    {
+      "zip": "Android\\DartVision-NEO-Projektstand-2026-11-27.zip",
+      "members": 8003,
+      "crc": "PASS",
+      "uncompressed": 426086990
+    },
+    {
+      "zip": "Android\\DartVision-NEO-Uebergabe-direkt-in-Codex.zip",
+      "members": 2727,
+      "crc": "PASS",
+      "uncompressed": 119319280
+    },
+    {
+      "zip": "Android\\DartVision_Android_Projekt_Beta.zip",
+      "members": 46,
+      "crc": "PASS",
+      "uncompressed": 65972
+    },
+    {
+      "zip": "Trainer\\artvision-neo-trainer--master.zip",
+      "members": 40,
+      "crc": "PASS",
+      "uncompressed": 148570
+    },
+    {
+      "zip": "Training\\DartVision-NEO-Training-02-Szenenfilm.zip",
+      "members": 1,
+      "crc": "PASS",
+      "uncompressed": 43184574
+    },
+    {
+      "zip": "Training\\DartVision-NEO-Training-Raster-Wertungsflaeche_2mm.zip",
+      "members": 1,
+      "crc": "PASS",
+      "uncompressed": 151815288
+    }
+  ],
+  "interesting": [
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/CODEX_HANDOFF_2026-11-22/01_ULTIMATIVER_CODEX_MASTERPROMPT.md",
+      "bytes": 12733
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/assets/board-fixtures/captures/capture-081b9026-34ae-5bba-83f6-8667542f41f1/image.png",
+      "bytes": 3363
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/assets/board-fixtures/captures/capture-081b9026-34ae-5bba-83f6-8667542f41f1/manifest.json",
+      "bytes": 945
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/assets/board-fixtures/captures/capture-5ec54e77-6b92-44b9-83fb-89a60b45fd42/image.png",
+      "bytes": 2891
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/assets/board-fixtures/captures/capture-5ec54e77-6b92-44b9-83fb-89a60b45fd42/manifest.json",
+      "bytes": 900
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/assets/board-fixtures/captures/capture-a8a61921-c17e-5c30-9ef0-d6c381ea2f12/image.png",
+      "bytes": 3371
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/assets/board-fixtures/captures/capture-a8a61921-c17e-5c30-9ef0-d6c381ea2f12/manifest.json",
+      "bytes": 945
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/assets/board-fixtures/captures/capture-e82317a7-80a8-5d9a-9989-e8b5f6685b0e/image.png",
+      "bytes": 1333
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/assets/board-fixtures/captures/capture-e82317a7-80a8-5d9a-9989-e8b5f6685b0e/manifest.json",
+      "bytes": 945
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/assets/board-fixtures/captures/capture-f36c8273-aabc-522c-a4b2-6b47906366a7/image.png",
+      "bytes": 4006
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/assets/board-fixtures/captures/capture-f36c8273-aabc-522c-a4b2-6b47906366a7/manifest.json",
+      "bytes": 945
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/assets/board-fixtures/fixture-receipt.json",
+      "bytes": 2079
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/java/de/dartvision/neo/DiagnosticCaptureSmokeTest.kt",
+      "bytes": 10398
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/java/de/dartvision/neo/DiagnosticCaptureStoreTest.kt",
+      "bytes": 8600
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/androidTest/java/de/dartvision/neo/ReferenceTipModelDeviceTest.kt",
+      "bytes": 7550
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/app/src/main/java/de/dartvision/neo/DiagnosticCaptureStore.kt",
+      "bytes": 7444
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/docs/decisions/ADR-006-LOCAL-DIAGNOSTIC-CAPTURE.md",
+      "bytes": 9862
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/docs/decisions/ADR-010-REFERENCE-IMAGE-ADAPTER.md",
+      "bytes": 5264
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/docs/decisions/ADR-014-NATIVE-SESSION-RECEIPTS.md",
+      "bytes": 4161
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/engine/src/test/kotlin/de/dartvision/neo/domain/OpticalEvidenceIsolationTest.kt",
+      "bytes": 2614
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/evidence/2026-11-24/build-142603-322050/receipt.json",
+      "bytes": 46767
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/evidence/2026-11-24/emulator-tests-143347-078080/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/evidence/2026-11-27/a55-indicators-and-capture/a55-indicators-and-capture.json",
+      "bytes": 1350
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/evidence/2026-11-27/camera-flow-device-recovery/virtual-cover-receipt.json",
+      "bytes": 1781
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/evidence/2026-11-27/incomplete-acquisition-cover/receipt.json",
+      "bytes": 1779
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/evidence/2026-11-27/incomplete-acquisition/camera-receipt.json",
+      "bytes": 1819
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/evidence/a55-launch-20261127T183631Z-07c36378/receipt.json",
+      "bytes": 504
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/reference-only/DartVision_LIVE_0_8_ADAPTIVE_SCHEIBEN_ALPHA.zip",
+      "bytes": 137474
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/tools/dartscribe_contact_model.py",
+      "bytes": 17707
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/tools/model_intake.py",
+      "bytes": 4078
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/tools/test_dartscribe_contact_model.py",
+      "bytes": 4274
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/tools/test_model_intake_recovery.py",
+      "bytes": 3146
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/tools/test_receipt_publication_recovery.py",
+      "bytes": 3746
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/tools/test_validate_captures.py",
+      "bytes": 12349
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Alpha-R26/tools/validate-captures.py",
+      "bytes": 12382
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/CODEX_HANDOFF_2026-11-22/01_ULTIMATIVER_CODEX_MASTERPROMPT.md",
+      "bytes": 12806
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/assets/board-fixtures/captures/capture-081b9026-34ae-5bba-83f6-8667542f41f1/image.png",
+      "bytes": 3363
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/assets/board-fixtures/captures/capture-081b9026-34ae-5bba-83f6-8667542f41f1/manifest.json",
+      "bytes": 945
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/assets/board-fixtures/captures/capture-5ec54e77-6b92-44b9-83fb-89a60b45fd42/image.png",
+      "bytes": 2891
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/assets/board-fixtures/captures/capture-5ec54e77-6b92-44b9-83fb-89a60b45fd42/manifest.json",
+      "bytes": 900
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/assets/board-fixtures/captures/capture-a8a61921-c17e-5c30-9ef0-d6c381ea2f12/image.png",
+      "bytes": 3371
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/assets/board-fixtures/captures/capture-a8a61921-c17e-5c30-9ef0-d6c381ea2f12/manifest.json",
+      "bytes": 945
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/assets/board-fixtures/captures/capture-e82317a7-80a8-5d9a-9989-e8b5f6685b0e/image.png",
+      "bytes": 1333
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/assets/board-fixtures/captures/capture-e82317a7-80a8-5d9a-9989-e8b5f6685b0e/manifest.json",
+      "bytes": 945
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/assets/board-fixtures/captures/capture-f36c8273-aabc-522c-a4b2-6b47906366a7/image.png",
+      "bytes": 4006
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/assets/board-fixtures/captures/capture-f36c8273-aabc-522c-a4b2-6b47906366a7/manifest.json",
+      "bytes": 945
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/assets/board-fixtures/fixture-receipt.json",
+      "bytes": 2079
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/java/de/dartvision/neo/DiagnosticCaptureSmokeTest.kt",
+      "bytes": 10522
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/androidTest/java/de/dartvision/neo/DiagnosticCaptureStoreTest.kt",
+      "bytes": 8735
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/app/src/main/java/de/dartvision/neo/DiagnosticCaptureStore.kt",
+      "bytes": 7580
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/docs/decisions/ADR-006-LOCAL-DIAGNOSTIC-CAPTURE.md",
+      "bytes": 8364
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/docs/decisions/ADR-010-REFERENCE-IMAGE-ADAPTER.md",
+      "bytes": 5351
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/all-python-tests-receipt.json",
+      "bytes": 242
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/cli-receipt.json",
+      "bytes": 2139
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/fail-first-receipt.json",
+      "bytes": 276
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/final-cli/cli-receipt.json",
+      "bytes": 2781
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/final-cli/fixture-capture-integrity.json",
+      "bytes": 2314
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/final-cli/fixture-fixture-receipt.json",
+      "bytes": 2079
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/final-python-tests-receipt.json",
+      "bytes": 242
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/first-implementation-receipt.json",
+      "bytes": 253
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/fixture-capture-integrity.json",
+      "bytes": 2314
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/fixture-fixture-receipt.json",
+      "bytes": 2079
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/verified/cli-receipt.json",
+      "bytes": 2815
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/verified/fixture-capture-integrity.json",
+      "bytes": 2314
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/verified/fixture-fixture-receipt.json",
+      "bytes": 2079
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/board-replay-cycle/verified/negative-cli-receipt.json",
+      "bytes": 1453
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-180106-531606/receipt.json",
+      "bytes": 4271
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-181115-976083/receipt.json",
+      "bytes": 4391
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-181452-776160/receipt.json",
+      "bytes": 4391
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-181730-888271/receipt.json",
+      "bytes": 4413
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-182335-110426/receipt.json",
+      "bytes": 4391
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-183434-935141/receipt.json",
+      "bytes": 4391
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-191438-050045/receipt.json",
+      "bytes": 4533
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-193203-563597/receipt.json",
+      "bytes": 5349
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-195949-709928/receipt.json",
+      "bytes": 5349
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-200603-620042/receipt.json",
+      "bytes": 5779
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-201011-211831/receipt.json",
+      "bytes": 5779
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-230914-455218/receipt.json",
+      "bytes": 5458
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-231237-158700/receipt.json",
+      "bytes": 6073
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-231755-051648/receipt.json",
+      "bytes": 6073
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-233214-347434/receipt.json",
+      "bytes": 6222
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/build-233834-142165/receipt.json",
+      "bytes": 6509
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/camera-denied-195149-703700/receipt.json",
+      "bytes": 483
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/camera-denied-195241-260126/receipt.json",
+      "bytes": 501
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/camera-denied-195424-782938/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/camera-denied-230600-342206/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/camera-denied-232240-799974/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/camera-denied-234917-833026/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/camera-permission-denied/receipt.json",
+      "bytes": 544
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/CYCLE_REPORT.md",
+      "bytes": 8323
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/boot-diagnosis.json",
+      "bytes": 31024
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/boot-logcat.txt",
+      "bytes": 26692
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/boot-stall-processes.json",
+      "bytes": 653
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/boot-stall-shutdown.txt",
+      "bytes": 54
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/capture-export.json",
+      "bytes": 565
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/capture-integrity.json",
+      "bytes": 586
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/checkpoint-current.json",
+      "bytes": 4382
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/checkpoint-final.json",
+      "bytes": 4382
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/diff-check.txt",
+      "bytes": 1046
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/final-preservation.json",
+      "bytes": 744
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/gate-audit-final.txt",
+      "bytes": 209
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/native-capture.txt",
+      "bytes": 275
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/shutdown-processes.json",
+      "bytes": 652
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/shutdown.txt",
+      "bytes": 94
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/staged-whitespace-review.json",
+      "bytes": 1200
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/static-receipt.json",
+      "bytes": 165
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/static.txt",
+      "bytes": 1071
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/tracker-before.json",
+      "bytes": 16453
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/tracking-preservation-after.json",
+      "bytes": 746
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/tracking-preservation-before.json",
+      "bytes": 207
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/validator-tests-receipt.json",
+      "bytes": 262
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/validator-tests.txt",
+      "bytes": 1157
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/capture-cycle/zygote-threads.txt",
+      "bytes": 89
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/data-source-review/receipt.json",
+      "bytes": 847
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-181334-007824/receipt.json",
+      "bytes": 608
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-181611-302055/receipt.json",
+      "bytes": 676
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-182112-568494/receipt.json",
+      "bytes": 676
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-182749-188603/receipt.json",
+      "bytes": 607
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-183724-351957/receipt.json",
+      "bytes": 676
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-184855-455145/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-191947-309567/receipt.json",
+      "bytes": 700
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-193713-754791/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-194128-091277/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-200214-705518/receipt.json",
+      "bytes": 699
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-200810-030404/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-201232-243591/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-230257-820392/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-231455-966452/receipt.json",
+      "bytes": 699
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-231950-767060/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-232109-876998/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-233403-292687/receipt.json",
+      "bytes": 699
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-234601-255770/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/emulator-tests-234718-287120/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/p1-build-attempt-02.log",
+      "bytes": 4318
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/process-recovery-182359-842293/receipt.json",
+      "bytes": 393
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/process-recovery-183018-744020/receipt.json",
+      "bytes": 379
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/process-recovery-183930-203205/receipt.json",
+      "bytes": 393
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/process-recovery-185011-235300/receipt.json",
+      "bytes": 654
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/process-recovery-194618-876781/receipt.json",
+      "bytes": 654
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/process-recovery-230501-101493/receipt.json",
+      "bytes": 654
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/process-recovery-232138-407377/receipt.json",
+      "bytes": 654
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/process-recovery-234811-499105/receipt.json",
+      "bytes": 654
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/setup-recovery-194418-960606/receipt.json",
+      "bytes": 952
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/setup-recovery-230429-960162/receipt.json",
+      "bytes": 952
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/setup-recovery-232116-223961/receipt.json",
+      "bytes": 952
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-22/setup-recovery-234734-304507/receipt.json",
+      "bytes": 952
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/additional-reference-cycle/additive-save-receipt.json",
+      "bytes": 330
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/additional-reference-cycle/candidate-flickr-1502289625/download-receipt.json",
+      "bytes": 837
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/board-candidate-cycle/final-native/export-receipt.json",
+      "bytes": 384
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/board-candidate-cycle/python-tests-final-receipt.json",
+      "bytes": 258
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/board-candidate-cycle/python-tests-receipt.json",
+      "bytes": 242
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/board-reference-cycle/cli-before-compatibility-receipt.json",
+      "bytes": 1171
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/board-reference-cycle/cli-receipt.json",
+      "bytes": 1469
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/board-reference-cycle/test-receipt.json",
+      "bytes": 1065
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-001724-632158/receipt.json",
+      "bytes": 9131
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-002312-963243/receipt.json",
+      "bytes": 12111
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-002925-590269/receipt.json",
+      "bytes": 21241
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-003354-098386/receipt.json",
+      "bytes": 21241
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-004311-939250/receipt.json",
+      "bytes": 36141
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-084922-323183/receipt.json",
+      "bytes": 36721
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-085016-357902/receipt.json",
+      "bytes": 37191
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-091315-614211/receipt.json",
+      "bytes": 37339
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-092116-631785/receipt.json",
+      "bytes": 37554
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-092435-830128/receipt.json",
+      "bytes": 38306
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-092743-992387/receipt.json",
+      "bytes": 38445
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-093122-419923/receipt.json",
+      "bytes": 38445
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-093528-201487/receipt.json",
+      "bytes": 38445
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-120544-075189/receipt.json",
+      "bytes": 38121
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-120737-134510/receipt.json",
+      "bytes": 38263
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-120847-230913/receipt.json",
+      "bytes": 38263
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-121018-215715/receipt.json",
+      "bytes": 38263
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-121158-133862/receipt.json",
+      "bytes": 38263
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-121320-212505/receipt.json",
+      "bytes": 38733
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-123219-770413/receipt.json",
+      "bytes": 38413
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-123536-714857/receipt.json",
+      "bytes": 39029
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-123757-658252/receipt.json",
+      "bytes": 39029
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-125547-693468/receipt.json",
+      "bytes": 38559
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/build-130256-918080/receipt.json",
+      "bytes": 39640
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/camera-denied-005244-695096/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/camera-denied-085631-283683/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/camera-denied-094337-162958/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/camera-denied-121921-346035/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/camera-denied-124457-858534/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/camera-denied-131610-986393/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-002724-940326/receipt.json",
+      "bytes": 699
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-003222-911288/receipt.json",
+      "bytes": 699
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-003657-583291/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-003850-975979/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-004728-317729/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-004959-393194/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-085139-024400/receipt.json",
+      "bytes": 317
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-085209-208520/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-085329-166613/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-091417-963463/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-092843-753386/receipt.json",
+      "bytes": 699
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-093301-021451/receipt.json",
+      "bytes": 699
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-093731-366247/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-093742-717942/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-093952-399227/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-121430-972686/receipt.json",
+      "bytes": 285
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-121457-263135/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-121646-090411/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-124012-361831/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-124158-919403/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-130628-517599/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/emulator-tests-130938-835010/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/horizon-reference-cycle/additive-update-receipt.json",
+      "bytes": 417
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/horizon-reference-cycle/candidate-flickr-400463556/download-receipt.json",
+      "bytes": 829
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/horizon-reference-cycle/reference-export-receipt.json",
+      "bytes": 1701
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/horizon-reference-cycle/synthetic-export-receipt.json",
+      "bytes": 561
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/process-recovery-005130-937767/receipt.json",
+      "bytes": 654
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/process-recovery-085459-335172/receipt.json",
+      "bytes": 654
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/process-recovery-094225-970655/receipt.json",
+      "bytes": 654
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/process-recovery-121803-595704/receipt.json",
+      "bytes": 654
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/process-recovery-124329-543669/receipt.json",
+      "bytes": 654
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/process-recovery-131230-994904/receipt.json",
+      "bytes": 654
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/reference-native-cycle/native-export-receipt.json",
+      "bytes": 594
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/reference-native-cycle/python-test-receipt.json",
+      "bytes": 797
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/resume-start1/final-admin-receipt.json",
+      "bytes": 1106
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/ring-geometry-cycle/additive-update-receipt.json",
+      "bytes": 433
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/ring-geometry-cycle/reference-export-receipt.json",
+      "bytes": 1142
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/ring-geometry-cycle/synthetic-export-receipt.json",
+      "bytes": 553
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/ring-pair-cycle/additive-update-receipt.json",
+      "bytes": 422
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/ring-pair-cycle/reference-export-receipt.json",
+      "bytes": 881
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/ring-pair-cycle/synthetic-export-receipt.json",
+      "bytes": 538
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/setup-recovery-004005-303774/receipt.json",
+      "bytes": 952
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/setup-recovery-005016-148012/receipt.json",
+      "bytes": 952
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/setup-recovery-085359-976175/receipt.json",
+      "bytes": 952
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/setup-recovery-094110-803956/receipt.json",
+      "bytes": 952
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/setup-recovery-121700-752979/receipt.json",
+      "bytes": 952
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/setup-recovery-124223-756606/receipt.json",
+      "bytes": 952
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/setup-recovery-131005-331446/receipt.json",
+      "bytes": 952
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/structure-cycle/additive-save-receipt.json",
+      "bytes": 539
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-23/structure-cycle/final-export-receipt.json",
+      "bytes": 569
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/beta-1-testpackage/receipt.json",
+      "bytes": 791
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/board-illuminant-cycle/run-receipts.json",
+      "bytes": 414
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-065455-889062/receipt.json",
+      "bytes": 40255
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-070133-816904/receipt.json",
+      "bytes": 39936
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-070332-301531/receipt.json",
+      "bytes": 40553
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-071231-003191/receipt.json",
+      "bytes": 40083
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-071451-176346/receipt.json",
+      "bytes": 40553
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-071612-987796/receipt.json",
+      "bytes": 40553
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-072405-535236/receipt.json",
+      "bytes": 40083
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-072519-767181/receipt.json",
+      "bytes": 40553
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-073320-358203/receipt.json",
+      "bytes": 40234
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-073501-031505/receipt.json",
+      "bytes": 40851
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-074521-131047/receipt.json",
+      "bytes": 40381
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-074659-910077/receipt.json",
+      "bytes": 41466
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-075120-063085/receipt.json",
+      "bytes": 41603
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-075855-285664/receipt.json",
+      "bytes": 41133
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-080038-332982/receipt.json",
+      "bytes": 41603
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-081244-072842/receipt.json",
+      "bytes": 41133
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-081447-609517/receipt.json",
+      "bytes": 41604
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-081833-471350/receipt.json",
+      "bytes": 41604
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-082614-052996/receipt.json",
+      "bytes": 41286
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-082836-961655/receipt.json",
+      "bytes": 41906
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-083217-591396/receipt.json",
+      "bytes": 41906
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-083815-188575/receipt.json",
+      "bytes": 41906
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-084028-244820/receipt.json",
+      "bytes": 42038
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-084702-993565/receipt.json",
+      "bytes": 41567
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-084933-872345/receipt.json",
+      "bytes": 42621
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-085647-797928/receipt.json",
+      "bytes": 42621
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-085820-660478/receipt.json",
+      "bytes": 42621
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-090537-392261/receipt.json",
+      "bytes": 42297
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-090754-486482/receipt.json",
+      "bytes": 42911
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-090958-964764/receipt.json",
+      "bytes": 42911
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-091522-996675/receipt.json",
+      "bytes": 42591
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-091708-802796/receipt.json",
+      "bytes": 43209
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-092322-406186/receipt.json",
+      "bytes": 42738
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-092501-256484/receipt.json",
+      "bytes": 43340
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-093200-185476/receipt.json",
+      "bytes": 43022
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-093344-199582/receipt.json",
+      "bytes": 43642
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-094009-182790/receipt.json",
+      "bytes": 43171
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-094227-399803/receipt.json",
+      "bytes": 43792
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-094941-603312/receipt.json",
+      "bytes": 43476
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-095302-491698/receipt.json",
+      "bytes": 43804
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-095428-527385/receipt.json",
+      "bytes": 44242
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-100553-649724/receipt.json",
+      "bytes": 44394
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-101358-101236/receipt.json",
+      "bytes": 44070
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-101558-537816/receipt.json",
+      "bytes": 44213
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-101711-207556/receipt.json",
+      "bytes": 44684
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-102729-713182/receipt.json",
+      "bytes": 44359
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-102846-424538/receipt.json",
+      "bytes": 44830
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-103614-720531/receipt.json",
+      "bytes": 44981
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-104207-877884/receipt.json",
+      "bytes": 44510
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-104335-918003/receipt.json",
+      "bytes": 45126
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-105703-173300/receipt.json",
+      "bytes": 44804
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-105847-718877/receipt.json",
+      "bytes": 45275
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-111014-215541/receipt.json",
+      "bytes": 44954
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-111518-433444/receipt.json",
+      "bytes": 45571
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-112904-406573/receipt.json",
+      "bytes": 45722
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-113704-817269/receipt.json",
+      "bytes": 45722
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-114420-451031/receipt.json",
+      "bytes": 45402
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-114705-798437/receipt.json",
+      "bytes": 46020
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-115925-750849/receipt.json",
+      "bytes": 46020
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-120706-447086/receipt.json",
+      "bytes": 45706
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-120816-148588/receipt.json",
+      "bytes": 46177
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-122208-056138/receipt.json",
+      "bytes": 46177
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-122512-998932/receipt.json",
+      "bytes": 46177
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-125809-980157/receipt.json",
+      "bytes": 45706
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-125955-588778/receipt.json",
+      "bytes": 46177
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-130437-740123/receipt.json",
+      "bytes": 45860
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-130634-015731/receipt.json",
+      "bytes": 46481
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-131953-743441/receipt.json",
+      "bytes": 46481
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-132409-341051/receipt.json",
+      "bytes": 46481
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-133909-328568/receipt.json",
+      "bytes": 46481
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-134112-355479/receipt.json",
+      "bytes": 46767
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-134327-259609/receipt.json",
+      "bytes": 46767
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-135010-393349/receipt.json",
+      "bytes": 46767
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-135143-380955/receipt.json",
+      "bytes": 46767
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-135445-583349/receipt.json",
+      "bytes": 46767
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-141646-947512/receipt.json",
+      "bytes": 46767
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-142035-718599/receipt.json",
+      "bytes": 46767
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-142308-851324/receipt.json",
+      "bytes": 46767
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/build-142603-322050/receipt.json",
+      "bytes": 46767
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/bull-refinement-cycle/run-receipts.json",
+      "bytes": 301
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-070748-398666/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-072010-957512/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-072940-498224/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-073909-801207/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-075455-286743/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-080453-568266/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-082159-721306/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-083603-163264/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-084423-056451/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-085339-097563/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-090226-778699/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-091319-714265/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-092101-750998/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-092856-294756/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-093757-723640/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-094654-460370/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-095834-744363/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-102420-780673/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-103217-710872/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-105433-101771/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-110707-303894/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-112041-411595/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-115514-644870/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-121842-683492/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-131702-693212/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-133646-176897/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-134729-998252/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-135900-063460/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-denied-143642-330353/receipt.json",
+      "bytes": 683
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/camera-occlusion-cycle/fail-first-video-option.log",
+      "bytes": 261
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/color-band-evidence-cycle/reference-export-receipt.json",
+      "bytes": 2123
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/contact-ranker-cycle/replay-receipt.json",
+      "bytes": 2092
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/contact-review-cycle/synthetic-input-receipt.json",
+      "bytes": 584
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/dartscribe-replay-113059-459517/receipt.json",
+      "bytes": 1019
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/dartscribe-replay-113828-275073/receipt.json",
+      "bytes": 1111
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/dartscribe-replay-113838-789954/receipt.json",
+      "bytes": 1107
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/dartscribe-replay-114929-788522/receipt.json",
+      "bytes": 1108
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/dartscribe-replay-120108-893010/receipt.json",
+      "bytes": 1109
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/dartscribe-replay-121409-580914/receipt.json",
+      "bytes": 1111
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/dartscribe-replay-131244-552631/receipt.json",
+      "bytes": 1111
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/dartscribe-replay-133218-478211/receipt.json",
+      "bytes": 1111
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/diagnostic-sequence-cycle/capture-targeted-logcat.log",
+      "bytes": 3975
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/diagnostic-sequence-cycle/sequence-export-receipt.json",
+      "bytes": 834
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-065659-031264/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-070528-463504/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-070632-647202/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-071733-731520/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-071855-779780/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-072710-536009/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-072826-367054/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-073638-169276/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-073754-280596/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-074841-542408/receipt.json",
+      "bytes": 699
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-075229-524220/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-075337-694762/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-080221-412715/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-080338-319952/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-081632-445915/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-081925-318785/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-082041-675556/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-083032-901431/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-083304-974663/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-083442-892973/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-083912-576240/receipt.json",
+      "bytes": 699
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-084140-696160/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-084203-689318/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-084307-046998/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-085053-476860/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-085115-609138/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-085223-635404/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-085805-730806/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-085940-640676/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-085950-809875/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-090109-641315/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-090911-412056/receipt.json",
+      "bytes": 699
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-091048-029275/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-091058-085990/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-091202-131446/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-091827-392297/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-091838-584568/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-091943-237943/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-092618-637266/receipt.json",
+      "bytes": 630
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-092629-759039/receipt.json",
+      "bytes": 631
+    },
+    {
+      "zip": "DartVision-NEO-Projektstand-2026-11-27.zip",
+      "name": "Uebergabe-Worktree/evidence/2026-11-24/emulator-tests-092738-160644/receipt.json",
+      "bytes": 630
+    }
+  ],
+  "interesting_count": 1234
+}

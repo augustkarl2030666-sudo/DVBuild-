@@ -1,0 +1,934 @@
+mkdir -p /home/workdir/artifacts/artvision /home/workdir/artifacts/reallife && unzip -o "/home/workdir/attachments/artvision-neo-trainer--master.zip" -d /home/workdir/artifacts/artvision && unzip -o "/home/workdir/attachments/Real-Life-Trainingstool für DartVision NEO entwickeln.zip" -d /home/workdir/artifacts/reallife && ls -la /home/workdir/artifacts/artvision /home/workdir/artifacts/reallifeArchive:  /home/workdir/attachments/artvision-neo-trainer--master.zip
+4b19a65b4c866f6a143ee04ce3193ffb0632bed6
+   creating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/.gitignore  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/README.md  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/requirements.txt  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/run.py  
+   creating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/samples/
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/samples/make_sample.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/samples/sample-board.png  
+   creating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_background.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_board.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_cache.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_dataset.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_detector.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_entry.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_homography.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_replay.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_scoring.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_scoring_stress.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_simulation.py  
+   creating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tools/
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tools/build_all.bat  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tools/build_exe.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tools/installer.iss  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--mas
+
+... [110 characters truncated] ...
+
+lease_check.py  
+   creating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/__init__.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/app.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/background.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/board.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/cache.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/dataset.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/detector.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/gui.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/homography.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/render.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/replay.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/scoring.py  
+  inflating: /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/simulation.py  
+Archive:  /home/workdir/attachments/Real-Life-Trainingstool für DartVision NEO entwickeln.zip
+ extracting: /home/workdir/artifacts/reallife/8328-ic3y8wahswehrfg_2026-11-28_01-48-05_3375.webp  
+ extracting: /home/workdir/artifacts/reallife/dartboard-realistic.png  
+ extracting: /home/workdir/artifacts/reallife/HyperrealistischesProfi-DartboardmitChromdraht.png  
+ extracting: /home/workdir/artifacts/reallife/e7d8bb24-734a-4126-9c41-fa60f78cb6a3.png  
+/home/workdir/artifacts/artvision:
+total 0
+drwxr-xr-x 2 root root 0 Nov 28 06:44 .
+drwxr-xr-x 2 root root 0 Nov 28 06:44 ..
+drwxr-xr-x 2 root root 0 Nov 28 06:44 artvision-neo-trainer--master
+
+/home/workdir/artifacts/reallife:
+total 775
+drwxr-xr-x 2 root root       0 Nov 28 06:44 .
+drwxr-xr-x 2 root root       0 Nov 28 06:44 ..
+-rw-r--r-- 1 root root  181758 Nov 28 06:44 8328-ic3y8wahswehrfg_2026-11-28_01-48-05_3375.webp
+-rw-r--r-- 1 root root 3121025 Nov 28 06:44 HyperrealistischesProfi-DartboardmitChromdraht.png
+-rw-r--r-- 1 root root 2789259 Nov 28 06:44 dartboard-realistic.png
+-rw-r--r-- 1 root root  253358 Nov 28 06:44 e7d8bb24-734a-4126-9c41-fa60f78cb6a3.png$ find /home/workdir/artifacts/artvision -type f | head -50 && echo "====" && cat /home/workdir/artifacts/artvision/artvision-neo-trainer--master/README.md/home/workdir/artifacts/artvision/artvision-neo-trainer--master/.gitignore
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/README.md
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/requirements.txt
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/run.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_background.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_board.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_cache.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_dataset.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_detector.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_entry.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_homography.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_replay.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_scoring.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_scoring_stress.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/tests/test_simulation.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/__init__.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/app.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/background.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/board.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/cache.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/dataset.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/detector.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/gui.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/homography.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/render.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/replay.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/scoring.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/simulation.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/samples/make_sample.py
+/home/workdir/artifacts/artvision/artvision-neo-trainer--master/samples/sample-b
+
+... [4910 characters truncated] ...
+
+je Tor, SHA-256 der
+Kernmodule, Grenzen der Belege): Unit-Tests, Lint, Engine (8 Modi × Seeds mit
+Sieger), Detector-Präzision (normal + 23° gedreht + Dart-Verdeckungen),
+Datensatz-Integrität, Homographie-Sweeps (Keystone 0–15 %, Rotation 0–30°,
+Tor: 100 % bei moderaten, ≥ 95 % bei Extrembereichen), Performance
+(< 600 ms/Frame), Kompilierung, Paket-Konsistenz. Aktueller Stand: **9/9 GRÜN**.
+Alle Belege sind synthetisch; simulierte Treffer sind keine echten Treffer-Belege.
+
+## Änderungshistorie
+
+- **0.1.5** — EXE-Start gefixt: PyInstaller-Einstiegspunkt ist jetzt `run.py`
+  (Projektstamm); zuvor brach die gebaute EXE mit `ImportError: attempted
+  relative import` beim Start ab (Installation an sich war erfolgreich).
+  2 Einstiegs-Regressionstests. 69/69 Unit-Tests.
+- **0.1.4** — Release-Prüfstand `tools/release_check.py`: 9 Abnahmetore in einem
+  Lauf mit belegbasiertem RELEASE-BERICHT; Engine-Stresstest (alle Modi × Seeds
+  mit Sieger, auch 3 Spieler) als Unit-Tests; saubere Abhängigkeitsprüfung im
+  EXE-Bau (pyflakes ohne Befunde). 67/67 Unit-Tests, Prüfstand 9/9 GRÜN.
+- **0.1.3** — Rotations-Augmentierung (`rotation_deg`, Homographie trägt die
+  Drehung mit; Homographie-Pfad 100 % Wert-Genauigkeit bis 30° Drehung und
+  20 % Keystone, affin bricht ein). Detector: flächengewichtetes Radiusprofil
+  vektorisiert (2,3 s → 0,4 s je Frame, ~6×), Kantenradius-Messung gegen
+  Draht-Kerben (Render-Radius 0,1 % Fehler), Kandidaten-Suche mit Stride 2,
+  Feinjustierung mit voller Auflösung; robust bei gedrehter Scheibe und
+  Dart-Verdeckungen. Datensatz: Skalierung und Drehung erfolgen um den
+  Scheibenmittelpunkt — dezentrierte Scheiben bleiben bei Rotation vollständig
+  im Bild (vorher bis 40 px abgeschnitten). 65/65 Unit-Tests.
+- **0.1.2** — Regel-Fixes in der Engine: `mode` je Spielklasse gesetzt (Zielwahl war
+  in allen Nicht-X01-Moden blind), Around the Clock zählt T/D-Treffer und crasht
+  nicht mehr bei Fehlwürfen, Shanghai erkennt S/D/T der Runde, Halve It wertet
+  T/D-Treffer als Treffer und Ziel 25 ist anspielbar, numpy-RNG-Kompatibilität.
+  60/60 Unit-Tests, Stresstest 21/21 (alle 8 Modi × 7 Seeds mit Sieger).
+- **0.1.1** — Perspektiv-Augmentierung mit Homographie-Labels; Keystone-Sweep im
+  Prüfstand: 100 % Wert-Genauigkeit bis 6 % Verzerrung (affin 61 %). Lesbare
+  Dart-Labels (skalierbarer Font-Fallback), Besuchs-Raster 4×7.
+- **0.1.0** — Erster Stand: GUI (5 Tabs), 8 Spielmodi, Detector + Freistellung,
+  SHA-gebundene Datensätze, Windows-EXE/Setup-Bau.$ wc -l /home/workdir/artifacts/artvision/artvision-neo-trainer--master/README.md && head -n 200 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/README.md141 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/README.md
+# DartVision NEO Trainer
+
+**Stand 28.11.2026 · 0.1.0 · Automatisches visuelles Trainings-Simulationstool für Windows**
+
+Eigenständiges Offline-Werkzeug neben DartVision NEO 0.1. Es macht die Trainingsarbeit
+sichtbar und messbar: eigenes Scheibenfoto kalibrieren, Treffer und simulierte
+Match-Darts darüber zeichnen, Streumodelle spielen lassen, Heatmaps erzeugen und
+SHA-gebundene Trainingsdatensätze exportieren.
+
+**Komplett offline. Keine Internet-, Mikrofon- oder Kameraberechtigung. Keine Uploads.**
+
+## Funktionen
+
+- **Scheibe & Kalibrierung** — Foto laden (z. B. das eigene Blade-6-Foto), automatische
+  Erkennung von Mitte und Doppelring, Feinkalibrierung per Mausklick, Hintergrund
+  transparent freistellen, alles mit SHA-256 im lokalen Offline-Cache.
+- **Match-Simulation** — 501/301/701 (Double In/Out), Count-Up, Around the Clock,
+  Cricket, Shanghai, Halve It. Spieler mit einstellbarer Streuung, intelligente
+  Checkout-Zielwahl, Partie wird Dart für Dart auf die Scheibe gezeichnet,
+  Treffer-Heatmap und Statistiken (3-Dart-Ø, First 9, Darts).
+- **Ziel-Training** — zufällige Zielfelder (T20, D16, Bull, …), Treffer per Mausklick,
+  laufende Trefferquote und Abweichung.
+- **Trainingsdatensätze** — synthetische Frames mit Soll-Labels, Rausch-/Skalierungs-
+  und Perspektiv- (Keystone-)Variation, Export als ZIP mit manifest.json; Bild- und
+  Label-Hashes sind gebunden, Import prüft Integrität automatisch. Detector-Auswertung
+  liefert Wert-/Ring-/Sektor-Genauigkeit je Ring.
+- **Perspektiv-Treue** — Frames mit Keystone-Verzerrung speichern eine Homographie im
+  Label; die Auswertung rechnet Sollpunkte damit zurück statt nur affin. Im
+  Live-Prüfstand (`tools/live_demo.py`) bleibt die Wert-Genauigkeit so auch bei
+  Keystone-Verzerrung bei 100 % (affiner Detector-Pfad fällt dagegen ab):
+
+  | Keystone | affiner Detector | mit Homographie |
+  |---------:|-----------------:|----------------:|
+  |      0 % |          100,0 % |         100,0 % |
+  |      3 % |           66,7 % |         100,0 % |
+  |      6 % |           61,1 % |         100,0 % |
+- **Offline-Cache** — alle Bilder, Kalibrierungen und Datensätze unter
+  `%USERPROFILE%\.dartvision-trainer-cache`, mit Integritätsprüfung und Löschen.
+
+## Windows: Setup-EXE bauen (ein Klick)
+
+Voraussetzungen: Python 3.10+ im PATH. Optional Inno Setup 6 für die Setup-EXE.
+
+```bat
+tools\build_all.bat
+```
+
+Ergebnis:
+- portabel: `dist\DartVisionTraine
+
+... [2053 characters truncated] ...
+
+je Tor, SHA-256 der
+Kernmodule, Grenzen der Belege): Unit-Tests, Lint, Engine (8 Modi × Seeds mit
+Sieger), Detector-Präzision (normal + 23° gedreht + Dart-Verdeckungen),
+Datensatz-Integrität, Homographie-Sweeps (Keystone 0–15 %, Rotation 0–30°,
+Tor: 100 % bei moderaten, ≥ 95 % bei Extrembereichen), Performance
+(< 600 ms/Frame), Kompilierung, Paket-Konsistenz. Aktueller Stand: **9/9 GRÜN**.
+Alle Belege sind synthetisch; simulierte Treffer sind keine echten Treffer-Belege.
+
+## Änderungshistorie
+
+- **0.1.5** — EXE-Start gefixt: PyInstaller-Einstiegspunkt ist jetzt `run.py`
+  (Projektstamm); zuvor brach die gebaute EXE mit `ImportError: attempted
+  relative import` beim Start ab (Installation an sich war erfolgreich).
+  2 Einstiegs-Regressionstests. 69/69 Unit-Tests.
+- **0.1.4** — Release-Prüfstand `tools/release_check.py`: 9 Abnahmetore in einem
+  Lauf mit belegbasiertem RELEASE-BERICHT; Engine-Stresstest (alle Modi × Seeds
+  mit Sieger, auch 3 Spieler) als Unit-Tests; saubere Abhängigkeitsprüfung im
+  EXE-Bau (pyflakes ohne Befunde). 67/67 Unit-Tests, Prüfstand 9/9 GRÜN.
+- **0.1.3** — Rotations-Augmentierung (`rotation_deg`, Homographie trägt die
+  Drehung mit; Homographie-Pfad 100 % Wert-Genauigkeit bis 30° Drehung und
+  20 % Keystone, affin bricht ein). Detector: flächengewichtetes Radiusprofil
+  vektorisiert (2,3 s → 0,4 s je Frame, ~6×), Kantenradius-Messung gegen
+  Draht-Kerben (Render-Radius 0,1 % Fehler), Kandidaten-Suche mit Stride 2,
+  Feinjustierung mit voller Auflösung; robust bei gedrehter Scheibe und
+  Dart-Verdeckungen. Datensatz: Skalierung und Drehung erfolgen um den
+  Scheibenmittelpunkt — dezentrierte Scheiben bleiben bei Rotation vollständig
+  im Bild (vorher bis 40 px abgeschnitten). 65/65 Unit-Tests.
+- **0.1.2** — Regel-Fixes in der Engine: `mode` je Spielklasse gesetzt (Zielwahl war
+  in allen Nicht-X01-Moden blind), Around the Clock zählt T/D-Treffer und crasht
+  nicht mehr bei Fehlwürfen, Shanghai erkennt S/D/T der Runde, Halve It wertet
+  T/D-Treffer als Treffer und Ziel 25 ist anspielbar, numpy-RNG-Kompatibilität.
+  60/60 Unit-Tests, Stresstest 21/21 (alle 8 Modi × 7 Seeds mit Sieger).
+- **0.1.1** — Perspektiv-Augmentierung mit Homographie-Labels; Keystone-Sweep im
+  Prüfstand: 100 % Wert-Genauigkeit bis 6 % Verzerrung (affin 61 %). Lesbare
+  Dart-Labels (skalierbarer Font-Fallback), Besuchs-Raster 4×7.
+- **0.1.0** — Erster Stand: GUI (5 Tabs), 8 Spielmodi, Detector + Freistellung,
+  SHA-gebundene Datensätze, Windows-EXE/Setup-Bau.$ sed -n '1,100p' /home/workdir/artifacts/artvision/artvision-neo-trainer--master/README.md# DartVision NEO Trainer
+
+**Stand 28.11.2026 · 0.1.0 · Automatisches visuelles Trainings-Simulationstool für Windows**
+
+Eigenständiges Offline-Werkzeug neben DartVision NEO 0.1. Es macht die Trainingsarbeit
+sichtbar und messbar: eigenes Scheibenfoto kalibrieren, Treffer und simulierte
+Match-Darts darüber zeichnen, Streumodelle spielen lassen, Heatmaps erzeugen und
+SHA-gebundene Trainingsdatensätze exportieren.
+
+**Komplett offline. Keine Internet-, Mikrofon- oder Kameraberechtigung. Keine Uploads.**
+
+## Funktionen
+
+- **Scheibe & Kalibrierung** — Foto laden (z. B. das eigene Blade-6-Foto), automatische
+  Erkennung von Mitte und Doppelring, Feinkalibrierung per Mausklick, Hintergrund
+  transparent freistellen, alles mit SHA-256 im lokalen Offline-Cache.
+- **Match-Simulation** — 501/301/701 (Double In/Out), Count-Up, Around the Clock,
+  Cricket, Shanghai, Halve It. Spieler mit einstellbarer Streuung, intelligente
+  Checkout-Zielwahl, Partie wird Dart für Dart auf die Scheibe gezeichnet,
+  Treffer-Heatmap und Statistiken (3-Dart-Ø, First 9, Darts).
+- **Ziel-Training** — zufällige Zielfelder (T20, D16, Bull, …), Treffer per Mausklick,
+  laufende Trefferquote und Abweichung.
+- **Trainingsdatensätze** — synthetische Frames mit Soll-Labels, Rausch-/Skalierungs-
+  und Perspektiv- (Keystone-)Variation, Export als ZIP mit manifest.json; Bild- und
+  Label-Hashes sind gebunden, Import prüft Integrität automatisch. Detector-Auswertung
+  liefert Wert-/Ring-/Sektor-Genauigkeit je Ring.
+- **Perspektiv-Treue** — Frames mit Keystone-Verzerrung speichern eine Homographie im
+  Label; die Auswertung rechnet Sollpunkte damit zurück statt nur affin. Im
+  Live-Prüfstand (`tools/live_demo.py`) bleibt die Wert-Genauigkeit so auch bei
+  Keystone-Verzerrung bei 100 % (affiner Detector-Pfad fällt dagegen ab):
+
+  | Keystone | affiner Detector | mit Homographie |
+  |---------:|-----------------:|----------------:|
+  |      0 % |          100,0 % |         100,0 % |
+  |      3 % |           66,7 % |         100,0 % |
+  |      6 % |           61,1 % |         100,0 % |
+- **Offline-Cache** — alle Bilder, Kalibrierungen und Datensätze unter
+  `%USERPROFILE%\.dartvision-trainer-cache`, mit Integritätsprüfung und Löschen.
+
+## Windows: Setup-EXE bauen (ein Klick)
+
+Voraussetzungen: Python 3.10+ im PATH. Optional Inno Setup 6 für die Setup-EXE.
+
+```bat
+tools\build_all.bat
+```
+
+Ergebnis:
+- portabel: `dist\DartVisionTrainer\DartVisionTrainer.exe`
+- Installer: `dist\installer\DartVisionTrainer-Setup.exe` (nur mit Inno Setup)
+
+Der Build führt zuerst die komplette Unit-Testsuite aus und bricht bei Fehlern ab.
+Jeder Lauf schreibt `evidence/<Datum>/build-<Zeit>/receipt.json` mit EXE-SHA-256 —
+gleiche Belegphilosophie wie `build-apk.py` im Hauptprojekt. Prüfstufen nie
+ausschalten.
+
+Manuell:
+
+```bat
+python -m pip install -r requirements.txt
+python tools\build_exe.py
+iscc tools\installer.iss
+```
+
+## Ohne Installation ausprobieren
+
+```bash
+python -m pip install -r requirements.txt
+python -m trainer.app            # GUI
+python -m trainer.app --demo     # Headless-Simulation + demo-simulation.png
+python samples/make_sample.py    # synthetisches Beispielfoto
+python -m pytest tests -q        # Tests
+```
+
+## Ehrliche Grenzen (Alpha)
+
+- Der automatische Detector ist eine **farb- und formbasierte Heuristik**. Er ist
+  kein freigegebener Scheiben- oder Dartspitzen-Detector des Hauptprojekts und
+  ersetzt keine reale Kalibrierung am Gerät.
+- Simulierte Darts sind **Modellwerte aus dem Streumodell**, nie Belege echter
+  Treffer. Es findet keinerlei Punktebuchung in der NEO-App statt.
+- Der Modusumfang hier ist eine eigene, erweiterbare Registry
+  (`trainer/scoring.py`); die 17 Modi der NEO-App bleiben dort normativ.
+- Reale Kamerabilder, ARCore und automatische Wertung bleiben Aufgabe des
+  Hauptprojekts.
+
+## Datenschutz
+
+Alle Daten bleiben lokal im Nutzerprofil. Es werden keine Personen erkannt oder
+gespeichert; das Werkzeug fragt keine Netzwerkberechtigung an. Empfehlung: nur
+Scheibenfotos ohne Personen importieren.
+
+## Struktur
+
+```
+trainer/   Kern: board, detector, scoring, simulation, dataset, replay, cache, homography, render, gui
+tools/     live_demo.py (Prüfstand), build_exe.py, installer.iss, build_all.bat
+tests/     69 Unit-Tests (pytest)
+samples/   make_sample.py, sample-board.png
+```$ sed -n '100,141p' /home/workdir/artifacts/artvision/artvision-neo-trainer--master/README.md```
+
+## Release-Prüfstand
+
+`python3 tools/release_check.py` führt alle 9 Abnahmetore in einem Lauf aus und
+schreibt `evidence/release/RELEASE-BERICHT.md` (PASS/FAIL je Tor, SHA-256 der
+Kernmodule, Grenzen der Belege): Unit-Tests, Lint, Engine (8 Modi × Seeds mit
+Sieger), Detector-Präzision (normal + 23° gedreht + Dart-Verdeckungen),
+Datensatz-Integrität, Homographie-Sweeps (Keystone 0–15 %, Rotation 0–30°,
+Tor: 100 % bei moderaten, ≥ 95 % bei Extrembereichen), Performance
+(< 600 ms/Frame), Kompilierung, Paket-Konsistenz. Aktueller Stand: **9/9 GRÜN**.
+Alle Belege sind synthetisch; simulierte Treffer sind keine echten Treffer-Belege.
+
+## Änderungshistorie
+
+- **0.1.5** — EXE-Start gefixt: PyInstaller-Einstiegspunkt ist jetzt `run.py`
+  (Projektstamm); zuvor brach die gebaute EXE mit `ImportError: attempted
+  relative import` beim Start ab (Installation an sich war erfolgreich).
+  2 Einstiegs-Regressionstests. 69/69 Unit-Tests.
+- **0.1.4** — Release-Prüfstand `tools/release_check.py`: 9 Abnahmetore in einem
+  Lauf mit belegbasiertem RELEASE-BERICHT; Engine-Stresstest (alle Modi × Seeds
+  mit Sieger, auch 3 Spieler) als Unit-Tests; saubere Abhängigkeitsprüfung im
+  EXE-Bau (pyflakes ohne Befunde). 67/67 Unit-Tests, Prüfstand 9/9 GRÜN.
+- **0.1.3** — Rotations-Augmentierung (`rotation_deg`, Homographie trägt die
+  Drehung mit; Homographie-Pfad 100 % Wert-Genauigkeit bis 30° Drehung und
+  20 % Keystone, affin bricht ein). Detector: flächengewichtetes Radiusprofil
+  vektorisiert (2,3 s → 0,4 s je Frame, ~6×), Kantenradius-Messung gegen
+  Draht-Kerben (Render-Radius 0,1 % Fehler), Kandidaten-Suche mit Stride 2,
+  Feinjustierung mit voller Auflösung; robust bei gedrehter Scheibe und
+  Dart-Verdeckungen. Datensatz: Skalierung und Drehung erfolgen um den
+  Scheibenmittelpunkt — dezentrierte Scheiben bleiben bei Rotation vollständig
+  im Bild (vorher bis 40 px abgeschnitten). 65/65 Unit-Tests.
+- **0.1.2** — Regel-Fixes in der Engine: `mode` je Spielklasse gesetzt (Zielwahl war
+  in allen Nicht-X01-Moden blind), Around the Clock zählt T/D-Treffer und crasht
+  nicht mehr bei Fehlwürfen, Shanghai erkennt S/D/T der Runde, Halve It wertet
+  T/D-Treffer als Treffer und Ziel 25 ist anspielbar, numpy-RNG-Kompatibilität.
+  60/60 Unit-Tests, Stresstest 21/21 (alle 8 Modi × 7 Seeds mit Sieger).
+- **0.1.1** — Perspektiv-Augmentierung mit Homographie-Labels; Keystone-Sweep im
+  Prüfstand: 100 % Wert-Genauigkeit bis 6 % Verzerrung (affin 61 %). Lesbare
+  Dart-Labels (skalierbarer Font-Fallback), Besuchs-Raster 4×7.
+- **0.1.0** — Erster Stand: GUI (5 Tabs), 8 Spielmodi, Detector + Freistellung,
+  SHA-gebundene Datensätze, Windows-EXE/Setup-Bau.$ ls /home/workdir/artifacts/artvision/artvision-neo-trainer--master/tools/ && cat /home/workdir/artifacts/artvision/artvision-neo-trainer--master/requirements.txt && head -100 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/gui.pybuild_all.bat
+build_exe.py
+installer.iss
+live_demo.py
+release_check.py
+# Core (Laufzeit)
+numpy>=2.0,<3
+pillow>=10.4,<14
+
+# Optional: bessere Board-Erkennung (wird automatisch genutzt, wenn installiert)
+# opencv-python>=4.10
+
+# Build (nur für die EXE-Erzeugung unter Windows)
+pyinstaller>=6.21,<9
+pytest>=8
+"""Trainer-GUI (Tkinter): Kalibrierung, Simulation, Training, Datensätze, Cache.
+
+Läuft offline; keine Netzwerkfunktionen.
+"""
+from __future__ import annotations
+
+import io
+import json
+import random
+import tkinter as tk
+from pathlib import Path
+from tkinter import filedialog, messagebox, ttk
+
+from PIL import Image, ImageTk
+
+from .board import BoardModel, Calibration
+from .cache import OfflineCache
+from .dataset import export_zip, generate_dataset, verify_zip
+from .detector import detect_board, predict_point
+from .background import make_background_transparent
+from .replay import evaluate_zip
+from .render import draw_hit, render_board
+from .scoring import GAME_MODES
+from .simulation import PlayerProfile, heatmap, simulate_match
+
+APP_TITLE = "DartVision NEO Trainer"
+CACHE_DIR_NAME = ".dartvision-trainer-cache"
+
+
+class TrainerApp(tk.Tk):
+    def __init__(self):
+        super().__init__()
+        self.title(APP_TITLE)
+        self.geometry("1180x780")
+        self.board = BoardModel()
+        self.board_image: Image.Image | None = None
+        self.calib: Calibration | None = None
+        self.photo_ref = None
+        self.cache = OfflineCache(Path.home() / CACHE_DIR_NAME)
+        self.match_darts: list = []
+        self.last_result = None
+
+        self.notebook = ttk.Notebook(self)
+        self.notebook.pack(fill="both", expand=True)
+        self.tab_calib = ttk.Frame(self.notebook)
+        self.tab_sim = ttk.Frame(self.notebook)
+        self.tab_train = ttk.Frame(self.notebook)
+        self.tab_data = ttk.Frame(self.notebook)
+        self.tab_cache = ttk.Frame(self.notebook)
+        for tab, title in ((self.tab_calib, "Scheibe & Kalibrierung"),
+                           (self.tab_sim, "Match-Simulation"),
+                           (self.tab_train, "Ziel-Training"),
+                           (self.tab_data, "Trainingsdatensätze"),
+                           (self.tab_cache, "Offline-Cache")):
+            self.notebook.add(tab, text=title)
+        self._build_calib()
+        self._build_sim()
+        self._build_train()
+        self._build_data()
+        self._build_cache()
+
+    # ---------- Kalibrierung ----------
+    def _build_calib(self):
+        bar = ttk.Frame(self.tab_calib)
+        bar.pack(fill="x", padx=6, pady=4)
+        ttk.Button(bar, text="Foto laden…", command=self.load_image).pack(side="left")
+        ttk.Button(bar, text="Automatisch erkennen", command=self.auto_detect).pack(side="left", padx=4)
+        ttk.Button(bar, text="Hintergrund transparent", command=self.make_transparent).pack(side="left", padx=4)
+        ttk.Button(bar, text="Kalibrierung im Cache sichern", command=self.save_calibration).pack(side="left", padx=4)
+        ttk.Label(bar, text="Linksklick=Mitte · Rechtsklick=Doppelring").pack(side="right")
+
+        self.calib_canvas = tk.Canvas(self.tab_calib, bg="#101014", highlightthickness=0)
+        self.calib_canvas.pack(fill="both", expand=True, padx=6, pady=4)
+        self.calib_canvas.bind("<Button-1>", self._click_center)
+        self.calib_canvas.bind("<Button-3>", self._click_radius)
+        self.calib_status = ttk.Label(self.tab_calib, text="Kein Bild geladen.")
+        self.calib_status.pack(fill="x", padx=6, pady=2)
+
+    def load_image(self):
+        path = filedialog.askopenfilename(filetypes=[
+            ("Bilder", "*.png *.jpg *.jpeg *.webp *.bmp"), ("Alle Dateien", "*.*")])
+        if not path:
+            return
+        self.board_image = Image.open(path).convert("RGBA")
+        self.cache.put_file("board-image", Path(path))
+        self._redraw_calib()
+        self.calib_status.config(text=f"Geladen: {path} (SHA im Offline-Cache gesichert)")
+
+    def auto_detect(self):
+        if self.board_image is None:
+            messagebox.showinfo(APP_TITLE, "Zuerst ein Foto laden.")
+            return
+        det = detect_board(self.board_image.convert("RGB"))
+        if det is None:
+            messagebox.showwarning(APP_TITLE, "Keine Scheibe erkannt. Bitte Mitte und Doppelring von Hand setzen.")
+            return
+        self.calib = det.to_calibration()
+        self._redraw_calib()
+        self.calib_status.config(
+            text=f"Erkannt: Mitte={tuple(round(v, 1) for v in det.center)} r={det.radius_px:.0f}px "$ sed -n '100,250p' /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/gui.py            text=f"Erkannt: Mitte={tuple(round(v, 1) for v in det.center)} r={det.radius_px:.0f}px "
+                 f"Konfidenz={det.confidence:.2f} [{det.source}] — bitte visuell prüfen!")
+
+    def make_transparent(self):
+        if self.board_image is None:
+            messagebox.showinfo(APP_TITLE, "Zuerst ein Foto laden.")
+            return
+        self.board_image = make_background_transparent(self.board_image)
+        buf = io.BytesIO()
+        self.board_image.save(buf, "PNG")
+        self.cache.put_bytes("board-alpha", buf.getvalue(), "board-alpha.png")
+        self._redraw_calib()
+
+    def save_calibration(self):
+        if self.calib is None:
+            messagebox.showinfo(APP_TITLE, "Keine Kalibrierung vorhanden.")
+            return
+        payload = json.dumps({
+            "format": "dartvision-trainer-calibration/1",
+            "center_x": self.calib.center_x, "center_y": self.calib.center_y,
+            "scale": self.calib.scale,
+        }, indent=2, sort_keys=True).encode("utf-8")
+        self.cache.put_bytes("calibration", payload, "calibration.json")
+        self.calib_status.config(text=f"Kalibrierung gesichert (SHA {payload[:0]}{len(payload)} Bytes im Cache).")
+
+    def _click_center(self, event):
+        if self.board_image is None:
+            return
+        if self.calib is None:
+            self.calib = Calibration(event.x, event.y, 1.0)
+        else:
+            self.calib = Calibration(event.x, event.y, self.calib.scale)
+        self._redraw_calib()
+
+    def _click_radius(self, event):
+        if self.board_image is None or self.calib is None:
+            messagebox.showinfo(APP_TITLE, "Erst die Mitte setzen (Linksklick).")
+            return
+        r = ((event.x - self.calib.center_x) ** 2 + (event.y - self.calib.center_y) ** 2) ** 0.5
+        if r < 5:
+            return
+        self.calib = Calibration(self.calib.center_x, self.calib.center_y, r / self.board.r_double_out)
+        self._redraw_calib()
+
+    def _display_image(self, img: Image.Image, canvas: tk.Canvas):
+        cw = max(canvas.winfo_width(), 400)
+        ch = max(canvas.winfo_height(), 300)
+        copy = img.copy()
+        copy.thumbnail((cw, ch))
+        return copy
+
+    def _redraw_calib(self):
+        canvas = self.calib_canvas
+        canvas.delete("all")
+        if self.board_image is None:
+            return
+        disp = self._display_image(self.board_image, canvas)
+        self.photo_ref = ImageTk.PhotoImage(disp)
+        canvas.create_image(0, 0,
+
+... [2158 characters truncated] ...
+
+         if not part:
+                continue
+            name, _, sig = part.partition(":")
+            try:
+                sigma = float(sig) if sig else 18.0
+            except ValueError:
+                sigma = 18.0
+            profiles.append(PlayerProfile(name.strip() or "Spieler", sigma_mm=max(1.0, sigma)))
+        return profiles or [PlayerProfile("Spieler")]
+
+    def run_match(self):
+        profiles = self._profiles()
+        seed = random.randrange(1 << 30)
+        self.last_result = simulate_match(self.sim_mode.get(), profiles, self.board, seed=seed)
+        self.match_darts = self.last_result.darts
+        self._redraw_match()
+        log = self.sim_log
+        log.configure(state="normal")
+        log.delete("1.0", "end")
+        log.insert("end", f"Modus: {self.last_result.mode}  Züge: {self.last_result.turns}\n")
+        log.insert("end", f"Sieger: {self.last_result.winner or '— (Abbruch)'}\n\n")
+        for name, st in self.last_result.stats.items():
+            log.insert("end", f"{name}: {st['punkte']} Punkte, 3-Dart-Ø {st['three_dart_avg']}, "
+                              f"First-9 {st['first9_avg']}, Darts {st['darts']}\n")
+        log.insert("end", "\nLetzte 12 Treffer:\n")
+        for d in self.match_darts[-12:]:
+            ring, value = d.throw.ring, d.throw.value
+            label = self.board.ring_label(ring, value)
+            log.insert("end", f"  {d.player}: {label} ({value} Punkte)\n")
+        log.configure(state="disabled")
+
+    def _redraw_match(self):
+        canvas = self.sim_canvas
+        canvas.delete("all")
+        img = self._match_image()
+        if img is None:
+            return
+        disp = self._display_image(img, canvas)
+        self.photo_ref = ImageTk.PhotoImage(disp)
+        canvas.create_image(0, 0, image=self.photo_ref, anchor="nw")
+
+    def _match_image(self):
+        if self.board_image is not None and self.calib is not None:
+            img = self.board_image.copy()
+            calib = self.calib
+        else:
+            img = render_board(self.board, size=760)
+            calib = Calibration(img.width / 2, img.height / 2,
+                                (img.width / 2 * 0.92) / self.board.r_board_edge)
+        if not self.match_darts:
+            return img
+        for i, d in enumerate(self.match_darts):
+            label = self.board.ring_label(d.throw.ring, d.throw.value)
+            img = draw_hit(img, calib, *d.mm, label=label if i >= len(self.match_darts) - 3 else None)
+        return img$ for f in board detector scoring simulation dataset homography background cache replay render; do echo "===== $f ====="; head -80 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/$f.py; donebash: eval: line 1: syntax error near unexpected token `do'
+bash: eval: line 1: `TRACEPARENT='00-b1b843eadc763f814151ca0c75315c30-8be80d82d782ba33-01' for f in board detector scoring simulation dataset homography background cache replay render; do echo "===== $f ====="; head -80 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/$f.py; done'
+
+Exit code 2$ for f in board detector scoring simulation dataset homography background cache replay render; do echo "===== $f ====="; head -60 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/$f.py; echo; donebash: eval: line 1: syntax error near unexpected token `do'
+bash: eval: line 1: `TRACEPARENT='00-b1b843eadc763f814151ca0c75315c30-8ebf7300c49c1360-01' for f in board detector scoring simulation dataset homography background cache replay render; do echo "===== $f ====="; head -60 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/$f.py; echo; done'
+
+Exit code 2$ ls /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/ && head -40 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/board.py && echo '---' && head -40 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/detector.py && echo '---' && head -40 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/scoring.py__init__.py
+app.py
+background.py
+board.py
+cache.py
+dataset.py
+detector.py
+gui.py
+homography.py
+render.py
+replay.py
+scoring.py
+simulation.py
+"""Standard-Dartscheiben-Geometrie (Steeldart, 20 Segmente).
+
+Alle Radien in Millimetern, auf den Mittelpunkt der Scheibe bezogen.
+Koordinatensystem: Bildkoordinaten (x nach rechts, y nach unten).
+"""
+from __future__ import annotations
+
+import math
+from dataclasses import dataclass, field
+
+SECTORS = (20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 8, 11, 14, 9, 12, 5)
+
+R_BULL_INNER = 6.35
+R_BULL_OUTER = 15.9
+R_TRIPLE_IN = 99.0
+R_TRIPLE_OUT = 107.0
+R_DOUBLE_IN = 162.0
+R_DOUBLE_OUT = 170.0
+R_BOARD_EDGE = 225.5
+
+RING_LABELS = ("MISS", "1", "2", "3", "D", "B", "T")
+
+
+@dataclass(frozen=True)
+class Calibration:
+    """Abbildung zwischen Bildpixeln und Scheiben-Millimetern."""
+
+    center_x: float
+    center_y: float
+    scale: float  # Pixel pro Millimeter
+
+    @property
+    def center(self) -> tuple[float, float]:
+        return (self.center_x, self.center_y)
+
+    def to_board_mm(self, px: float, py: float) -> tuple[float, float]:
+        return ((px - self.center_x) / self.scale, (py - self.center_y) / self.scale)
+
+    def to_image_px(self, mx: float, my: float) -> tuple[float, float]:
+        return (self.center_x + mx * self.scale, self.center_y + my * self.scale)
+---
+"""Automatische Scheiben-Erkennung in Fotos.
+
+Primärpfad: farbbasierte Segmentierung + Kreisfit (numpy/Pillow, immer verfügbar).
+Wenn OpenCV installiert ist, wird zusätzlich HoughCircles als Kandidatenquelle
+genutzt. Die Erkennung liefert Center + Außenradius; Feinkalibrierung bleibt
+manuell in der GUI möglich.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+import numpy as np
+from PIL import Image
+
+try:
+    import cv2  # type: ignore
+    HAS_CV2 = True
+except Exception:  # pragma: no cover
+    cv2 = None  # type: ignore
+    HAS_CV2 = False
+
+
+@dataclass(frozen=True)
+class Detection:
+    center: tuple[float, float]
+    radius_px: float
+    confidence: float
+    source: str
+
+    def to_calibration(self, outer_mm: float = 225.5):
+        """Der erkannte Radius ist die äußere Scheibenkante (Zahlenring)."""
+        from .board import Calibration
+        return Calibration(center_x=self.center[0], center_y=self.center[1],
+                           scale=self.radius_px / outer_mm)
+
+
+def _load_array(image: Image.Image) -> np.ndarray:
+    return np.asarray(image.convert("RGB"), dtype=np.uint8)
+
+
+---
+"""Regel-Engine für die Simulation: X01, Count-Up, Around the Clock,
+Cricket, Shanghai, Halve It.
+
+Bewertungen erfolgen ausschließlich über (ring, value)-Paare der
+Scheibengeometrie; kein Zugriff auf Bilder.
+"""
+from __future__ import annotations
+
+import time
+import uuid
+from dataclasses import dataclass, field
+from typing import Callable
+
+
+GAME_MODES = ("501", "301", "701", "Count-Up", "Around the Clock",
+              "Cricket", "Shanghai", "Halve It")
+
+
+@dataclass(frozen=True)
+class Throw:
+    ring: str      # "1", "D", "T", "B", "MISS"
+    value: int     # Punktwert (0 bei MISS)
+
+    @property
+    def points(self) -> int:
+        return self.value
+
+
+@dataclass
+class PlayerState:
+    name: str
+    score: int = 0
+    extra: dict = field(default_factory=dict)
+
+
+@dataclass
+class TurnEvents:
+    player: str
+    darts: list[Throw] = field(default_factory=list)
+    scored: int = 0$ head -50 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/simulation.py && echo '====' && head -40 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/dataset.py && echo '====' && head -30 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/trainer/app.py && echo '====' && cat /home/workdir/artifacts/artvision/artvision-neo-trainer--master/run.py"""Wurf- und Partie-Simulation mit Streumodell und Statistik."""
+from __future__ import annotations
+
+import math
+import random
+from dataclasses import dataclass, field
+
+from .board import BoardModel, Calibration
+from .scoring import BaseGame, Throw, X01Game, create_game
+
+
+@dataclass
+class PlayerProfile:
+    name: str
+    aim: tuple[float, float] = (0.0, -110.0)  # Ziel in Scheiben-mm (T20-Standard)
+    sigma_mm: float = 18.0                    # Streuung
+    sigma_ring: float = 8.0                   # zusätzliche Radialstreuung
+
+
+def sample_throw(profile: PlayerProfile, rng: random.Random,
+                 target_mm: tuple[float, float] | None = None) -> tuple[float, float]:
+    aim = target_mm if target_mm is not None else profile.aim
+    if hasattr(rng, "gauss"):
+        mx = rng.gauss(aim[0], profile.sigma_mm)
+        my = rng.gauss(aim[1], profile.sigma_mm)
+    else:
+        mx = float(rng.normal(aim[0], profile.sigma_mm))
+        my = float(rng.normal(aim[1], profile.sigma_mm))
+    radial = math.hypot(mx, my)
+    if radial > 0 and profile.sigma_ring > 0:
+        push = rng.gauss(0.0, profile.sigma_ring) if hasattr(rng, "gauss") \
+            else float(rng.normal(0.0, profile.sigma_ring))
+        factor = max(0.0, 1.0 + push / radial)
+        mx, my = mx * factor, my * factor
+    return (mx, my)
+
+
+def aim_point(board: BoardModel, ring: str, value: int) -> tuple[float, float]:
+    """Zielpunkt (mm) für ein Feld wie D16, T20, 5, BULL."""
+    if ring == "B":
+        return (0.0, 0.0)
+    sector = value if ring == "1" else value // (3 if ring == "T" else 2)
+    if sector not in board.sectors:
+        raise ValueError(f"Ungueltiges Zielfeld: {ring}{value}")
+    idx = board.sectors.index(sector)
+    angle = math.radians(idx * 18)
+    radius = {"T": (board.r_triple_in + board.r_triple_out) / 2,
+              "D": (board.r_double_in + board.r_double_out) / 2,
+              "1": (board.r_bull_outer + board.r_triple_in) / 2}[ring]
+    return (radius * math.sin(angle), -radius * math.cos(angle))
+====
+"""Trainingsdatensätze: synthetische Frames mit Soll-Labels, SHA-Bindung und Export.
+
+Jeder Frame (PNG) wird von einer label.json begleitet, die die SHA-256 des
+Bildes und aller Sollpunkte bindet. Leakage-frei: Bildbytes und Labelbytes
+werden getrennt gehasht und im Manifest referenziert.
+"""
+from __future__ import annotations
+
+import hashlib
+import io
+import json
+import math
+import random
+import zipfile
+from dataclasses import dataclass, field, asdict
+from datetime import datetime, timezone
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw
+
+from .board import BoardModel, Calibration
+from .homography import apply as happly, rect_to_quad, warp_image
+from .scoring import Throw
+
+
+def sha256_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+@dataclass
+class FrameLabel:
+    frame_id: str
+    image_sha256: str
+    label_sha256: str
+    created_at: str
+    camera: dict
+    calibration: dict
+    homography: list | None = None
+    points: list[dict] = field(default_factory=list)
+====
+"""Einstiegspunkt: GUI oder Headless-Demo.
+
+    python -m trainer.app          # GUI starten
+    python -m trainer.app --demo   # Headless-Simulation ausgeben
+"""
+from __future__ import annotations
+
+import argparse
+
+
+def demo() -> int:
+    from .board import BoardModel, Calibration
+    from .render import render_board, draw_hit
+    from .simulation import PlayerProfile, simulate_match
+
+    board = BoardModel()
+    result = simulate_match("501", [PlayerProfile("Alice", sigma_mm=16),
+                                     PlayerProfile("Bob", sigma_mm=24)], seed=42)
+    print(f"Modus: {result.mode}  Züge: {result.turns}  Sieger: {result.winner}")
+    for name, st in result.stats.items():
+        print(f"  {name}: {st['punkte']} Punkte, 3-Dart-Ø {st['three_dart_avg']}, Darts {st['darts']}")
+    img = render_board(board, size=800)
+    calib = Calibration(img.width / 2, img.height / 2, (img.width / 2 * 0.92) / board.r_board_edge)
+    for d in result.darts[-9:]:
+        img = draw_hit(img, calib, *d.mm,
+                       label=board.ring_label(d.throw.ring, d.throw.value))
+    img.convert("RGB").save("demo-simulation.png")
+    print("Visualisierung: demo-simulation.png")
+    return 0
+
+====
+"""PyInstaller-Einstiegspunkt: startet die Trainer-GUI (oder --demo)."""
+from trainer.app import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())$ cd /home/workdir/artifacts/artvision/artvision-neo-trainer--master && python -m pip install -q -r requirements.txt && python -m trainer.app --demo 2>&1 | head -20Modus: 501  Züge: 33  Sieger: Bob
+  Alice: 470 Punkte, 3-Dart-Ø 27.65, Darts 51
+  Bob: 543 Punkte, 3-Dart-Ø 35.41, Darts 46
+Visualisierung: demo-simulation.png
+
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv$ ls -la /home/workdir/artifacts/artvision/artvision-neo-trainer--master/demo-simulation.png && file /home/workdir/artifacts/artvision/artvision-neo-trainer--master/demo-simulation.png-rw-r--r-- 1 root root 15347 Nov 28 06:45 /home/workdir/artifacts/artvision/artvision-neo-trainer--master/demo-simulation.png
+
+bash: line 1: file: command not found
+
+Exit code 127$ cp /home/workdir/artifacts/artvision/artvision-neo-trainer--master/demo-simulation.png /home/workdir/artifacts/ && ls /home/workdir/artifacts/reallife/8328-ic3y8wahswehrfg_2026-11-28_01-48-05_3375.webp
+HyperrealistischesProfi-DartboardmitChromdraht.png
+dartboard-realistic.png
+e7d8bb24-734a-4126-9c41-fa60f78cb6a3.pngErstellt DartVision_NEO_Trainer_Anleitung.html$ ls -la /home/workdir/artifacts/*.html /home/workdir/artifacts/*.png 2>/dev/null; echo "---"; # also copy sample board if useful
+cp /home/workdir/artifacts/artvision/artvision-neo-trainer--master/samples/sample-board.png /home/workdir/artifacts/ 2>/dev/null || true
+ls /home/workdir/artifacts/-rw-r--r-- 1 root root 18855 Nov 28 06:46 /home/workdir/artifacts/DartVision_NEO_Trainer_Anleitung.html
+-rw-r--r-- 1 root root 15347 Nov 28 06:45 /home/workdir/artifacts/demo-simulation.png
+---
+DartVision_NEO_Trainer_Anleitung.html
+artvision
+demo-simulation.png
+reallife
+sample-board.pngHier ist die detaillierte Schritt-für-Schritt-Anleitung für Einsteiger zu den Tools im artvision-neo-trainer.Ich habe dir ein fertiges visuelles HTML-Dokument erstellt, das du einfach im Browser öffnen kannst. Es enthält:
+Alle 5 Tabs der GUI erklärt
+Exakte Klick-Reihenfolgen
+Erklärungen zu Detector, Homographie, Streumodell, Datensätzen
+Einen echten Ausführungs-Nachweis (ich habe den Headless-Demo-Lauf gerade ausgeführt)
+Screenshot der simulierten 501-Partie
+Dateien für dichHauptanleitung (HTML):DartVision_NEO_Trainer_Anleitung.html18 KBDemo-Bild aus dem echten Lauf:
+Kurzüberblick – was die Tools machen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Modul / TabFunktionScheibe & KalibrierungFoto laden → automatische Erkennung von Mitte + Doppelring → manuelle Feinkorrektur (Links-/Rechtsklick) → Hintergrund freistellen → SHA-gesicherter Offline-CacheMatch-Simulation8 Spielmodi (501/301/701, Count-Up, Around the Clock, Cricket, Shanghai, Halve It). Spieler mit einstellbarer Streuung (Name:mm). Dart-für-Dart-Visualisierung + StatistikenZiel-TrainingZufällige Ziele (T20, D16, Bull …) → du klickst → Trefferquote & AbweichungTrainingsdatensätzeSynthetische Frames + Labels (mit Homographie bei Keystone), ZIP-Export mit IntegritätsprüfungOffline-CacheAlles unter %USERPROFILE%\.dartvision-trainer-cache verwalten
+Zusätzliche Tools im Ordner tools/
+
+build_all.bat → kompletter Build (Tests → portable EXE → optional Installer)
+live_demo.py → Prüfstand für Detector-Genauigkeit bei Verzerrung
+release_check.py → 9 Abnahmetore in einem Lauf (aktuell 9/9 grün)
+
+So startest du es
+Einfachste Variante:
+Batpython -m pip install -r requirements.txt
+python -m trainer.app
+Oder die fertige portable EXE (du hast auch DartVision-Field-Lab-1.1.0-portable.exe hochgeladen – das ist ein verwandtes Tool).
+Demo ohne GUI (genau das, was ich gerade gemacht habe):
+Batpython -m trainer.app --demo
+→ erzeugt  und zeigt Sieger + Statistiken.
+
+Die HTML-Anleitung ist absichtlich sehr „für Dummys“ geschrieben: große Schritte, farbige Kästen, Warnungen und Tipps. Öffne die HTML-Datei einfach per Doppelklick – das Demo-Bild liegt im gleichen Ordner und wird direkt angezeigt.
+Falls du noch eine noch detailliertere Erklärung zu einem einzelnen Modul (z. B. Homographie, Detector-Algorithmus oder Scoring-Regeln) oder eine Anleitung speziell für das Field-Lab-EXE brauchst, sag einfach Bescheid.

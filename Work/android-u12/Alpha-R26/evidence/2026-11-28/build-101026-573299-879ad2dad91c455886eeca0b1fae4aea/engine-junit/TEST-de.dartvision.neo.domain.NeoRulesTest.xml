@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.NeoRulesTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:38.684Z" hostname="DESKTOP-NTBKNUV" time="0.017">
+  <properties/>
+  <testcase name="sectorMapping" classname="de.dartvision.neo.domain.NeoRulesTest" time="0.0"/>
+  <testcase name="perspectiveAndBull" classname="de.dartvision.neo.domain.NeoRulesTest" time="0.004"/>
+  <testcase name="namesOncePerTurn" classname="de.dartvision.neo.domain.NeoRulesTest" time="0.005"/>
+  <testcase name="rules501" classname="de.dartvision.neo.domain.NeoRulesTest" time="0.0"/>
+  <testcase name="lowConfidenceNeverBooks" classname="de.dartvision.neo.domain.NeoRulesTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

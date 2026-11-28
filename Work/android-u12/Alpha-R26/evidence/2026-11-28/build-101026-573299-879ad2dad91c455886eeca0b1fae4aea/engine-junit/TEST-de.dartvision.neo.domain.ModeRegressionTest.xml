@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.ModeRegressionTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:38.670Z" hostname="DESKTOP-NTBKNUV" time="0.012">
+  <properties/>
+  <testcase name="scoringVisitSwitchAndUndo[X301]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.002"/>
+  <testcase name="scoringVisitSwitchAndUndo[X501]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <testcase name="scoringVisitSwitchAndUndo[X701]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <testcase name="scoringVisitSwitchAndUndo[X901]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <testcase name="scoringVisitSwitchAndUndo[X1101]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <testcase name="scoringVisitSwitchAndUndo[X1501]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <testcase name="scoringVisitSwitchAndUndo[CRICKET]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.001"/>
+  <testcase name="scoringVisitSwitchAndUndo[CUT_THROAT]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <testcase name="scoringVisitSwitchAndUndo[SHANGHAI]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.001"/>
+  <testcase name="scoringVisitSwitchAndUndo[HALF_IT]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <testcase name="scoringVisitSwitchAndUndo[COUNT_UP]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <testcase name="scoringVisitSwitchAndUndo[AROUND_CLOCK]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <testcase name="scoringVisitSwitchAndUndo[CRICKET_NO_SCORE]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <testcase name="scoringVisitSwitchAndUndo[BASEBALL]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.001"/>
+  <testcase name="scoringVisitSwitchAndUndo[BULL_CHALLENGE]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <testcase name="scoringVisitSwitchAndUndo[AROUND_DOUBLES]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.001"/>
+  <testcase name="scoringVisitSwitchAndUndo[AROUND_TRIPLES]" classname="de.dartvision.neo.domain.ModeRegressionTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

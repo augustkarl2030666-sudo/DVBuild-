@@ -1,0 +1,23 @@
+{
+  "type": "scope-change",
+  "authorized_by": "user",
+  "recorded_at_local": "2026-11-24T08:10:04.026174+01:00",
+  "user_instruction": "lass die kinder dartscheiben raus aus dem projekt nur  die standart dartscheibe verschiedene größen erkennen das reicht",
+  "gate_ids": [
+    "G20"
+  ],
+  "decision": "Automatische Erkennung und Wertung für klassische Standardscheiben mit 20 Segmenten in unterschiedlichen physischen Größen. Eigenständige alternative Ziel- und Wertungsprofile entfallen.",
+  "governing_scope": "docs/PRODUKTUMFANG.md",
+  "protected_handoff": "CODEX_HANDOFF_2026-11-22/03_UNVERAENDERLICHER_PRODUKTVERTRAG.md",
+  "replaces": [
+    "Separate Freizeit-, Kinder-, Magnet-, Klett- und andere Sonderprofile",
+    "G20 und das frühere Sonderprofilziel P9 im geschützten Handoff"
+  ],
+  "retained": [
+    "1–8 Spieler und 17 Spielmodi",
+    "möglichst berührungsfreier Offline-Spielabend",
+    "Vision ohne ARCore und optionaler echter ARCore-Modus",
+    "automatische Kalibrierung, echte Dartwertung, Pfeilentnahme und Spielerwechsel",
+    "reale Nachweise und Schutz vor Fehlwertung"
+  ]
+}

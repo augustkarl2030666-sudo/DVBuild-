@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.RadialBoardFinderTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:38.917Z" hostname="DESKTOP-NTBKNUV" time="2.215">
+  <properties/>
+  <testcase name="grayBoardWithRingInterruptionsProducesOnlyUnknownStructure" classname="de.dartvision.neo.domain.RadialBoardFinderTest" time="0.229"/>
+  <testcase name="partialBoardAndParallelLinesAreRejected" classname="de.dartvision.neo.domain.RadialBoardFinderTest" time="0.04"/>
+  <testcase name="badDimensionsAndNonfiniteGeometryFailBeforeSearch" classname="de.dartvision.neo.domain.RadialBoardFinderTest" time="0.001"/>
+  <testcase name="blurredNarrowRingSurvivesObservedSubpixelLineCenterBias" classname="de.dartvision.neo.domain.RadialBoardFinderTest" time="0.157"/>
+  <testcase name="structuralSupportNeverForgesColorCoverage" classname="de.dartvision.neo.domain.RadialBoardFinderTest" time="0.083"/>
+  <testcase name="radialPhaseFlipsCannotPretendToBeStableSectorEvidence" classname="de.dartvision.neo.domain.RadialBoardFinderTest" time="0.096"/>
+  <testcase name="circularAndStripedCounterexamplesCannotBorrowOracleLines" classname="de.dartvision.neo.domain.RadialBoardFinderTest" time="0.821"/>
+  <testcase name="affineGrayBoardsKeepGeometryInsideTheImage" classname="de.dartvision.neo.domain.RadialBoardFinderTest" time="0.607"/>
+  <testcase name="recordedNativeFeatureReplayUsesTheSameMatcherWithoutHumanLandmarks" classname="de.dartvision.neo.domain.RadialBoardFinderTest" time="0.178"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

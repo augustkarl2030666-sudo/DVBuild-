@@ -1,0 +1,45 @@
+{
+  "type": "owned-synthetic-and-emulator-fixture",
+  "generator_sha256": "8b6cf07ed866b50fa54ecd278214106eb1b3996338ec0dd67773d8e6072c854e",
+  "dataset_sha256": "b0010df61848d57407c6efd447b569830e0650879cbd495414e6934a4d48e17f",
+  "real_ground_truth_ready": false,
+  "training_permitted": false,
+  "predictions": "Oracle and deliberately faulty fixtures only; no detector ran",
+  "samples": [
+    {
+      "capture_id": "f36c8273-aabc-522c-a4b2-6b47906366a7",
+      "source_kind": "synthetic-test",
+      "board_state": "PRESENT",
+      "image_sha256": "08f012e3f8adc1bddbe1f97557f90a5292658d7e5148e26bf8bdb59861ff8532",
+      "manifest_sha256": "5553e23a126d5f5ca4f723f1b3345fa4dfc9652f3cbca33ea0317304e90d49ba"
+    },
+    {
+      "capture_id": "a8a61921-c17e-5c30-9ef0-d6c381ea2f12",
+      "source_kind": "synthetic-test",
+      "board_state": "PRESENT",
+      "image_sha256": "39e06298b63dea6be51835e5ac12c271ef5afe47346013b4f52bf890c2604fa6",
+      "manifest_sha256": "720546dc8b6a1f1a525a3ef9e15f202b6842f37a44cf5d12b2b3575bbd192981"
+    },
+    {
+      "capture_id": "e82317a7-80a8-5d9a-9989-e8b5f6685b0e",
+      "source_kind": "synthetic-test",
+      "board_state": "ABSENT",
+      "image_sha256": "92354bc482abbb57dbab430c766ad38123e4c2f7fed0508c2c7e7b297d34a5fe",
+      "manifest_sha256": "83af9ce77ab68d1ec8ed9767e3a3699aeaa426e6e669119ef778588b86b36ceb"
+    },
+    {
+      "capture_id": "081b9026-34ae-5bba-83f6-8667542f41f1",
+      "source_kind": "synthetic-test",
+      "board_state": "UNASSESSABLE",
+      "image_sha256": "29f91985b434628ffcef81d5d6c2e2a53d5a8bb37689fa23c434a3450b9a4221",
+      "manifest_sha256": "de98aadc27eb42b4bfd6a1e62fbd09c097989e8713cc171700020a160e6f3afc"
+    },
+    {
+      "capture_id": "5ec54e77-6b92-44b9-83fb-89a60b45fd42",
+      "source_kind": "android-emulator",
+      "board_state": "ABSENT",
+      "image_sha256": "cdaed3988c4d389214ebd65d80e11495992f83244d123d1b294f7ee66bc4d88a",
+      "manifest_sha256": "2049efaa1e5dc3786580d8d678d885f2d62cf1a1d5ad35bf037133ed17bc667b"
+    }
+  ]
+}

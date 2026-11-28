@@ -1,0 +1,2 @@
+# NUR HISTORISCHE REFERENZEN – NICHT BEARBEITEN
+Diese Dateien dokumentieren ältere Konzepte, frühere Quellen und das Bild des Automaten als Gestaltungshinweis. Keine alten App-Installationen, keine Alt-Repository-Änderungen. Die ursprüngliche NEO-0.1.1-ZIP ist unverändert archiviert. Der live zu bearbeitende Code liegt im Projektroot. Wenn ältere Pläne einem neueren eingefrorenen Produktvertrag widersprechen, hat `CODEX_HANDOFF_2026-11-22/03_UNVERAENDERLICHER_PRODUKTVERTRAG.md` Vorrang.

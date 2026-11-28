@@ -1,0 +1,3 @@
+# Hash-bound test captures and license texts must retain their original bytes on every host.
+app/src/androidTest/assets/board-fixtures/** -text
+app/src/main/assets/licenses/** -text

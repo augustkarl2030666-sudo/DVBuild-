@@ -1,0 +1,15 @@
+{
+  "exit_code": 0,
+  "python": "3.12.10",
+  "inno_setup": "6.7.3",
+  "iscc": "C:\\Users\\mir\\AppData\\Local\\Programs\\Inno Setup 6\\ISCC.exe",
+  "exe": "C:\\DVBuild\\Output\\DartVision-NEO-Ultimate-Setup.exe",
+  "bytes": 708044041,
+  "sha256": "fc82a0d0d0d7f8b660ab149eeebf6960431c6e1600a98b2879a244c46dc96de9",
+  "sha256_file": "C:\\DVBuild\\Output\\SHA256.txt",
+  "trainer_tests": "82 passed in 19.22s",
+  "integration_tests": "9 passed in 2.90s",
+  "originals": "23/23",
+  "installer_started": false,
+  "installed": false
+}

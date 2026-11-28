@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.dartvision.neo.domain.SetupDraftTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-28T09:15:42.846Z" hostname="DESKTOP-NTBKNUV" time="0.005">
+  <properties/>
+  <testcase name="changingCountDoesNotDiscardHiddenNames" classname="de.dartvision.neo.domain.SetupDraftTest" time="0.004"/>
+  <testcase name="malformedDraftsAndSlotUpdatesFailInsteadOfTruncating" classname="de.dartvision.neo.domain.SetupDraftTest" time="0.0"/>
+  <testcase name="allSeventeenModeDefaultsMatchExistingSessionRules" classname="de.dartvision.neo.domain.SetupDraftTest" time="0.001"/>
+  <testcase name="editingVisibleNamesKeepsOtherSlots" classname="de.dartvision.neo.domain.SetupDraftTest" time="0.0"/>
+  <testcase name="rawNamesAndNormalizedGameNamesHaveDifferentPurposes" classname="de.dartvision.neo.domain.SetupDraftTest" time="0.0"/>
+  <testcase name="completingSetupKeepsNamesAndSelectedMode" classname="de.dartvision.neo.domain.SetupDraftTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
